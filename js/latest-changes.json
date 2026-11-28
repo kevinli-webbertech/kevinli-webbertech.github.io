@@ -1,5 +1,10 @@
 [
   {
+    "sha": "9aa2fc56",
+    "date": "2026-11-27T19:57:41-05:00",
+    "message": "Organize DevOps homework script documentation"
+  },
+  {
     "sha": "c80e9243",
     "date": "2026-11-27T19:53:31-05:00",
     "message": "new updates"
@@ -18,10 +23,5 @@
     "sha": "45890e2b",
     "date": "2026-11-24T17:00:18-05:00",
     "message": "Document how to verify the gs-spring-boot database connection in Step 1"
-  },
-  {
-    "sha": "581cd59b",
-    "date": "2026-11-24T16:52:21-05:00",
-    "message": "Add Step 1: intro to gs-spring-boot with local JAR run/test instructions"
   }
 ]
