@@ -1,5 +1,10 @@
 [
   {
+    "sha": "c80e9243",
+    "date": "2026-11-27T19:53:31-05:00",
+    "message": "new updates"
+  },
+  {
     "sha": "efeba77e",
     "date": "2026-11-24T18:15:20-05:00",
     "message": "Align application database configuration"
@@ -18,10 +23,5 @@
     "sha": "581cd59b",
     "date": "2026-11-24T16:52:21-05:00",
     "message": "Add Step 1: intro to gs-spring-boot with local JAR run/test instructions"
-  },
-  {
-    "sha": "d27d22df",
-    "date": "2026-11-24T16:39:00-05:00",
-    "message": "Add rendered pages for each K8s final-project script and fix broken directory link"
   }
 ]
