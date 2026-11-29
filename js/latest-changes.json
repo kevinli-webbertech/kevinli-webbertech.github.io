@@ -1,5 +1,10 @@
 [
   {
+    "sha": "a8d726c8",
+    "date": "2026-11-28T18:53:28-05:00",
+    "message": "Add Investment page with REITs research"
+  },
+  {
     "sha": "9aa2fc56",
     "date": "2026-11-27T19:57:41-05:00",
     "message": "Organize DevOps homework script documentation"
@@ -18,10 +23,5 @@
     "sha": "91470084",
     "date": "2026-11-24T17:38:53-05:00",
     "message": "Move and expand the DevOps final project discussion"
-  },
-  {
-    "sha": "45890e2b",
-    "date": "2026-11-24T17:00:18-05:00",
-    "message": "Document how to verify the gs-spring-boot database connection in Step 1"
   }
 ]
