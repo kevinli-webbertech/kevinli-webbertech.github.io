@@ -6,7 +6,7 @@ This solution deploys Jenkins LTS, Nexus, and MySQL on Minikube, then uses Jenki
 
 [`gs-spring-boot`](https://github.com/kevinli-webbertech/gs-spring-boot/tree/jenkin_nexus_k8s_integration) is the reference project used throughout this discussion for the Jenkins → Nexus → Docker → Kubernetes pipeline. Your own Spring Boot webapp (with MySQL connectivity, per the final project tasks) should follow the same build and deploy pattern.
 
-The repository does not currently have a `README.md`; the only root-level text file (`readme.txt`) is a placeholder, so there is no project README to link here yet.
+The repository has no `README.md` yet — only a placeholder `readme.txt` — so there's no project README to link here.
 
 Before wiring up Jenkins, build and run the JAR locally to confirm it works:
 
@@ -27,9 +27,9 @@ curl http://localhost:8080/actuator/health
 # Expected: {"status":"UP"}
 ```
 
-If both calls return the expected output, the JAR is running correctly. This branch also adds a JDBC-backed `messages` API (`Message`, `MessageRepository`, `MessageController`) backed by H2 locally and MySQL in Kubernetes, so verify that the database code is actually working before moving on:
+Matching output confirms the JAR is running correctly. This branch also adds a JDBC-backed `messages` API (`Message`, `MessageRepository`, `MessageController`) backed by H2 locally and MySQL in Kubernetes — verify the database code works before moving on:
 
-1. **Run the automated test.** `MessageControllerTest` drives a full create/read/update/delete cycle through `MockMvc` against the real `JdbcTemplate`/`MessageRepository` (nothing is mocked), clearing the `messages` table before each run:
+1. **Run the automated test.** `MessageControllerTest` drives a full CRUD cycle through `MockMvc` against the real `JdbcTemplate`/`MessageRepository` (nothing mocked), clearing `messages` before each run:
 
    ```bash
    ./mvnw test
@@ -53,7 +53,7 @@ If both calls return the expected output, the JAR is running correctly. This bra
    # 204, then GET /api/messages/1 should 404
    ```
 
-   A generated `id`/`createdAt` on POST, and the row reappearing on the following GET, confirms writes are really hitting the database rather than being held in memory by the controller.
+   A generated `id`/`createdAt` on POST, plus the row reappearing on GET, confirms writes hit the database rather than an in-memory stub.
 
 3. **Exercise the API locally against real MySQL.** This is the closest local check to the `kubernetes` profile:
 
@@ -251,11 +251,13 @@ Open Nexus with `minikube service nexus --url`. Retrieve its initial password wi
 kubectl exec deployment/nexus -- cat /nexus-data/admin.password
 ```
 
-Sign in as `admin`, change the password, then create Maven hosted and Docker hosted repositories. Replace all placeholder passwords before using this outside a local demonstration.
+Sign in as `admin`, change the password, then create a Maven hosted repository for the JAR. For the Docker image, a Nexus **Docker hosted** repository needs its own dedicated HTTP connector port, separate from the 8081 UI/API port — Nexus cannot serve the Docker Registry v2 API on the same port as the UI. Create the Docker hosted repository and, in its **Repository Connectors** section, enable the HTTP connector on port **8082** (this matches the extra container/service port already added in `nexus-deployment.yaml` and `nexus-service.yaml`). Replace all placeholder passwords before using this outside a local demonstration.
+
+Jenkins (and `docker` CLI testing from your workstation) then push images to the Docker hosted repository at `nexus:8082` in-cluster, or `$(minikube ip):32082` from outside the cluster.
 
 ## Networking
 
-Kubernetes provides in-cluster networking and Service DNS. Jenkins can reach Nexus at `http://nexus:8081`; the web application reaches MySQL at `mysql-service:3306`. `network-policy.yaml` explicitly permits Jenkins-to-Nexus traffic on TCP 8081 and Jenkins/webapp-to-MySQL traffic on TCP 3306 when the CNI supports NetworkPolicy enforcement.
+Kubernetes provides in-cluster networking and Service DNS. Jenkins can reach Nexus's Maven/API port at `http://nexus:8081` and its Docker hosted repository connector at `nexus:8082`; the web application reaches MySQL at `mysql-service:3306`. `network-policy.yaml` explicitly permits Jenkins-to-Nexus traffic on TCP 8081 and 8082, and Jenkins/webapp-to-MySQL traffic on TCP 3306, when the CNI supports NetworkPolicy enforcement.
 
 ## Testing
 

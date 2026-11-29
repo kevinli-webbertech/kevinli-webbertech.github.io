@@ -1,6 +1,6 @@
 # network-policy.yaml
 
-NetworkPolicy that explicitly permits Jenkins-to-Nexus traffic on TCP 8081 and Jenkins/webapp-to-MySQL traffic on TCP 3306, plus inbound Jenkins UI/agent ports, for CNI plug-ins that enforce NetworkPolicy.
+NetworkPolicy that explicitly permits Jenkins-to-Nexus traffic on TCP 8081 (UI/API) and 8082 (Docker hosted repository connector), Jenkins/webapp-to-MySQL traffic on TCP 3306, plus inbound Jenkins UI/agent ports, for CNI plug-ins that enforce NetworkPolicy.
 
 ```yaml
 # Kubernetes Pods already share the cluster network. This policy is only enforced
@@ -21,6 +21,8 @@ spec:
       ports:
         - protocol: TCP
           port: 8081
+        - protocol: TCP
+          port: 8082
     - from:
         - podSelector:
             matchLabels:
