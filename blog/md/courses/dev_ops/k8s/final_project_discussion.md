@@ -206,10 +206,12 @@ The `gs-spring-boot` Jenkinsfile runs checkout, test, package, and archive stage
 
 ## Jenkinsfile
 
-Use the `gs-spring-boot` pipeline definition:
+Use the `gs-spring-boot` pipeline definition. Note the branch: `main`'s
+Jenkinsfile doesn't yet have the Nexus-publish/Docker-push/Kubernetes-deploy
+stages, so use `jenkin_nexus_k8s_integration` (the branch cloned in Step 1):
 
 ```text
-https://github.com/kevinli-webbertech/gs-spring-boot/blob/main/Jenkinsfile
+https://github.com/kevinli-webbertech/gs-spring-boot/blob/jenkin_nexus_k8s_integration/Jenkinsfile
 ```
 
 ## Kubernetes files
@@ -240,7 +242,7 @@ chmod +x deploy.sh
 
 3. Install suggested plugins and create the administrator account.
 4. Add Jenkins credentials named `nexus-credentials` and `kubeconfig-credentials`.
-5. Create a Pipeline job for `https://github.com/kevinli-webbertech/gs-spring-boot` and select its `Jenkinsfile`.
+5. Create a Pipeline job for `https://github.com/kevinli-webbertech/gs-spring-boot`, set the branch specifier to `*/jenkin_nexus_k8s_integration` (Jenkins checks out `main` by default, which lacks the Nexus/Docker/Kubernetes stages), and select its `Jenkinsfile`.
 6. Run **Build Now** and capture screenshots of checkout, test, package, Nexus publishing, image push, and rollout.
 
 ## Nexus setup
