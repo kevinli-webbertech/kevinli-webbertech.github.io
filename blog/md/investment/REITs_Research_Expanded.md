@@ -1,6 +1,6 @@
-# REITs 房地产投资信托基金 | Research Notes
+# 房地产投资信托基金（REITs）研究笔记
 
-Research notes updated • November 28, 2026 • 中英双语研究笔记
+研究笔记更新于 2026 年 11 月 28 日 · 中文版
 
 数据说明：本文整理本次对话内容。历史收益数字来自上一条回复，未在本次导出时独立核验，原回复的来源引用也无法在此确认。不可将这些数字视为已验证行情。缺失数据保留为空。
 
@@ -12,7 +12,7 @@ REITs (Real Estate Investment Trusts) 是通过持有、经营或融资房地产
 
 美国 REITs 通常须分配至少90%的应税收入（并非90%的租金或现金流）；至少75%的总资产为房地产、现金或政府证券等合格资产；至少75%的总收入来自合格房地产相关收入。符合规定的已分配应税收入通常可避免公司层面重复征税。
 
-![How REITs work](../../images/investment/operating_flow.png)
+![REITs 的运作流程](../../images/investment/operating_flow.png)
 
 ## 2. 主要类型与代表公司
 
@@ -28,44 +28,43 @@ REITs (Real Estate Investment Trusts) 是通过持有、经营或融资房地产
 
 上述主要属于权益型 REITs（Equity REITs）。抵押贷款型 REITs（Mortgage REITs）通过房地产贷款及抵押贷款证券获取利息差，通常具有更高的杠杆和利率风险。
 
-## 3. Individual REIT stocks --- historical performance
+## 3. REIT 个股的历史表现
 
-Reported snapshot: November 27, 2026 (unverified). 1Y = trailing total return; 3Y/5Y/10Y = annualized total return (CAGR); MAX = cumulative total return since listing. Returns are intended to include reinvested dividends. IPO years are not exact dates.
+数据截点为 2026 年 11 月 27 日（未经核实）。1 年列为过去一年的总回报，3 年、5 年和 10 年列为年化总回报（CAGR），MAX 为上市以来的累计总回报。回报的计算口径拟计入股息再投资。首次公开发行（IPO）一栏只列年份。
 
-| Ticker | Company | Sector | 1Y | 3Y | 5Y | 10Y | MAX | IPO year |
+| 股票代码 | 公司 | 行业 | 1 年 | 3 年 | 5 年 | 10 年 | MAX | IPO 年份 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| O | Realty Income | Retail | 10.3% | 9.7% | 2.4% | 6.0% | --- | 1994 |
-| PLD | Prologis | Industrial | 1.9% | 7.7% | -0.8% | 12.8% | --- | 1997* |
-| SPG | Simon Property Group | Malls | 32.1% | 30.8% | 13.9% | 8.0% | --- | 1993 |
-| WELL | Welltower | Healthcare | 21.6% | 43.0% | 27.9% | 18.7% | --- | 1971 |
-| AMT | American Tower | Towers | 6.2% | 0.7% | -4.0% | 8.5% | --- | 1998 |
-| EQIX | Equinix | Data centers | 33.4% | 9.6% | 5.8% | 13.3% | --- | 2000 |
-| DLR | Digital Realty | Data centers | 7.4% | 10.0% | 3.3% | 9.9% | --- | 2004 |
-| AVB | AvalonBay | Apartments | --- | --- | --- | --- | --- | 1994* |
-| EQR | Equity Residential | Apartments | --- | --- | --- | --- | --- | 1993 |
-| VICI | VICI Properties | Entertainment | -6.7% | 1.4% | 3.3% | N/A | --- | 2018 |
-| VTR | Ventas | Healthcare | 12.6% | 28.8% | 16.3% | 8.3% | --- | 1997 |
+| O | Realty Income | 零售地产 | 10.3% | 9.7% | 2.4% | 6.0% | --- | 1994 |
+| PLD | Prologis | 工业地产 | 1.9% | 7.7% | -0.8% | 12.8% | --- | 1997* |
+| SPG | Simon Property Group | 购物中心 | 32.1% | 30.8% | 13.9% | 8.0% | --- | 1993 |
+| WELL | Welltower | 医疗地产 | 21.6% | 43.0% | 27.9% | 18.7% | --- | 1971 |
+| AMT | American Tower | 通信铁塔 | 6.2% | 0.7% | -4.0% | 8.5% | --- | 1998 |
+| EQIX | Equinix | 数据中心 | 33.4% | 9.6% | 5.8% | 13.3% | --- | 2000 |
+| DLR | Digital Realty | 数据中心 | 7.4% | 10.0% | 3.3% | 9.9% | --- | 2004 |
+| AVB | AvalonBay | 公寓 | --- | --- | --- | --- | --- | 1994* |
+| EQR | Equity Residential | 公寓 | --- | --- | --- | --- | --- | 1993 |
+| VICI | VICI Properties | 娱乐地产 | -6.7% | 1.4% | 3.3% | N/A | --- | 2018 |
+| VTR | Ventas | 医疗地产 | 12.6% | 28.8% | 16.3% | 8.3% | --- | 1997 |
 
+-   星号表示前身公司的上市年份。`---` 表示数据缺失，`N/A` 表示历史数据不足。VICI 的数据已从先前答复的补充内容汇总至本表。以上数据均有待核实。
 
--   Predecessor listing history. --- = unavailable; N/A = insufficient history. VICI figures from the follow-up in the prior answer are consolidated here. All figures require verification.
+## 4. REIT ETF 的历史表现
 
-## 4. REIT ETFs --- historical performance
-
-| Ticker | ETF | 1Y | 3Y | 5Y | 10Y | MAX | Inception |
+| 基金代码 | ETF 名称 | 1 年 | 3 年 | 5 年 | 10 年 | MAX | 成立日期 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | VNQ | Vanguard Real Estate ETF | 9.4% | 10.6% | 1.4% | 5.9% | — | 2004-09-23 |
 | XLRE | Real Estate Select Sector SPDR | 9.7% | 10.3% | 1.6% | 7.5% | — | 2015-10-07 |
 | SCHH | Schwab U.S. REIT ETF | 12.8% | 11.2% | 2.0% | 4.7% | — | 2011-01-13 |
 
-Prior answer named FinanceCharts and Vanguard as sources; underlying observations and citations have not been independently checked. MAX returns, AVB/EQR returns and exact stock IPO dates remain missing.
+先前答复将 FinanceCharts 和 Vanguard 列为数据来源，相关原始数据和引用均未经独立核实。MAX 回报、AVB 和 EQR 的回报，以及个股的确切 IPO 日期仍然缺失。
 
 ## 5. Realty Income (O) 案例
 
 Realty Income 被称为 The Monthly Dividend Company（月度派息公司）。主要购买商业地产并长期出租给企业客户。许多物业采用 Triple Net Lease（三重净租赁），租客承担房地产税、保险及物业维护费用。长期合同、多元化租客及月度派息有助于形成现金流，但本金及股息并无保证。
 
-![Realty Income (O), figure 1](../../images/investment/O_REITS_1.jpg)
+![Realty Income（O）图 1](../../images/investment/O_REITS_1.jpg)
 
-![Realty Income (O), figure 2](../../images/investment/O_REITS_2.jpg)
+![Realty Income（O）图 2](../../images/investment/O_REITS_2.jpg)
 
 ## 6. REITs 与直接购买房产
 
@@ -109,7 +108,7 @@ Realty Income 被称为 The Monthly Dividend Company（月度派息公司）。�
 
 以上为假设性模型，并非历史回测或未来预测。金额按公式重新计算并四舍五入。
 
-![Illustrative compound growth](../../images/investment/compound_growth.png)
+![复利增长示例](../../images/investment/compound_growth.png)
 
 ## 9. 主要风险
 
@@ -122,10 +121,10 @@ Realty Income 被称为 The Monthly Dividend Company（月度派息公司）。�
 | FFO | 房地产运营资金 |
 | AFFO | 调整后房地产运营资金 |
 | P/AFFO | 股价相对于每股 AFFO 的估值 |
-| AFFO Payout Ratio | 股息占 AFFO 的比例 |
-| Occupancy Rate | 物业出租率 |
-| Net Debt / EBITDA | 债务杠杆水平 |
-| Dividend Growth | 股息增长能力 |
+| AFFO 股息支付率 | 股息占 AFFO 的比例 |
+| 出租率 | 物业出租率 |
+| 净债务 / EBITDA | 债务杠杆水平 |
+| 股息增长 | 股息增长能力 |
 | WALT | 加权平均剩余租赁期限 |
 
 尤其关注 AFFO、股息支付率、债务水平和出租率，而非只看 P/E。
@@ -141,14 +140,14 @@ Realty Income 被称为 The Monthly Dividend Company（月度派息公司）。�
 
 这是示例而非最优配置。VOO 已包含部分 REITs，额外配置意味着主动增加房地产权重。Traditional IRA、Roth IRA、401(k) 等税务优惠账户可用于考虑长期复利的税务效率。北美小业主和自雇人士可借此分散生意与科技股集中风险。
 
-![Illustrative portfolio allocation](../../images/investment/allocation.png)
+![示例投资组合配置](../../images/investment/allocation.png)
 
-## 12. Ten-year return comparison (unverified session figures)
+## 12. 十年回报比较（数据未经核实）
 
-![Ten-year return comparison](../../images/investment/ten_year_returns.png)
+![十年年化总回报比较（%，数据未经核实）](../../images/investment/ten_year_returns.png)
 
-Prior observations (conditional on verification): WELL, EQIX, PLD and DLR showed relatively strong long-term returns; O offers monthly distributions; VNQ, XLRE and SCHH diversify company-specific risk. AMT and PLD had negative reported five-year returns despite positive ten-year returns. Higher dividend yield does not necessarily mean higher total return.
+根据先前整理的数据，WELL、EQIX、PLD 和 DLR 的长期回报相对较强。AMT 和 PLD 的五年回报为负，十年回报为正。这些历史回报均有待核实。O 按月派息，VNQ、XLRE 和 SCHH 可分散个别公司的风险。股息率较高并不必然意味着总回报较高。
 
-结论：REITs 提供参与大型房地产投资、追求长期增值与被动现金流的机会，但不保证收益。Historical performance does not guarantee future results.
+结论：REITs 提供参与大型房地产投资、追求长期增值与被动现金流的机会，但不保证收益。历史表现不保证未来收益。
 
 图表为重新绘制的静态版本，原始房地产照片未收录。
