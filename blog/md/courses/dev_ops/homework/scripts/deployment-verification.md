@@ -138,7 +138,43 @@ $ Invoke-WebRequest http://127.0.0.1:18080/login
 Jenkins status: 200
 ```
 
-## 6. Cleanup
+## 6. Open the Jenkins UI to build the jar and run the job, and the Nexus URL to configure credentials
+
+`kubectl port-forward` above only confirms the Services respond; it is not how you'd actually
+sit down and use the UIs after `deploy.sh` finishes. Here is the URL to open in a browser for
+each.
+
+**Jenkins UI (build the jar / start the job)**
+
+* Minikube: `minikube service jenkins --url` prints a tunnel URL (e.g.
+  `http://127.0.0.1:<random-port>`) for the `jenkins` NodePort Service — open that in a browser.
+* Any other cluster where the node IP is reachable: `http://<node-ip>:32000`, using the
+  `nodePort: 32000` from `jenkins-service.yaml`.
+* Sign in with the password from
+  `kubectl exec deployment/jenkins -- cat /var/jenkins_home/secrets/initialAdminPassword`,
+  create the Pipeline job, and click **Build Now** to build the jar and run the job.
+
+**Nexus URL (for Jenkins credentials/configuration)**
+
+* URL to put into the Jenkins `nexus-credentials` credential and Maven's
+  `distributionManagement`/`settings.xml`: `http://nexus:8081` — this is the in-cluster Service
+  DNS name and the Maven/API port from `nexus-service.yaml`, reachable only from Pods inside the
+  cluster (which is what Jenkins needs).
+* URL to open in your own browser to sign in to Nexus and create the repositories: `minikube
+  service nexus --url` (Minikube) or `http://<node-ip>:32081` (any NodePort-reachable cluster),
+  using `nodePort: 32081` from `nexus-service.yaml`.
+* Retrieve the initial admin password with
+  `kubectl exec deployment/nexus -- cat /nexus-data/admin.password`.
+
+For the full step-by-step (creating the Jenkins credentials and Pipeline job, creating the Nexus
+Maven and Docker hosted repositories, and the in-cluster networking rules), see the **Jenkins
+setup** and **Nexus setup** sections of
+[Final Project Discussion](https://kevinli-webbertech.github.io/blog/html/courses/dev_ops/homework/final_project_discussion.html).
+For the plain-Docker (non-Kubernetes) walkthrough of wiring Jenkins to Nexus and publishing a
+jar with `mvn deploy`, see
+[Nexus Lab2: Jenkins Integration](https://kevinli-webbertech.github.io/blog/html/courses/dev_ops/nexus/labs/nexus_lab2_jenkins_integration.html).
+
+## 7. Cleanup
 
 ```text
 $ minikube delete
