@@ -278,4 +278,4 @@ kubectl logs deployment/nexus
 
 Expected result: the MySQL, Nexus, and Jenkins Pods are `Running` and `1/1` Ready; each deployment completes its rollout; `mysql-pvc` is `Bound`; and the three Services plus `allow-ci-and-database-traffic` NetworkPolicy exist.
 
-For a worked example of this full checklist against a real Minikube cluster — including the `deploy.sh` output and a credential check confirming `myappuser` authenticates against `myappdb` — see the [deployment verification transcript](https://github.com/kevinli-webbertech/kevinli-webbertech.github.io/blob/main/blog/md/courses/dev_ops/homework/scripts/deployment-verification.md).
+For a worked example of this full checklist against a real Minikube cluster — including the `deploy.sh` output and a credential check confirming `myappuser` authenticates against `myappdb` — see the [deployment verification transcript](https://github.com/kevinli-webbertech/kevinli-webbertech.github.io/blob/main/blog/md/courses/dev_ops/homework/deployment-verification.md).
