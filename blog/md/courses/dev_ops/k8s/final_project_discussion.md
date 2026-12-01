@@ -147,6 +147,10 @@ Check that the claim is `Bound` and that MySQL accepts a TCP connection with the
 kubectl exec deployment/mysql -- sh -c   'MYSQL_PWD="$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$MYSQL_USER" "$MYSQL_DATABASE" -e "SELECT 1;"'
 ```
 
+The following terminal output shows Minikube starting successfully, all four project Pods running, MySQL returning `1` for the connectivity check, and the MySQL password environment variable being populated from the Kubernetes Secret. The password value is redacted because credentials must not be included in a public repository or final report.
+
+![Minikube startup, running Kubernetes Pods, MySQL connectivity test, and redacted Secret verification](images/minikube-mysql-verification-redacted.png)
+
 Switch the Step 1 Deployment to the `kubernetes` Spring profile. The Pod reads the database name and username from the ConfigMap and the password from the Secret. Keep `MYSQL_DATABASE` above `SPRING_DATASOURCE_URL` so Kubernetes can expand it in the JDBC URL.
 
 ```bash
