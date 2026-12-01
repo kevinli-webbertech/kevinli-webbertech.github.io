@@ -1,27 +1,27 @@
 [
   {
-    "sha": "a8d726c8",
-    "date": "2026-11-28T18:53:28-05:00",
-    "message": "Add Investment page with REITs research"
+    "sha": "77743e74",
+    "date": "2026-11-30T13:57:05-05:00",
+    "message": "Publish Chinese and English REIT research editions"
   },
   {
-    "sha": "9aa2fc56",
-    "date": "2026-11-27T19:57:41-05:00",
-    "message": "Organize DevOps homework script documentation"
+    "sha": "4b5f63b5",
+    "date": "2026-11-30T10:58:20-05:00",
+    "message": "docs: add Jenkins/Nexus URL access section to deployment verification"
   },
   {
-    "sha": "c80e9243",
-    "date": "2026-11-27T19:53:31-05:00",
-    "message": "new updates"
+    "sha": "2a41539c",
+    "date": "2026-11-29T22:02:30-05:00",
+    "message": "Link deployment verification transcript from Testing section"
   },
   {
-    "sha": "efeba77e",
-    "date": "2026-11-24T18:15:20-05:00",
-    "message": "Align application database configuration"
+    "sha": "219c1394",
+    "date": "2026-11-29T21:43:55-05:00",
+    "message": "Add deployment verification transcript to homework scripts folder"
   },
   {
-    "sha": "91470084",
-    "date": "2026-11-24T17:38:53-05:00",
-    "message": "Move and expand the DevOps final project discussion"
+    "sha": "1cffd41d",
+    "date": "2026-11-29T21:41:09-05:00",
+    "message": "Point Jenkinsfile link at jenkin_nexus_k8s_integration, not main"
   }
 ]
