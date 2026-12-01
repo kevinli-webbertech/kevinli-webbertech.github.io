@@ -26,6 +26,10 @@
     const noticeList = document.getElementById('latest-git-changes');
     let popupList;
     if (window.self === window.top && !noticeList && !hasShownPopup()) {
+      if (document.body.hasAttribute('data-course-verification-pending')) {
+        document.addEventListener('course-verified', init, { once: true });
+        return;
+      }
       const dialog = document.createElement('dialog');
       dialog.className = 'latest-changes-dialog';
       dialog.setAttribute('aria-labelledby', 'latest-changes-title');

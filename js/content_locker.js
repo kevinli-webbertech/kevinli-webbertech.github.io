@@ -93,6 +93,15 @@ const addBlurredContentClass = () => {
     });
 };
 
+const unlockCourseContent = () => {
+    document.getElementById('content-locker-modal').classList.add('content-locker-hidden');
+    Array.from(document.body.children).forEach((child) => {
+        child.classList.remove('content-locker-blurred');
+    });
+    document.body.removeAttribute('data-course-verification-pending');
+    document.dispatchEvent(new Event('course-verified'));
+};
+
 const checkUnlockCode = () => {
     const enteredCode = document.getElementById("unlock-code").value;
     console.log("enteredCode: "+enteredCode)
@@ -102,11 +111,8 @@ const checkUnlockCode = () => {
     //console.log("verified code is:" + verified_code)
     const verified_code = "499bf44012dc5d16df28a4b2578410e2"
     if (passhash === verified_code) {
-        document.getElementById("content-locker-modal").classList.add("content-locker-hidden"); // Hide modal
-        Array.from(document.body.children).forEach((child) => {
-            child.classList.remove('content-locker-blurred'); // Remove blur from all elements
-        });
         document.cookie = "unlocked=true; path=/; max-age=" + (60 * 60 * 24 * 30); // Set cookie for 30 days
+        unlockCourseContent();
     } else {
         alert("Incorrect code. Please try again.");
     }
@@ -115,10 +121,7 @@ const checkUnlockCode = () => {
 const checkCookie = () => {
     const cookieValue = document.cookie.split("; ").find(row => row.startsWith("unlocked="));
     if (cookieValue && cookieValue.split("=")[1] === "true") {
-        document.getElementById("content-locker-modal").classList.add("content-locker-hidden"); // Hide modal if cookie exists
-        Array.from(document.body.children).forEach((child) => {
-            child.classList.remove('content-locker-blurred'); // Remove blur from all elements
-        });
+        unlockCourseContent();
     } else {
         addBlurredContentClass(); // Blur content
         document.getElementById("unlock-code").focus(); // Put Tab focus on the code input first
