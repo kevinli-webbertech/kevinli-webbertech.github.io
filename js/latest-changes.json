@@ -1,5 +1,10 @@
 [
   {
+    "sha": "c32142de",
+    "date": "2026-12-01T18:26:47-05:00",
+    "message": "Move deployment verification transcript to DevOps homework"
+  },
+  {
     "sha": "32caeff4",
     "date": "2026-12-01T18:10:22-05:00",
     "message": "Add JavaScript Lab 3 to the course sidebars"
@@ -18,10 +23,5 @@
     "sha": "524bbed9",
     "date": "2026-12-01T00:47:30-05:00",
     "message": "Publish Chinese and English dividend & income ETF editions"
-  },
-  {
-    "sha": "77743e74",
-    "date": "2026-11-30T13:57:05-05:00",
-    "message": "Publish Chinese and English REIT research editions"
   }
 ]
