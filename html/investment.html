@@ -5,6 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Investment | Kevin Li</title>
     <link rel="stylesheet" href="../css/index.css?v=shared-typography-3">
+    <style>
+        .meeting-transcript {
+            max-width: 45rem;
+            margin: 1rem .75rem 1.5rem;
+            padding: clamp(1rem, 3vw, 1.75rem);
+            border: 1px solid #c8d9e8;
+            border-radius: 1rem;
+            background: #edf4fa;
+            color: #172d45;
+        }
+
+        .meeting-transcript .transcript-details {
+            margin: 0 0 .875rem;
+            color: #38536f;
+            font-size: .9rem;
+            text-wrap: pretty;
+        }
+
+        .transcript-downloads {
+            display: grid;
+            gap: .625rem;
+        }
+
+        .transcript-downloads a {
+            display: block;
+            min-height: 2.75rem;
+            padding: .625rem .875rem;
+            border: 1px solid #224a73;
+            border-radius: .5rem;
+            background: #fff;
+            color: #224a73;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .transcript-downloads a:first-child {
+            background: #224a73;
+            color: #fff;
+        }
+
+        .transcript-downloads a:hover {
+            text-decoration: underline;
+        }
+
+        .transcript-downloads a:focus-visible {
+            outline: 2px solid #224a73;
+            outline-offset: 3px;
+        }
+    </style>
 </head>
 <body>
     <div class="column">
@@ -22,6 +71,17 @@
         </nav>
         <main class="content rcorners">
             <h1>Investment</h1>
+            <section class="meeting-transcript" aria-label="Zoom transcript">
+                <p class="transcript-details"><time datetime="2026-12-02">December 2, 2026</time> &middot; Mandarin Chinese transcript</p>
+                <div class="transcript-downloads">
+                    <a href="../blog/md/investment/zoom-investment-session-2026-12-02.pdf" hreflang="zh-Hans" type="application/pdf" download>
+                        Why Retail Investors Keep Losing Money in the Stock Market | <span lang="zh-Hans">为什么散户总在股市里亏钱？</span> (PDF)
+                    </a>
+                    <a href="../blog/md/investment/zoom-investment-session-2026-12-02.md" hreflang="zh-Hans" download>
+                        Why Retail Investors Keep Losing Money in the Stock Market | <span lang="zh-Hans">为什么散户总在股市里亏钱？</span> (Markdown)
+                    </a>
+                </div>
+            </section>
             <ul>
                 <li>
                     REITs and REIT ETF Research
