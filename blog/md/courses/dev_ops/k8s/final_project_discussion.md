@@ -156,16 +156,28 @@ kubectl get service mysql-service
 
    ```bash
    kubectl exec deployment/mysql -- sh -c \
-     'MYSQL_PWD="$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$MYSQL_USER" "$MYSQL_DATABASE" -e "SELECT 1;"'
+     'MYSQL_PWD="$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$MYSQL_USER" "$MYSQL_DATABASE" -e "SELECT 1; SELECT NOW() AS server_time;"'
    ```
 
-   The first `1` is the column heading and the second is the returned value. If the query fails during initialization, check `kubectl logs deployment/mysql` and retry. The webapp check below verifies connectivity through `mysql-service`.
+   The first result has a column heading of `1` and a returned value of `1`. The second result, `server_time`, shows the current timestamp in the MySQL session's time zone. If the query fails during initialization, check `kubectl logs deployment/mysql` and retry. The webapp check below verifies connectivity through `mysql-service`.
 
-The captured terminal output shows the cluster startup, Pod status, and successful query.
+The first capture shows a manual `minikube start`. Once startup completes, `kubectl` is configured to use the Minikube cluster and its default namespace.
 
-![Terminal evidence of Minikube startup, running Pods, a successful MySQL query, and a redacted password check](/blog/md/courses/dev_ops/k8s/images/minikube-mysql-verification-redacted.png)
+![Terminal output from minikube start showing Kubernetes ready](/blog/md/courses/dev_ops/k8s/images/minikube-start-verification.png)
+
+Now run `./deploy.sh` from the scripts directory. The next capture shows the script invoking Minikube and pulling the base image during startup.
+
+![Terminal output from deploy.sh showing Minikube startup and the base image pull](/blog/md/courses/dev_ops/k8s/images/deploy-script-minikube-start.svg)
+
+Once `deploy.sh` finishes, run `kubectl get pods` to confirm that MySQL, Jenkins, and Nexus are each `1/1` and `Running`. Then run the MySQL query from step 4. The next capture shows both checks, with `SELECT 1;` returning `1` after authenticating with the application credentials.
+
+![kubectl get pods showing running Pods, followed by a successful MySQL SELECT 1 query](/blog/md/courses/dev_ops/k8s/images/mysql-pods-query-verification.png)
 
 The final terminal excerpt shows the example password from the lab manifest. Use the check in step 3 for credentials you set yourself.
+
+```bash
+kubectl exec deployment/mysql -- sh -c 'echo $MYSQL_PASSWORD'
+```
 
 ![Terminal output showing the example MySQL lab password from mysql-secret.yaml](/blog/md/courses/dev_ops/k8s/images/mysql-lab-password-output.svg)
 
@@ -252,6 +264,10 @@ The source files live together in [`blog/md/courses/dev_ops/homework/scripts/`](
 chmod +x deploy.sh
 ./deploy.sh
 ```
+
+This example shows the first lines of `deploy.sh` as it starts Minikube and pulls the base image. Wait for the script to finish before running the checks under **Testing**.
+
+![Terminal output from deploy.sh showing Minikube startup and the base image pull](/blog/md/courses/dev_ops/k8s/images/deploy-script-minikube-start.svg)
 
 ## Jenkins setup
 

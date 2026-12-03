@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="226" viewBox="0 0 920 226" role="img" aria-labelledby="title">
+  <title id="title">Deployment script starting Minikube</title>
+  <rect width="920" height="226" rx="8" fill="#fafafa"/>
+  <text x="12" y="25" fill="#111" font-family="monospace" font-size="16" xml:space="preserve">
+    <tspan x="12">bash-3.2$ ./deploy.sh</tspan>
+    <tspan x="12" dy="24">😄  minikube v1.38.1 on Darwin 15.8.1</tspan>
+    <tspan x="12" dy="24">🎉  minikube 1.39.0 is available! Download it:</tspan>
+    <tspan x="12" dy="24">    https://github.com/kubernetes/minikube/releases/tag/v1.39.0</tspan>
+    <tspan x="12" dy="24">💡  To disable this notice, run: 'minikube config set WantUpdateNotification false'</tspan>
+    <tspan x="12" dy="36">✨  Using the docker driver based on existing profile</tspan>
+    <tspan x="12" dy="24">👍  Starting "minikube" primary control-plane node in "minikube" cluster</tspan>
+    <tspan x="12" dy="24">🚜  Pulling base image v0.0.50 ...</tspan>
+  </text>
+</svg>
