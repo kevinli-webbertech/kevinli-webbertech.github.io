@@ -36,6 +36,14 @@
       const title = document.createElement('h2');
       title.id = 'latest-changes-title';
       title.textContent = 'Latest website changes';
+      // Keep this announcement outside the rotating commit list.
+      const announcement = document.createElement('p');
+      const channel = document.createElement('a');
+      channel.href = 'https://www.youtube.com/@nebulamedia-u8b';
+      channel.target = '_blank';
+      channel.rel = 'noopener noreferrer';
+      channel.textContent = 'Nebula Media on YouTube';
+      announcement.append(channel, ' — AI technology updates and financial research');
       popupList = document.createElement('ul');
       popupList.innerHTML = '<li>Loading latest changes…</li>';
       const form = document.createElement('form');
@@ -44,7 +52,7 @@
       button.type = 'submit';
       button.textContent = 'Confirm and close';
       form.append(button);
-      dialog.append(title, popupList, form);
+      dialog.append(title, announcement, popupList, form);
       document.body.append(dialog);
       dialog.showModal();
       try { window.sessionStorage.setItem(popupSessionKey, '1'); }
