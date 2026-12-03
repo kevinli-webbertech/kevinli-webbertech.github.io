@@ -141,15 +141,33 @@ kubectl get pvc mysql-pvc
 kubectl get service mysql-service
 ```
 
-Check that the claim is `Bound` and that MySQL accepts a TCP connection with the application credentials. If the query fails while MySQL is initializing, check `kubectl logs deployment/mysql` and retry the query before continuing.
+### Verify MySQL in Minikube
 
-```bash
-kubectl exec deployment/mysql -- sh -c   'MYSQL_PWD="$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$MYSQL_USER" "$MYSQL_DATABASE" -e "SELECT 1;"'
-```
+1. **Start or resume Minikube.** If the cluster is stopped, run `minikube start` before applying the manifests above. In the captured run, Minikube resumed the existing cluster and configured `kubectl` to use it.
+2. **Check the Pod and storage.** Run `kubectl get pods` and confirm the MySQL Pod is `1/1` and `Running`. Check that `mysql-pvc` is `Bound` in the earlier output. Jenkins, Nexus, and `hello-node` also appear in the example because they were already deployed in that cluster.
+3. **Confirm the password reaches the container.** Check that the environment variable is populated while keeping the value out of terminal output.
 
-The following terminal output shows Minikube starting successfully, all four project Pods running, MySQL returning `1` for the connectivity check, and the MySQL password environment variable being populated from the Kubernetes Secret. The password value is redacted because credentials must not be included in a public repository or final report.
+   ```bash
+   kubectl exec deployment/mysql -- sh -c \
+     'test -n "$MYSQL_PASSWORD" && printf "%s\n" "MYSQL_PASSWORD is set"'
+   ```
 
-![Minikube startup, running Kubernetes Pods, MySQL connectivity test, and redacted Secret verification](images/minikube-mysql-verification-redacted.png)
+4. **Authenticate and run a query over TCP.** Run the query inside the MySQL Pod using the configured application credentials and database.
+
+   ```bash
+   kubectl exec deployment/mysql -- sh -c \
+     'MYSQL_PWD="$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$MYSQL_USER" "$MYSQL_DATABASE" -e "SELECT 1;"'
+   ```
+
+   The first `1` is the column heading and the second is the returned value. If the query fails during initialization, check `kubectl logs deployment/mysql` and retry. The webapp check below verifies connectivity through `mysql-service`.
+
+The captured terminal output shows the cluster startup, Pod status, and successful query.
+
+![Terminal evidence of Minikube startup, running Pods, a successful MySQL query, and a redacted password check](/blog/md/courses/dev_ops/k8s/images/minikube-mysql-verification-redacted.png)
+
+The final terminal excerpt shows the example password from the lab manifest. Use the check in step 3 for credentials you set yourself.
+
+![Terminal output showing the example MySQL lab password from mysql-secret.yaml](/blog/md/courses/dev_ops/k8s/images/mysql-lab-password-output.svg)
 
 Switch the Step 1 Deployment to the `kubernetes` Spring profile. The Pod reads the database name and username from the ConfigMap and the password from the Secret. Keep `MYSQL_DATABASE` above `SPRING_DATASOURCE_URL` so Kubernetes can expand it in the JDBC URL.
 
@@ -278,4 +296,4 @@ kubectl logs deployment/nexus
 
 Expected result: the MySQL, Nexus, and Jenkins Pods are `Running` and `1/1` Ready; each deployment completes its rollout; `mysql-pvc` is `Bound`; and the three Services plus `allow-ci-and-database-traffic` NetworkPolicy exist.
 
-For a worked example of this full checklist against a real Minikube cluster — including the `deploy.sh` output and a credential check confirming `myappuser` authenticates against `myappdb` — see the [deployment verification transcript](https://github.com/kevinli-webbertech/kevinli-webbertech.github.io/blob/main/blog/md/courses/dev_ops/homework/deployment-verification.md).
+For a worked example of this full checklist against a real Minikube cluster — including the `deploy.sh` output and a credential check confirming `myappuser` authenticates against `myappdb` — see the [deployment verification transcript](https://kevinli-webbertech.github.io/blog/html/courses/dev_ops/homework/deployment-verification.html).
