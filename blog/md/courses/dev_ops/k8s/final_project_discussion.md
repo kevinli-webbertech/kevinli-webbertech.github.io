@@ -2,7 +2,9 @@
 
 This solution deploys Jenkins LTS, Nexus, and MySQL on Minikube, then uses Jenkins to build a Spring Boot JAR, publish artifacts to Nexus, and update a Kubernetes deployment.
 
-## Step 1: Get familiar with the gs-spring-boot project
+## Step 1 (Optional): Get familiar with the gs-spring-boot project
+
+> **Java app working? Jump to Step 2.** Skip the local MySQL test unless MySQL is already installed on your host operating system. Once you’ve verified that your Java app runs locally with H2, go straight to Step 2 to test it against MySQL running in Kubernetes.
 
 [`gs-spring-boot`](https://github.com/kevinli-webbertech/gs-spring-boot/tree/jenkin_nexus_k8s_integration) is the reference project used throughout this discussion for the Jenkins → Nexus → Docker → Kubernetes pipeline. Your own Spring Boot webapp (with MySQL connectivity, per the final project tasks) should follow the same build and deploy pattern.
 
