@@ -295,7 +295,7 @@ curl -fsS http://127.0.0.1:8080/api/messages
 
 Expect the health response to include `"status":"UP"`. The POST returns the saved message with an ID. Confirm that the GET response contains that same ID and content, then match them against the direct MySQL query in Step 2 to verify the write reached MySQL.
 
-## Jenkins setup
+## Step 3: Set up Jenkins
 
 1. Open Jenkins with `minikube service jenkins --url`.
 2. Get the initial password:
