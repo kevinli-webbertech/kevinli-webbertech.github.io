@@ -1,5 +1,10 @@
 [
   {
+    "sha": "c426ce64",
+    "date": "2026-12-03T17:49:36-05:00",
+    "message": "Mark final project Step 1 optional"
+  },
+  {
     "sha": "af690d86",
     "date": "2026-12-03T16:42:33-05:00",
     "message": "Number final project testing as step four"
@@ -18,10 +23,5 @@
     "sha": "3e56b9f3",
     "date": "2026-12-03T16:31:24-05:00",
     "message": "Document localhost access and webapp API testing"
-  },
-  {
-    "sha": "39026b44",
-    "date": "2026-12-03T16:26:14-05:00",
-    "message": "Clarify final project deployment and MySQL verification"
   }
 ]

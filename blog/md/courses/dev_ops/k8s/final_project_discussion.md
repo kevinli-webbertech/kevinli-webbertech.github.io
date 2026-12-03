@@ -132,10 +132,28 @@ In another terminal, run `curl -fsS http://localhost:8080/actuator/health` and c
 
 ## Step 2: Deploy MySQL and verify the application in Kubernetes
 
-From the website repository root, change into the directory containing the five MySQL manifests listed under **Kubernetes files**. Edit the placeholder passwords in your local copy of `mysql-secret.yaml` before the first deployment. The ConfigMap supplies `myappdb` and `myappuser` by default. MySQL uses those settings and the Secret to initialize an empty volume. If `mysql-pvc` already contains a database, use the credentials and database configured in that instance.
+From the `gs-spring-boot` repository root, verify that you’re on the `jenkin_nexus_k8s_integration` branch and enter `k8s_deployment_scripts`.
+
+```text
+bash-3.2$ git branch
+  CSIT314_SESSION1_branch
+  gabby_branch
+* jenkin_nexus_k8s_integration
+  main
+
+bash-3.2$ cd k8s_deployment_scripts/
+bash-3.2$ ls
+deploy.sh                mysql-configmap.yaml    mysql-secret.yaml    nexus-deployment.yaml
+jenkins-deployment.yaml  mysql-deployment.yaml  mysql-service.yaml   nexus-service.yaml
+jenkins-service.yaml     mysql-pvc.yaml         network-policy.yaml
+
+bash-3.2$ pwd
+/Users/xiaofengli/code/gs-spring-boot/k8s_deployment_scripts
+```
+
+Edit the placeholder passwords in your local copy of `mysql-secret.yaml` before the first deployment. The ConfigMap supplies `myappdb` and `myappuser` by default. MySQL uses those settings and the Secret to initialize an empty volume. If `mysql-pvc` already contains a database, use the credentials and database configured in that instance.
 
 ```bash
-cd blog/md/courses/dev_ops/homework/scripts
 kubectl apply -f mysql-configmap.yaml -f mysql-secret.yaml -f mysql-pvc.yaml
 kubectl apply -f mysql-service.yaml -f mysql-deployment.yaml
 kubectl rollout status deployment/mysql --timeout=180s
