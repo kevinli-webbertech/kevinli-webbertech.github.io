@@ -269,6 +269,32 @@ This example shows the first lines of `deploy.sh` as it starts Minikube and pull
 
 ![Terminal output from deploy.sh showing Minikube startup and the base image pull](/blog/md/courses/dev_ops/k8s/images/deploy-script-minikube-start.svg)
 
+## Test services from your workstation
+
+`deploy.sh` creates the Kubernetes resources for MySQL, Jenkins, and Nexus. Run the port-forwards below separately to open localhost endpoints. The webapp Deployment is created in Step 1.
+
+- **Webapp on local port 8080** — `kubectl port-forward --address 127.0.0.1 deployment/webapp 8080:8080`. The health endpoint is `http://127.0.0.1:8080/actuator/health`. After configuring the Kubernetes Spring profile in Step 2, use the MySQL-backed API at `http://127.0.0.1:8080/api/messages`.
+- **Jenkins UI on local port 8083** — `kubectl port-forward --address 127.0.0.1 service/jenkins 8083:8080`. Open your browser at [http://127.0.0.1:8083](http://127.0.0.1:8083). The forward maps local port **8083** to Jenkins Service port **8080**.
+- **Nexus UI and Maven on port 8081** — Run `kubectl port-forward --address 127.0.0.1 service/nexus 8081:8081 8082:8082` and open [Nexus](http://127.0.0.1:8081).
+- **Nexus Docker registry on port 8082** — Enable the HTTP connector on port **8082** in the Nexus Docker hosted repository. For container image pushes and pulls from your workstation, use `127.0.0.1:8082` with the Nexus port-forward above running. Jenkins uses `nexus:8082` from inside Kubernetes.
+- **MySQL** — For an optional connection from a local MySQL client, run `kubectl port-forward --address 127.0.0.1 service/mysql-service 3307:3306` and connect over TCP to `127.0.0.1:3307` with your lab database credentials. The webapp uses `mysql-service:3306` inside Kubernetes.
+
+Keep each forward running in its own terminal and press Ctrl+C when finished. These addresses work from the workstation running `kubectl`. If the webapp forward from an earlier step is still running, reuse it.
+
+### Test the webapp's MySQL-backed API
+
+With the webapp forward running and the Kubernetes Spring profile configured, run these commands from another terminal:
+
+```bash
+curl -fsS http://127.0.0.1:8080/actuator/health
+curl -fsS -X POST http://127.0.0.1:8080/api/messages \
+  -H 'Content-Type: application/json' \
+  -d '{"content":"MySQL API smoke test"}'
+curl -fsS http://127.0.0.1:8080/api/messages
+```
+
+Expect the health response to include `"status":"UP"`. The POST returns the saved message with an ID. Confirm that the GET response contains that same ID and content, then match them against the direct MySQL query in Step 2 to verify the write reached MySQL.
+
 ## Jenkins setup
 
 1. Open Jenkins with `minikube service jenkins --url`.
