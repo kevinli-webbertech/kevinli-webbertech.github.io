@@ -265,7 +265,7 @@ chmod +x deploy.sh
 ./deploy.sh
 ```
 
-This example shows the first lines of `deploy.sh` as it starts Minikube and pulls the base image. Wait for the script to finish before running the checks under **Testing**.
+This example shows the first lines of `deploy.sh` as it starts Minikube and pulls the base image. Wait for the script to finish before running the checks under **Step 4: Testing**.
 
 ![Terminal output from deploy.sh showing Minikube startup and the base image pull](/blog/md/courses/dev_ops/k8s/images/deploy-script-minikube-start.svg)
 
@@ -325,7 +325,7 @@ Jenkins (and `docker` CLI testing from your workstation) then push images to the
 
 Kubernetes provides in-cluster networking and Service DNS. Jenkins can reach Nexus's Maven/API port at `http://nexus:8081` and its Docker hosted repository connector at `nexus:8082`; the web application reaches MySQL at `mysql-service:3306`. `network-policy.yaml` explicitly permits Jenkins-to-Nexus traffic on TCP 8081 and 8082, and Jenkins/webapp-to-MySQL traffic on TCP 3306, when the CNI supports NetworkPolicy enforcement.
 
-## Testing
+## Step 4: Testing
 
 ```bash
 kubectl get pods,deployments,svc,pvc,networkpolicy
