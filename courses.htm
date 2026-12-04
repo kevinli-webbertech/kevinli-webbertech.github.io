@@ -6,7 +6,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="css/index.css?v=shared-typography-3">
     <link rel="stylesheet" href="css/tree.css" />
-	<link rel="stylesheet" href="css/blog.css?v=sidebar-fit-3" />
+	<link rel="stylesheet" href="css/blog.css?v=tablet-course-menu" />
 
 	<!---The followings are needed for authentication -->
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/core.js"></script>
@@ -1011,10 +1011,6 @@
 			</li>	
 		</ul>
 	</div>
-	<div class="sidebar_notice">
-		<h3>Notices</h3>
-		<iframe src="notices.html" title="Notices" width="100%" height="520" frameborder="0"></iframe>
-	</div>
   </div>
 
   <div class="column right">
@@ -1027,8 +1023,7 @@
                 <li><a href="html/trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="courses.htm">Courses</a></li>
                 <li><a href="html/investment.html">Investment</a></li>
-                <li><a href="html/philosophy.html">philosophy</a></li>
-                <li><a href="html/about_me.html">about me</a></li>
+                <li><a href="html/watchlist.html">Watchlist</a></li>
             </ul>
        </nav>
  
@@ -1055,6 +1050,10 @@
   </div> <!-- Right column -->
 
 </div> <!--end of row-->
+<section class="sidebar_notice" aria-label="Notices">
+	<h3>Notices</h3>
+	<iframe src="notices.html" title="Notices" width="100%" height="520" frameborder="0"></iframe>
+</section>
 <div class="row">
 	<footer class="footer" id=""> 
 		Copyright@Webbertech.com
@@ -1358,7 +1357,9 @@
 			}
 			node = node.parentElement;
 		}
-		target.scrollIntoView({ behavior: "smooth", block: "nearest" });
+		if (!window.matchMedia("(max-width: 1280px)").matches) {
+			target.scrollIntoView({ behavior: "smooth", block: "nearest" });
+		}
 	}
 
 	function openCourseInViewer(href, sourceLink) {
@@ -1370,6 +1371,9 @@
 		highlightSidebarLink(href, sourceLink);
 		if (cardsSection) cardsSection.style.display = "none";
 		viewerSection.style.display = "block";
+		if (window.matchMedia("(max-width: 1280px)").matches) {
+			viewerSection.scrollIntoView({ block: "start" });
+		}
 	}
 
 	document.getElementById("course-viewer-back").addEventListener("click", function() {

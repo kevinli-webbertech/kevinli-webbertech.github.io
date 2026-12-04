@@ -4,9 +4,13 @@
     const width = Math.floor(frame.getBoundingClientRect().width);
     if (width < 1) return;
     const url = new URL(frame.src);
-    if (url.searchParams.get('width') === String(width)) return;
+    const height = frame.hasAttribute('data-fred-fit-height')
+      ? Math.max(1, Math.floor(frame.getBoundingClientRect().height) - 50)
+      : 475;
+    if (url.searchParams.get('width') === String(width) &&
+        url.searchParams.get('height') === String(height)) return;
     url.searchParams.set('width', String(width));
-    url.searchParams.set('height', '475');
+    url.searchParams.set('height', String(height));
     frame.src = url.href;
   }
   document.querySelectorAll('iframe[data-fred-chart]').forEach(function (frame) {
@@ -19,7 +23,12 @@
     }
   });
 
-  const indexNames = { NASDAQ100: 'Nasdaq 100', SP500: 'S&P 500', DJIA: 'Dow Jones Industrial Average (DJI)' };
+  const indexNames = {
+    NASDAQ100: 'Nasdaq 100',
+    SP500: 'S&P 500',
+    DJIA: 'Dow Jones Industrial Average (DJI)',
+    NASDAQSOX: 'PHLX Semiconductor Index (SOX)'
+  };
   document.querySelectorAll('[data-index-series]').forEach(function (button) {
     button.addEventListener('click', function () {
       const series = button.dataset.indexSeries;

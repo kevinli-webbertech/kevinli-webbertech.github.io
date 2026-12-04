@@ -6,52 +6,45 @@
     <title>Investment | Kevin Li</title>
     <link rel="stylesheet" href="../css/index.css?v=shared-typography-3">
     <style>
-        .meeting-transcript {
-            max-width: 45rem;
-            margin: 1rem .75rem 1.5rem;
-            padding: clamp(1rem, 3vw, 1.75rem);
-            border: 1px solid #c8d9e8;
-            border-radius: 1rem;
-            background: #edf4fa;
-            color: #172d45;
-        }
 
-        .meeting-transcript .transcript-details {
-            margin: 0 0 .875rem;
-            color: #38536f;
-            font-size: .9rem;
-            text-wrap: pretty;
-        }
-
-        .transcript-downloads {
+        .investment-research {
             display: grid;
-            gap: .625rem;
+            grid-template-columns: minmax(0, 1fr);
+            gap: .875rem;
+            margin: 0 .75rem 1.5rem;
+            padding: 0;
+            list-style: none;
         }
 
-        .transcript-downloads a {
-            display: block;
-            min-height: 2.75rem;
-            padding: .625rem .875rem;
-            border: 1px solid #224a73;
-            border-radius: .5rem;
-            background: #fff;
-            color: #224a73;
-            font-weight: 600;
-            text-decoration: none;
+        .investment-research > section {
+            padding: 1rem;
+            border: 1px solid #c8d9e8;
+            border-radius: .75rem;
         }
 
-        .transcript-downloads a:first-child {
-            background: #224a73;
-            color: #fff;
+        .investment-research h2 {
+            margin-top: 0;
         }
 
-        .transcript-downloads a:hover {
-            text-decoration: underline;
+        .investment-research ul {
+            padding-inline-start: 1.25rem;
         }
 
-        .transcript-downloads a:focus-visible {
-            outline: 2px solid #224a73;
-            outline-offset: 3px;
+        .investment-research li + li {
+            margin-top: .75rem;
+        }
+
+
+        @media (min-width: 40rem) {
+            .investment-research {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 72rem) {
+            .investment-research {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
         }
     </style>
 </head>
@@ -65,45 +58,55 @@
                 <li><a href="trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="../courses.htm">Courses</a></li>
                 <li><a href="investment.html" aria-current="page">Investment</a></li>
-                <li><a href="philosophy.html">philosophy</a></li>
-                <li><a href="about_me.html">about me</a></li>
+                <li><a href="watchlist.html">Watchlist</a></li>
             </ul>
         </nav>
         <main class="content rcorners">
             <h1>Investment</h1>
-            <section class="meeting-transcript" aria-label="Zoom transcript">
-                <p class="transcript-details"><time datetime="2026-12-02">December 2, 2026</time> &middot; Mandarin Chinese transcript</p>
-                <div class="transcript-downloads">
-                    <a href="../blog/md/investment/zoom-investment-session-2026-12-02.pdf" hreflang="zh-Hans" type="application/pdf" download>
-                        Why Retail Investors Keep Losing Money in the Stock Market | <span lang="zh-Hans">为什么散户总在股市里亏钱？</span> (PDF)
-                    </a>
-                    <a href="../blog/md/investment/zoom-investment-session-2026-12-02.md" hreflang="zh-Hans" download>
-                        Why Retail Investors Keep Losing Money in the Stock Market | <span lang="zh-Hans">为什么散户总在股市里亏钱？</span> (Markdown)
-                    </a>
-                </div>
-            </section>
-            <ul>
-                <li>
-                    REITs and REIT ETF Research
-                    (<a href="../blog/html/investment/REITs_Research_Expanded.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
-                    <a href="../blog/html/investment/REITs_Research_Expanded_EN.html" hreflang="en">English</a>)
-                </li>
-                <li>
-                    Dividend &amp; Income ETFs (SCHD, SPHQ &amp; More)
-                    (<a href="../blog/html/investment/income_focused_etf.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
-                    <a href="../blog/html/investment/income_focused_etf_EN.html" hreflang="en">English</a>)
-                </li>
-                <li>
-                    CoreWeave and the Neocloud Industry
-                    (<a href="../blog/html/investment/CoreWeave_Neocloud_Updated_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
-                    <a href="../blog/html/investment/CoreWeave_Neocloud_Updated_EN.html" hreflang="en">English</a>)
-                </li>
-                <li>
-                    SpaceX and AI Computing Infrastructure
-                    (<a href="../blog/html/investment/SpaceX_AI_Infrastructure_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
-                    <a href="../blog/html/investment/SpaceX_AI_Infrastructure_EN.html" hreflang="en">English</a>)
-                </li>
-            </ul>
+            <div class="investment-research">
+                <section aria-labelledby="youtube-blog">
+                    <h2 id="youtube-blog">YouTube Blog</h2>
+                    <ul>
+                        <li>
+                            <a href="https://www.youtube.com/watch?v=E-XGmI_-QDI">
+                                Why Retail Investors Keep Losing Money in the Stock Market | <span lang="zh-Hans">为什么散户总在股市里亏钱？</span>
+                            </a>
+                            &middot; <a href="../blog/md/investment/zoom-investment-session-2026-12-02.pdf" hreflang="zh-Hans" type="application/pdf" download>Script</a>
+                            &middot; <time datetime="2026-12-02">December 2, 2026</time> (CN)
+                        </li>
+                    </ul>
+                </section>
+                <section aria-labelledby="company-research">
+                    <h2 id="company-research">Company Research</h2>
+                    <ul>
+                        <li>
+                            CoreWeave and the Neocloud Industry
+                            (<a href="../blog/html/investment/CoreWeave_Neocloud_Updated_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
+                            <a href="../blog/html/investment/CoreWeave_Neocloud_Updated_EN.html" hreflang="en">English</a>)
+                        </li>
+                        <li>
+                            SpaceX and AI Computing Infrastructure
+                            (<a href="../blog/html/investment/SpaceX_AI_Infrastructure_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
+                            <a href="../blog/html/investment/SpaceX_AI_Infrastructure_EN.html" hreflang="en">English</a>)
+                        </li>
+                    </ul>
+                </section>
+                <section aria-labelledby="fin-products">
+                    <h2 id="fin-products">FIN Products and Strategies</h2>
+                    <ul>
+                        <li>
+                            REITs and REIT ETF Research
+                            (<a href="../blog/html/investment/REITs_Research_Expanded.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
+                            <a href="../blog/html/investment/REITs_Research_Expanded_EN.html" hreflang="en">English</a>)
+                        </li>
+                        <li>
+                            Dividend &amp; Income ETFs (SCHD, SPHQ &amp; More)
+                            (<a href="../blog/html/investment/income_focused_etf.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
+                            <a href="../blog/html/investment/income_focused_etf_EN.html" hreflang="en">English</a>)
+                        </li>
+                    </ul>
+                </section>
+            </div>
         </main>
     </div>
     <footer class="footer">Copyright@Webbertech.com</footer>

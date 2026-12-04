@@ -2,22 +2,23 @@
 <html>
 
 <head>
-	<title>market watcher</title>
+	<title>Nebula Research</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="css/index.css?v=shared-typography-3">
+	<link rel="stylesheet" href="css/index.css?v=home-chart-headings">
+	<script src="js/fred-charts.js?v=responsive-charts" defer></script>
   <link rel="stylesheet" href="css/latest-changes.css">
   <script src="js/latest-changes.js?v=pinned-announcement" defer></script>
 </head>
 
 <body>
- <div class="row">
+ <div class="row home-layout">
   <div class="column left" id= "left_sidebar">
-    <h2>Kevin's Blog</h2>
+    <h2 class="home-sidebar-brand">Nebula Research</h2>
 
     <div id="sidebar">
 		<ul>
 			<li><a href="https://fred.stlouisfed.org/docs/api/fred/">FRED API</a></li>
-			<li><a href="#job_data">FRED Data</a></li>
+			<li><a href="#fed_data">FRED Data</a></li>
 		</ul>
 	</div>
 
@@ -44,8 +45,14 @@
   </div>
 
   <div class="column right">
-       <nav id="nav_menu">
-            <ul>
+       <nav id="nav_menu" aria-label="Main navigation">
+            <button type="button" class="home-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="home-menu-links" hidden>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <path d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+            <a class="home-menu-brand" href="index.html">Nebula Research</a>
+            <ul id="home-menu-links">
                 <li><a href="index.html">home</a></li>
                 <li><a href="html/indicator.html">indicator</a></li>
                 <li><a href="html/news.html">news</a></li>
@@ -53,8 +60,7 @@
                 <li><a href="html/trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="courses.htm">Courses</a></li>
                 <li><a href="html/investment.html">Investment</a></li>
-                <li><a href="html/philosophy.html">philosophy</a></li>
-                <li><a href="html/about_me.html">about me</a></li>
+                <li><a href="html/watchlist.html">Watchlist</a></li>
             </ul>
        </nav>
 
@@ -63,7 +69,7 @@
 			         https://www.tradingview.com/markets/world-economy/countries/united-states/?category=txs
 	  -->
 	  <div class="content grid-container">
-		  <h2> US Economy Overview </h2>
+		  <h2>U.S. Economy Overview</h2>
 		  	<section class="" id="">
 			 <!-- TradingView Widget BEGIN -->
 				<div class="tradingview-widget-container rcorners">
@@ -100,7 +106,7 @@
 				<!-- TradingView Widget END -->
 		  	</section>
 
-			<h2> US ETF Overview </h2>
+			<h2>U.S. ETF Overview</h2>
 			<section class="" id="">
 				<!-- TradingView Widget BEGIN -->
 				   <div class="tradingview-widget-container rcorners">
@@ -145,7 +151,7 @@
 				<div class="tradingview-widget-container">
 					<div class="tradingview-widget-container__widget"></div>
 					<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>{
-  "width": 1000,
+  "width": "100%",
   "height": 550,
   "symbolsGroups": [
     {
@@ -279,71 +285,71 @@
 			</section>
 
 			<!-- the following are coming from the data from https://fred.stlouisfed.org/ -->
-			<h2>Macro Overview US Market</h2>
+			<h2>U.S. Macro Overview</h2>
 
-			<div class="content grid-container fred-charts">
-				<section class="grid-flow" id="fed_data">
+			<div class="content grid-container fred-charts" id="fed_data">
+				<section class="grid-flow">
 					<div id="unemployment_rate">
 						<h3>Unemployment Rate</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CbVc&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CbVc&amp;width=670&amp;height=475" title="FRED: Unemployment rate" loading="lazy"></iframe>
 					</div>
 
 					<div id="nonfarm_payroll">
-						<h3>Total Nonfarm Payroll</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFXY&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<h3>Total Nonfarm Payrolls</h3>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFXY&amp;width=670&amp;height=475" title="FRED: Total nonfarm payroll" loading="lazy"></iframe>
 					</div>
 				</section>
 
-				<section class="grid-flow" id="fed_data">
+				<section class="grid-flow">
 					<div id="GDP per capita">
-						<h3>Real GDP per capita</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFZt&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<h3>Real GDP per Capita</h3>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFZt&amp;width=670&amp;height=475" title="FRED: Real GDP per capita" loading="lazy"></iframe>
 					</div>
 
 					<div id="CPI_all_items">
-						<h3>CPI- All Urban Consumers: All Items U.S. City Avg</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1Ck2m&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<h3>CPI for All Urban Consumers (U.S. City Average)</h3>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1Ck2m&amp;width=670&amp;height=475" title="FRED: Consumer price index" loading="lazy"></iframe>
 					</div>
 				</section>
 
-				<section class="grid-flow" id="fed_data">
+				<section class="grid-flow">
 					<div id="fed_effective_rate">
 						<h3>Federal Funds Effective Rate</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1JasA&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1JasA&amp;width=670&amp;height=475" title="FRED: Federal funds effective rate" loading="lazy"></iframe>
 					</div>
 
 					<div id="ten_year_interest_rate">
-						<h3>10-Year Real Interest Rate </h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFZN&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<h3>10-Year Real Interest Rate</h3>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFZN&amp;width=670&amp;height=475" title="FRED: 10-year real interest rate" loading="lazy"></iframe>
 					</div>
 				</section>
 
-				<section class="grid-flow" id="fed_data">
+				<section class="grid-flow">
 					<div id="DRSFRMACBS">
-						<h3>Delinquency Rate- Single-Family Mortgages. All Comm Banks</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1DSkd&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<h3>Single-Family Mortgage Delinquency Rate at Commercial Banks</h3>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1DSkd&amp;width=670&amp;height=475" title="FRED: Single-family mortgage delinquency rate" loading="lazy"></iframe>
 					</div>
 
 					<div id="DRALACBN">
-						<h3>Delinquency Rate on All Loans, All Commercial Banks</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1Fcm8&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<h3>Loan Delinquency Rate at Commercial Banks</h3>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1Fcm8&amp;width=670&amp;height=475" title="FRED: Commercial bank loan delinquency rate" loading="lazy"></iframe>
 					</div>
 				</section>
 
-				<section class="grid-flow" id="fed_data">
+				<section class="grid-flow">
 					<div id="M1">
-						<h3>M1 Supply</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFZ2&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<h3>M1 Money Supply</h3>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFZ2&amp;width=670&amp;height=475" title="FRED: M1 money supply" loading="lazy"></iframe>
 					</div>
 
 					<div id="M2">
-						<h3>M2 Supply</h3>
-						<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFYJ&width=670&height=475" scrolling="no" frameborder="0" allowTransparency="true" loading="lazy"></iframe>
+						<h3>M2 Money Supply</h3>
+						<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CFYJ&amp;width=670&amp;height=475" title="FRED: M2 money supply" loading="lazy"></iframe>
 					</div>
 				</section>
 			</div>
 
-			<h2> US Stocks</h2>
+			<h2>U.S. Stocks</h2>
 			<section class="" id="us_stocks_screen">
 
 				<!-- TradingView Widget BEGIN -->
@@ -351,7 +357,7 @@
 			      <div class="tradingview-widget-container__widget"></div>
 			      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-screener.js" async>
 			      {
-			      "width": 1300,
+			      "width": "100%",
 			      "height": 800,
 			      "defaultColumn": "overview",
 			      "defaultScreen": "most_capitalized",
@@ -366,7 +372,7 @@
 			</section>
 
 		  <section class="" id="Google_analytics">
-			  <h2><!-- Google Analytics --></h2>
+			  <!-- Google Analytics -->
 			  <!-- TradingView Widget BEGIN -->
 			  <div class="tradingview-widget-container one_column">
 				  <div class="tradingview-widget-container__widget"></div>
@@ -394,5 +400,13 @@
 	</footer>
 </div>
 <script src="js/bookmark.js"></script>
+<script>
+    const homeMenuToggle = document.querySelector(".home-menu-toggle");
+    homeMenuToggle.hidden = false;
+    homeMenuToggle.addEventListener("click", () => {
+        const isOpen = homeMenuToggle.getAttribute("aria-expanded") === "true";
+        homeMenuToggle.setAttribute("aria-expanded", String(!isOpen));
+    });
+</script>
 </body>
 </html>

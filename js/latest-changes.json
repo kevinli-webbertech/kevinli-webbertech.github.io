@@ -1,5 +1,10 @@
 [
   {
+    "sha": "8b4acea6",
+    "date": "2026-12-03T18:01:47-05:00",
+    "message": "Show Kubernetes deployment directory in Step 2"
+  },
+  {
     "sha": "c426ce64",
     "date": "2026-12-03T17:49:36-05:00",
     "message": "Mark final project Step 1 optional"
@@ -18,10 +23,5 @@
     "sha": "7498d634",
     "date": "2026-12-03T16:37:09-05:00",
     "message": "Number Jenkins setup as step three"
-  },
-  {
-    "sha": "3e56b9f3",
-    "date": "2026-12-03T16:31:24-05:00",
-    "message": "Document localhost access and webapp API testing"
   }
 ]

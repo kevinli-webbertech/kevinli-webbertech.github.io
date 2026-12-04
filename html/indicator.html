@@ -5,15 +5,15 @@
 	<title>Market Indicators | Kevin Li</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="../css/index.css?v=shared-typography-3">
-	<link rel="stylesheet" href="../css/indicator.css?v=index-selector-5">
-  <script src="../js/fred-charts.js?v=index-selector-1" defer></script>
+	<link rel="stylesheet" href="../css/indicator.css?v=responsive-fred">
+  <script src="../js/fred-charts.js?v=semiconductor-index" defer></script>
 </head>
 
 <body class="indicator-page">
  <div class="row">
   <div class="column left" id= "left_sidebar">
     <h2>Market Indicators</h2>
-    <nav id="indicator" aria-label="Indicator topics"><ul><li><a href="#indices">Major Indices and Indicators</a></li><li><a href="#job_data">Job Data</a></li><li><a href="#personal_finance">Personal Finance</a></li><li><a href="#housing_sales">Housing Sales</a></li><li><a href="#car_sales">Vehicle Sales</a></li><li><a href="#retails">Retail Sales</a></li><li><a href="#housing_supply">Housing Supply</a></li><li><a href="#durable_goods">Durable Goods Orders</a></li><li><a href="#economic_growth">Economic Growth</a></li><li><a href="#copper_ppi">Copper and Producer Prices</a></li><li><a href="#oil_cpi">Oil and Consumer Prices</a></li><li><a href="#inflation_expectations">Inflation Expectations</a></li><li><a href="#interest_rates">US Interest Rates</a></li><li><a href="#credit_risk">Credit Spreads and Volatility</a></li><li><a href="#live_markets">Stocks and Quotes</a></li></ul></nav>
+    <nav id="indicator" aria-label="Indicator topics"><ul><li><a href="#indices">Major Indices and Indicators</a></li><li><a href="#job_data">Job Data</a></li><li><a href="#personal_finance">Personal Finance</a></li><li><a href="#housing_sales">Housing Sales</a></li><li><a href="#car_sales">Vehicle Sales</a></li><li><a href="#retails">Retail Sales</a></li><li><a href="#housing_supply">Housing Supply</a></li><li><a href="#durable_goods">Durable Goods Orders</a></li><li><a href="#economic_growth">Economic Growth</a></li><li><a href="#copper_ppi">Copper and Producer Prices</a></li><li><a href="#oil_cpi">Oil and Consumer Prices</a></li><li><a href="#inflation_expectations">Inflation Expectations</a></li><li><a href="#interest_rates">US Interest Rates</a></li><li><a href="#credit_risk">Credit Spreads and Volatility</a></li><li><a href="#sector_etfs">U.S. Sector ETFs</a></li><li><a href="#live_markets">Stocks and Quotes</a></li></ul></nav>
     <p></p>
   </div>
 
@@ -27,8 +27,7 @@
                 <li><a href="trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="../courses.htm">Courses</a></li>
                 <li><a href="investment.html">Investment</a></li>
-                <li><a href="philosophy.html">philosophy</a></li>
-                <li><a href="about_me.html">about me</a></li>
+                <li><a href="watchlist.html">Watchlist</a></li>
             </ul>
        </nav>
 
@@ -39,111 +38,220 @@
 <button type="button" data-index-series="NASDAQ100" aria-pressed="false">Nasdaq 100</button>
 <button type="button" data-index-series="SP500" aria-pressed="true">S&amp;P 500</button>
 <button type="button" data-index-series="DJIA" aria-pressed="false">Dow Jones (DJI)</button>
+<button type="button" data-index-series="NASDAQSOX" aria-pressed="false">PHLX Semiconductor (SOX)</button>
 </div>
 <h3 id="selected-index-title">S&amp;P 500</h3><p class="chart-description">Daily index observations; not a real-time quote.</p>
-<iframe id="selected-index-chart" data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=SP500&amp;width=670&amp;height=475" title="FRED: S&amp;P 500" width="670" height="525" loading="lazy"></iframe>
+<iframe id="selected-index-chart" data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=SP500&amp;width=670&amp;height=475" title="FRED: S&amp;P 500" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a id="selected-index-source" href="https://fred.stlouisfed.org/series/SP500" target="_blank" rel="noopener noreferrer">Open SP500 on FRED &rarr;</a></p>
+<p class="chart-source"><a href="https://www.tradingview.com/symbols/TVC-RUT/" target="_blank" rel="noopener noreferrer">Open Russell 2000 (RUT) on TradingView &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="job_data"><h2>Job Data</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Nonfarm Payrolls</h3><p class="chart-description">Employment level, seasonally adjusted.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PAYEMS&amp;width=670&amp;height=475" title="FRED: Nonfarm Payrolls" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PAYEMS&amp;width=670&amp;height=475" title="FRED: Nonfarm Payrolls" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/PAYEMS" target="_blank" rel="noopener noreferrer">Open PAYEMS on FRED &rarr;</a></p>
 </article>
 <article class="indicator-card fred-card">
 <h3>Unemployment Rate</h3><p class="chart-description">Percentage of the labor force, seasonally adjusted.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=UNRATE&amp;width=670&amp;height=475" title="FRED: Unemployment Rate" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=UNRATE&amp;width=670&amp;height=475" title="FRED: Unemployment Rate" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/UNRATE" target="_blank" rel="noopener noreferrer">Open UNRATE on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="personal_finance"><h2>Personal Finance</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Personal Saving Rate</h3><p class="chart-description">Personal saving as a percentage of disposable personal income.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PSAVERT&amp;width=670&amp;height=475" title="FRED: Personal Saving Rate" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PSAVERT&amp;width=670&amp;height=475" title="FRED: Personal Saving Rate" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/PSAVERT" target="_blank" rel="noopener noreferrer">Open PSAVERT on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="housing_sales"><h2>Housing Sales</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>New Home Sales</h3><p class="chart-description">New single-family houses sold; seasonally adjusted annual rate.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=HSN1F&amp;width=670&amp;height=475" title="FRED: New Home Sales" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=HSN1F&amp;width=670&amp;height=475" title="FRED: New Home Sales" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/HSN1F" target="_blank" rel="noopener noreferrer">Open HSN1F on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>Active Home Listings</h3><p class="chart-description">U.S. homes actively listed for sale.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=ACTLISCOUUS&amp;width=670&amp;height=475" title="FRED: Active Home Listings" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/ACTLISCOUUS" target="_blank" rel="noopener noreferrer">Open ACTLISCOUUS on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="car_sales"><h2>Vehicle Sales</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Total Vehicle Sales</h3><p class="chart-description">Seasonally adjusted annual rate.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=TOTALSA&amp;width=670&amp;height=475" title="FRED: Total Vehicle Sales" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=TOTALSA&amp;width=670&amp;height=475" title="FRED: Total Vehicle Sales" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/TOTALSA" target="_blank" rel="noopener noreferrer">Open TOTALSA on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="retails"><h2>Retail Sales</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Retail and Food Services Sales</h3><p class="chart-description">Nominal sales, seasonally adjusted; not inflation-adjusted.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=RSAFS&amp;width=670&amp;height=475" title="FRED: Retail and Food Services Sales" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=RSAFS&amp;width=670&amp;height=475" title="FRED: Retail and Food Services Sales" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/RSAFS" target="_blank" rel="noopener noreferrer">Open RSAFS on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>Nonstore Retail Sales</h3><p class="chart-description">Monthly advance sales for nonstore retailers.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=RSNSR&amp;width=670&amp;height=475" title="FRED: Nonstore Retail Sales" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/RSNSR" target="_blank" rel="noopener noreferrer">Open RSNSR on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>Retail E-Commerce Sales</h3><p class="chart-description">Quarterly online retail sales, seasonally adjusted.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=ECOMSA&amp;width=670&amp;height=475" title="FRED: Retail E-Commerce Sales" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/ECOMSA" target="_blank" rel="noopener noreferrer">Open ECOMSA on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="housing_supply"><h2>Housing Supply</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Months of New Home Supply</h3><p class="chart-description">Months of supply, seasonally adjusted.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=MSACSR&amp;width=670&amp;height=475" title="FRED: Months of New Home Supply" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=MSACSR&amp;width=670&amp;height=475" title="FRED: Months of New Home Supply" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/MSACSR" target="_blank" rel="noopener noreferrer">Open MSACSR on FRED &rarr;</a></p>
 </article>
 <article class="indicator-card fred-card">
 <h3>Housing Starts</h3><p class="chart-description">New privately owned housing units started.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=HOUST&amp;width=670&amp;height=475" title="FRED: Housing Starts" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=HOUST&amp;width=670&amp;height=475" title="FRED: Housing Starts" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/HOUST" target="_blank" rel="noopener noreferrer">Open HOUST on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>20-City Home Price Index</h3><p class="chart-description">Seasonally adjusted Case-Shiller index for 20 metropolitan areas.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=SPCS20RSA&amp;width=670&amp;height=475" title="FRED: 20-City Home Price Index" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/SPCS20RSA" target="_blank" rel="noopener noreferrer">Open SPCS20RSA on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="durable_goods"><h2>Durable Goods Orders</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Durable Goods Orders</h3><p class="chart-description">Manufacturers&#8217; new orders; this is not a PMI survey.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DGORDER&amp;width=670&amp;height=475" title="FRED: Durable Goods Orders" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DGORDER&amp;width=670&amp;height=475" title="FRED: Durable Goods Orders" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/DGORDER" target="_blank" rel="noopener noreferrer">Open DGORDER on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>Empire State Manufacturing Survey</h3><p class="chart-description">New York Fed general business conditions diffusion index for manufacturers in New York State.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=GACDISA066MSFRBNY&amp;width=670&amp;height=475" title="FRED: Empire State Manufacturing Survey" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/GACDISA066MSFRBNY" target="_blank" rel="noopener noreferrer">Open GACDISA066MSFRBNY on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="economic_growth"><h2>Economic Growth</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Weekly Economic Index</h3><p class="chart-description">Weekly activity index; distinct from reported GDP growth.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=WEI&amp;width=670&amp;height=475" title="FRED: Weekly Economic Index" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=WEI&amp;width=670&amp;height=475" title="FRED: Weekly Economic Index" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/WEI" target="_blank" rel="noopener noreferrer">Open WEI on FRED &rarr;</a></p>
 </article>
 <article class="indicator-card fred-card">
 <h3>Real GDP</h3><p class="chart-description">Inflation-adjusted GDP level. Use FRED&#8217;s Edit Graph controls to view a growth-rate transformation.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=GDPC1&amp;width=670&amp;height=475" title="FRED: Real GDP" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=GDPC1&amp;width=670&amp;height=475" title="FRED: Real GDP" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/GDPC1" target="_blank" rel="noopener noreferrer">Open GDPC1 on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="copper_ppi"><h2>Copper and Producer Prices</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Global Copper Price</h3><p class="chart-description">Monthly price in US dollars per metric ton; not a copper/gold ratio.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PCOPPUSDM&amp;width=670&amp;height=475" title="FRED: Global Copper Price" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PCOPPUSDM&amp;width=670&amp;height=475" title="FRED: Global Copper Price" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/PCOPPUSDM" target="_blank" rel="noopener noreferrer">Open PCOPPUSDM on FRED &rarr;</a></p>
 </article>
 <article class="indicator-card fred-card">
 <h3>All-Commodities PPI</h3><p class="chart-description">Producer-price index; this is not a ready-made copper/gold comparison.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PPIACO&amp;width=670&amp;height=475" title="FRED: All-Commodities PPI" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PPIACO&amp;width=670&amp;height=475" title="FRED: All-Commodities PPI" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/PPIACO" target="_blank" rel="noopener noreferrer">Open PPIACO on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="oil_cpi"><h2>Oil and Consumer Prices</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>WTI Crude Oil</h3><p class="chart-description">Daily WTI spot price; not an oil/gold ratio.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DCOILWTICO&amp;width=670&amp;height=475" title="FRED: WTI Crude Oil" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DCOILWTICO&amp;width=670&amp;height=475" title="FRED: WTI Crude Oil" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/DCOILWTICO" target="_blank" rel="noopener noreferrer">Open DCOILWTICO on FRED &rarr;</a></p>
 </article>
 <article class="indicator-card fred-card">
 <h3>Consumer Price Index</h3><p class="chart-description">Seasonally adjusted price-index level, not year-over-year inflation.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=CPIAUCSL&amp;width=670&amp;height=475" title="FRED: Consumer Price Index" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=CPIAUCSL&amp;width=670&amp;height=475" title="FRED: Consumer Price Index" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/CPIAUCSL" target="_blank" rel="noopener noreferrer">Open CPIAUCSL on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="inflation_expectations"><h2>Inflation Expectations</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>10-Year Breakeven Inflation</h3><p class="chart-description">Market-based inflation compensation; not a forecast of the Fed&#8217;s policy rate.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=T10YIE&amp;width=670&amp;height=475" title="FRED: 10-Year Breakeven Inflation" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=T10YIE&amp;width=670&amp;height=475" title="FRED: 10-Year Breakeven Inflation" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/T10YIE" target="_blank" rel="noopener noreferrer">Open T10YIE on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="interest_rates"><h2>US Interest Rates</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Federal Funds Effective Rate</h3><p class="chart-description">Monthly effective rate, not the target-range upper limit.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=FEDFUNDS&amp;width=670&amp;height=475" title="FRED: Federal Funds Effective Rate" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=FEDFUNDS&amp;width=670&amp;height=475" title="FRED: Federal Funds Effective Rate" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/FEDFUNDS" target="_blank" rel="noopener noreferrer">Open FEDFUNDS on FRED &rarr;</a></p>
 </article>
 <article class="indicator-card fred-card">
 <h3>10-Year Treasury Yield</h3><p class="chart-description">Daily constant-maturity Treasury yield.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DGS10&amp;width=670&amp;height=475" title="FRED: 10-Year Treasury Yield" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DGS10&amp;width=670&amp;height=475" title="FRED: 10-Year Treasury Yield" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener noreferrer">Open DGS10 on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>Federal Funds Target Range Upper Limit</h3><p class="chart-description">Daily upper bound of the FOMC target range.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DFEDTARU&amp;width=670&amp;height=475" title="FRED: Federal Funds Target Range Upper Limit" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/DFEDTARU" target="_blank" rel="noopener noreferrer">Open DFEDTARU on FRED &rarr;</a></p>
 </article></div></section>
 <section class="indicator-topic" id="credit_risk"><h2>Credit Spreads and Volatility</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>US High-Yield Credit Spread</h3><p class="chart-description">ICE BofA US High Yield option-adjusted spread.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=BAMLH0A0HYM2&amp;width=670&amp;height=475" title="FRED: US High-Yield Credit Spread" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=BAMLH0A0HYM2&amp;width=670&amp;height=475" title="FRED: US High-Yield Credit Spread" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" target="_blank" rel="noopener noreferrer">Open BAMLH0A0HYM2 on FRED &rarr;</a></p>
 </article>
 <article class="indicator-card fred-card">
 <h3>VIX</h3><p class="chart-description">Daily CBOE volatility index. Compare with the S&amp;P 500 chart above.</p>
-<iframe data-fred-chart src="https://fred.stlouisfed.org/graph/graph-landing.php?id=VIXCLS&amp;width=670&amp;height=475" title="FRED: VIX" width="670" height="525" loading="lazy"></iframe>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=VIXCLS&amp;width=670&amp;height=475" title="FRED: VIX" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener noreferrer">Open VIXCLS on FRED &rarr;</a></p>
 </article></div></section>
+<section class="indicator-topic" id="sector_etfs">
+<h2>U.S. Sector ETFs</h2>
+<div class="indicator-cards">
+<article class="indicator-card indicator-card-wide">
+<p class="chart-description">Choose one of the 11 Select Sector SPDR ETFs to view its price chart. These are ETF prices.</p>
+<div class="tradingview-widget-container">
+<div class="tradingview-widget-container__widget"></div>
+<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+{
+  "symbols": [
+    [
+      "Communication Services (XLC)",
+      "AMEX:XLC|12M"
+    ],
+    [
+      "Consumer Discretionary (XLY)",
+      "AMEX:XLY|12M"
+    ],
+    [
+      "Consumer Staples (XLP)",
+      "AMEX:XLP|12M"
+    ],
+    [
+      "Energy (XLE)",
+      "AMEX:XLE|12M"
+    ],
+    [
+      "Financials (XLF)",
+      "AMEX:XLF|12M"
+    ],
+    [
+      "Health Care (XLV)",
+      "AMEX:XLV|12M"
+    ],
+    [
+      "Industrials (XLI)",
+      "AMEX:XLI|12M"
+    ],
+    [
+      "Materials (XLB)",
+      "AMEX:XLB|12M"
+    ],
+    [
+      "Real Estate (XLRE)",
+      "AMEX:XLRE|12M"
+    ],
+    [
+      "Technology (XLK)",
+      "AMEX:XLK|12M"
+    ],
+    [
+      "Utilities (XLU)",
+      "AMEX:XLU|12M"
+    ]
+  ],
+  "chartOnly": false,
+  "width": "100%",
+  "height": 400,
+  "locale": "en",
+  "colorTheme": "light",
+  "autosize": false,
+  "showVolume": false,
+  "chartType": "line",
+  "dateRanges": [
+    "1m|30",
+    "3m|60",
+    "12m|1D",
+    "60m|1W",
+    "all|1M"
+  ]
+}
+</script>
+</div>
+<p class="chart-source"><a href="https://www.ssga.com/us/en/intermediary/capabilities/equities/sector-investing/select-sector-etfs" target="_blank" rel="noopener noreferrer">View fund details at State Street &rarr;</a></p>
+</article>
+</div>
+</section>
 <section class="indicator-topic" id="live_markets"><h2>Stock Watchlist and Market Quotes</h2><div class="indicator-cards"><article class="indicator-card" id="stocks">
 <h3 class="stock-tracking-title">Stock Tracking</h3>
 
@@ -234,6 +342,10 @@
         {
           "name": "FOREXCOM:DJI",
           "displayName": "Dow Jones (CFD)"
+        },
+        {
+          "name": "TVC:RUT",
+          "displayName": "Russell 2000"
         },
         {
           "name": "INDEX:NKY",
