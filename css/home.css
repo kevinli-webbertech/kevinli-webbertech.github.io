@@ -1,0 +1,116 @@
+.home-page {
+  margin: 0;
+  background: #f3f6fa;
+  color: #243447;
+}
+
+.home-page .home-layout {
+  display: grid;
+  grid-template-columns: minmax(15rem, 19rem) minmax(0, 1fr);
+  align-items: start;
+}
+
+.home-page .home-layout::after {
+  content: none;
+}
+
+.home-page #nav_menu {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  padding: .625rem clamp(1rem, 3vw, 2rem);
+  border-bottom: 1px solid #dce3ec;
+}
+
+.home-page #nav_menu .home-menu-brand {
+  display: block;
+}
+
+.home-page #nav_menu .home-menu-toggle:not([hidden]) {
+  display: inline-grid;
+}
+
+.home-page #nav_menu .home-menu-toggle:not([hidden])[aria-expanded="false"] ~ ul {
+  display: none;
+}
+
+.home-page #nav_menu ul {
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  flex-basis: 100%;
+  margin: 0;
+  overflow: visible;
+}
+
+.home-page #nav_menu li a {
+  border-radius: 6px;
+}
+
+.home-page .home-layout > .column {
+  position: static;
+  float: none;
+  width: auto;
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+}
+
+.home-page #left_sidebar {
+  padding: clamp(1rem, 3vw, 2rem);
+  background: #fff;
+  border-right: 1px solid #dce3ec;
+}
+
+.home-page .home-layout > .right {
+  background: transparent;
+}
+
+.home-page .content {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: transparent;
+}
+
+.home-page .home-panel {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(.875rem, 2vw, 1.375rem);
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.home-page .home-panel > h2,
+.home-page #left_sidebar h2 {
+  margin: 0 0 1rem;
+  font-size: 1.375rem;
+}
+
+.home-page .tradingview-widget-container {
+  width: 100%;
+  min-width: 0;
+}
+
+.home-page .footer {
+  width: auto;
+  margin: 0;
+  padding: 1.25rem clamp(1rem, 3vw, 2rem);
+  color: #536b85;
+}
+
+@media (max-width: 1280px) {
+  .home-page .home-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-page #left_sidebar {
+    border-right: 0;
+  }
+}

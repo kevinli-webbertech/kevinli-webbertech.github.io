@@ -1,20 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
 	<title>Nebula Research</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="css/index.css?v=shared-hamburger">
+    <link rel="stylesheet" href="css/home.css?v=desktop-hamburger">
     <script src="js/site-menu.js" defer></script>
 	<script src="js/fred-charts.js?v=vix-index" defer></script>
   <link rel="stylesheet" href="css/latest-changes.css">
   <script src="js/latest-changes.js?v=pinned-announcement" defer></script>
 </head>
 
-<body>
+<body class="home-page">
  <div class="row home-layout">
+       <nav id="nav_menu" aria-label="Main navigation">
+            <button type="button" class="home-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="home-menu-links" hidden>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <path d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+            <a class="home-menu-brand" href="index.html">Nebula Research</a>
+            <ul id="home-menu-links">
+                <li><a href="index.html" aria-current="page">home</a></li>
+                <li><a href="html/indicator.html">indicator</a></li>
+                <li><a href="html/watchlist.html">Watchlist</a></li>
+                <li><a href="html/news.html">news</a></li>
+
+                <li><a href="html/trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
+                <li><a href="courses.htm">Courses</a></li>
+                <li><a href="html/investment.html">Investment</a></li>
+            </ul>
+       </nav>
   <div class="column left" id= "left_sidebar">
-    <h2 class="home-sidebar-brand">Nebula Research</h2>
+    <h2>Market News</h2>
 
 	<div id="news">
 		<!-- TradingView Widget BEGIN -->
@@ -26,7 +45,7 @@
 			  "isTransparent": false,
 			  "largeChartUrl": "https://www.tradingview.com/widget-docs/widgets/news/top-stories/",
 			  "displayMode": "regular",
-			  "width": "300",
+			  "width": "100%",
 			  "height": "550",
 			  "colorTheme": "light",
 			  "locale": "en"
@@ -35,38 +54,19 @@
 	</div>
 		<!-- TradingView Widget END -->
 	</div>
-    <p></p>
   </div>
 
   <div class="column right">
-       <nav id="nav_menu" aria-label="Main navigation">
-            <button type="button" class="home-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="home-menu-links" hidden>
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
-                    <path d="M4 6h16M4 12h16M4 18h16"/>
-                </svg>
-            </button>
-            <a class="home-menu-brand" href="index.html">Nebula Research</a>
-            <ul id="home-menu-links">
-                <li><a href="index.html">home</a></li>
-                <li><a href="html/indicator.html">indicator</a></li>
-                <li><a href="html/watchlist.html">Watchlist</a></li>
-                <li><a href="html/news.html">news</a></li>
-
-                <li><a href="html/trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
-                <li><a href="courses.htm">Courses</a></li>
-                <li><a href="html/investment.html">Investment</a></li>
-            </ul>
-       </nav>
 
 
 	  <!-- https://www.tradingview.com/markets/world-economy/
 			         https://www.tradingview.com/markets/world-economy/countries/united-states/?category=txs
 	  -->
-	  <div class="content grid-container">
+	  <main class="content">
+            <section class="home-panel">
 		  <h2>U.S. Economy Overview</h2>
-		  	<section class="" id="">
 			 <!-- TradingView Widget BEGIN -->
-				<div class="tradingview-widget-container rcorners">
+				<div class="tradingview-widget-container">
 				  <div class="tradingview-widget-container__widget"></div>
 				  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-tickers.js" async>
 				  {
@@ -100,10 +100,10 @@
 				<!-- TradingView Widget END -->
 		  	</section>
 
-			<h2>U.S. ETF Overview</h2>
-			<section class="" id="">
+			<section class="home-panel">
+			    <h2>U.S. ETF Overview</h2>
 				<!-- TradingView Widget BEGIN -->
-				   <div class="tradingview-widget-container rcorners">
+				   <div class="tradingview-widget-container">
 					 <div class="tradingview-widget-container__widget"></div>
 					 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-tickers.js" async>
 					 {
@@ -138,7 +138,7 @@
 				   <!-- TradingView Widget END -->
 			</section>
 
-            <section id="indices" aria-labelledby="indices-heading">
+            <section class="home-panel" id="indices" aria-labelledby="indices-heading">
                 <h2 id="indices-heading">Major Indices and Indicators</h2>
                 <div class="fred-charts">
                     <div class="grid-flow">
@@ -159,7 +159,7 @@
                 </div>
             </section>
 
-            <section id="sector_etfs" aria-labelledby="sector-etfs-heading">
+            <section class="home-panel" id="sector_etfs" aria-labelledby="sector-etfs-heading">
                 <h2 id="sector-etfs-heading">U.S. Sector ETFs</h2>
                 <p class="chart-description">Choose one of the 11 Select Sector SPDR ETFs to view its price chart. These are ETF prices.</p>
                 <div class="tradingview-widget-container">
@@ -234,9 +234,10 @@
             </section>
 
 			<!-- the following are coming from the data from https://fred.stlouisfed.org/ -->
+			<section class="home-panel" id="fed_data">
 			<h2>U.S. Macro Overview</h2>
 
-			<div class="fred-charts" id="fed_data">
+			<div class="fred-charts">
 				<section class="grid-flow">
 					<div id="unemployment_rate">
 						<h3>Unemployment Rate</h3>
@@ -298,7 +299,9 @@
 				</section>
 			</div>
 
-		  <section class="" id="Google_analytics">
+            </section>
+
+		  <section id="Google_analytics">
 			  <!-- Google Analytics -->
 			  <!-- TradingView Widget BEGIN -->
 			  <div class="tradingview-widget-container one_column">
@@ -312,7 +315,7 @@
 			  </div>
 			  <!-- TradingView Widget END -->
 		  </section>
-	  </div> <!--end of content div-->
+	  </main>
 
   </div> <!-- Right column -->
 
