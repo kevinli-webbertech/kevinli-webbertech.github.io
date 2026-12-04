@@ -12,7 +12,6 @@
 .indicator-page #nav_menu { padding: 14px 24px; background: #fff; border-bottom: 1px solid #dce3ec; }
 .indicator-page #nav_menu ul { position: static; display: flex; flex-wrap: wrap; gap: 2px; margin: 0; padding: 0; background: transparent; }
 .indicator-page #nav_menu li { float: none; }
-.indicator-page #nav_menu li a { padding: 10px 14px; border-radius: 6px; }
 .indicator-page #nav_menu a[aria-current="page"] { background: #eaf1f8; color: #174c7b; }
 .indicator-page .content { margin: 0; padding: clamp(16px, 3vw, 36px); background: transparent; }
 .indicator-intro { margin-bottom: 28px; max-width: 850px; }
@@ -32,7 +31,6 @@
   .indicator-page #indicator ul { display: flex; flex-wrap: wrap; gap: 4px; }
   .indicator-page #indicator a { background: #f3f6fa; padding: 7px 10px; }
   .indicator-page #nav_menu { padding: 10px; }
-  .indicator-page #nav_menu li a { padding: 9px 11px; }
 }
 @media (prefers-reduced-motion: no-preference) { html:has(.indicator-page) { scroll-behavior: smooth; } }
 
@@ -53,8 +51,3 @@
 .indicator-page .fred-card iframe { display: block; width: 100%; height: clamp(340px, 55vw, 525px); border: 0; }
 
 .indicator-page .stock-tracking-title { font-weight: 700; }
-
-.index-selector { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
-.index-selector button { padding: 9px 14px; border: 1px solid #cbd8e5; border-radius: 6px; background: #fff; color: #243447; font: inherit; cursor: pointer; }
-.index-selector button[aria-pressed="true"] { background: #174c7b; color: #fff; border-color: #174c7b; }
-.index-selector button:focus-visible { outline: 3px solid #3979b1; outline-offset: 2px; }

@@ -4,20 +4,27 @@
     <meta charset="UTF-8">
     <link rel="canonical" href="https://kevinli-webbertech.github.io/html/trading_course.html">
     <meta name="viewport" content="width=device-width, initial-scale=1"><title>Trading Course and Syllabus | Kevin Li</title>
-		<link rel="stylesheet" href="../css/index.css?v=shared-typography-3">
+		<link rel="stylesheet" href="../css/index.css?v=shared-hamburger">
+    <script src="../js/site-menu.js" defer></script>
 	</head>
 	<body>
 		<div class="column">
-	    <nav id="nav_menu">
-            <ul>
+	    <nav id="nav_menu" aria-label="Main navigation">
+            <button type="button" class="home-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="home-menu-links" hidden>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <path d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+            <a class="home-menu-brand" href="../index.html">Nebula Research</a>
+            <ul id="home-menu-links">
                 <li><a href="../index.html">home</a></li>
                 <li><a href="indicator.html" onclick="load_indicator_menu()">indicator</a></li>
+                <li><a href="watchlist.html">Watchlist</a></li>
                 <li><a href="news.html">news</a></li>
 
                 <li><a href="trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="../courses.htm">Courses</a></li>
                 <li><a href="investment.html">Investment</a></li>
-                <li><a href="watchlist.html">Watchlist</a></li>
             </ul>
        </nav>
 	   <div class="content rcorners">

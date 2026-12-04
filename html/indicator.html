@@ -4,8 +4,9 @@
 	<meta charset="UTF-8">
 	<title>Market Indicators | Kevin Li</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="../css/index.css?v=shared-typography-3">
-	<link rel="stylesheet" href="../css/indicator.css?v=responsive-fred">
+	<link rel="stylesheet" href="../css/index.css?v=shared-hamburger">
+    <script src="../js/site-menu.js" defer></script>
+	<link rel="stylesheet" href="../css/indicator.css?v=shared-menu-buttons">
   <script src="../js/fred-charts.js?v=semiconductor-index" defer></script>
 </head>
 
@@ -13,38 +14,32 @@
  <div class="row">
   <div class="column left" id= "left_sidebar">
     <h2>Market Indicators</h2>
-    <nav id="indicator" aria-label="Indicator topics"><ul><li><a href="#indices">Major Indices and Indicators</a></li><li><a href="#job_data">Job Data</a></li><li><a href="#personal_finance">Personal Finance</a></li><li><a href="#housing_sales">Housing Sales</a></li><li><a href="#car_sales">Vehicle Sales</a></li><li><a href="#retails">Retail Sales</a></li><li><a href="#housing_supply">Housing Supply</a></li><li><a href="#durable_goods">Durable Goods Orders</a></li><li><a href="#economic_growth">Economic Growth</a></li><li><a href="#copper_ppi">Copper and Producer Prices</a></li><li><a href="#oil_cpi">Oil and Consumer Prices</a></li><li><a href="#inflation_expectations">Inflation Expectations</a></li><li><a href="#interest_rates">US Interest Rates</a></li><li><a href="#credit_risk">Credit Spreads and Volatility</a></li><li><a href="#sector_etfs">U.S. Sector ETFs</a></li><li><a href="#live_markets">Stocks and Quotes</a></li></ul></nav>
+    <nav id="indicator" aria-label="Indicator topics"><ul><li><a href="https://fred.stlouisfed.org/docs/api/fred/">FRED API</a></li><li><a href="../index.html#fed_data">FRED Data</a></li><li><a href="../index.html#indices">Major Indices and Indicators</a></li><li><a href="#job_data">Job Data</a></li><li><a href="#personal_finance">Personal Finance</a></li><li><a href="#housing_sales">Housing Sales</a></li><li><a href="#car_sales">Vehicle Sales</a></li><li><a href="#retails">Retail Sales</a></li><li><a href="#housing_supply">Housing Supply</a></li><li><a href="#durable_goods">Durable Goods Orders</a></li><li><a href="#economic_growth">Economic Growth</a></li><li><a href="#copper_ppi">Copper and Producer Prices</a></li><li><a href="#oil_cpi">Oil and Consumer Prices</a></li><li><a href="#inflation_expectations">Inflation Expectations</a></li><li><a href="#interest_rates">US Interest Rates</a></li><li><a href="#credit_risk">Credit Spreads and Volatility</a></li><li><a href="../index.html#sector_etfs">U.S. Sector ETFs</a></li><li><a href="watchlist.html#live_markets">Stocks and Quotes</a></li></ul></nav>
     <p></p>
   </div>
 
   <div class="column right">
-       <nav id="nav_menu">
-            <ul>
+       <nav id="nav_menu" aria-label="Main navigation">
+            <button type="button" class="home-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="home-menu-links" hidden>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <path d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+            <a class="home-menu-brand" href="../index.html">Nebula Research</a>
+            <ul id="home-menu-links">
                 <li><a href="../index.html">home</a></li>
                 <li><a href="indicator.html" aria-current="page">indicator</a></li>
+                <li><a href="watchlist.html">Watchlist</a></li>
                 <li><a href="news.html">news</a></li>
 
                 <li><a href="trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="../courses.htm">Courses</a></li>
                 <li><a href="investment.html">Investment</a></li>
-                <li><a href="watchlist.html">Watchlist</a></li>
             </ul>
        </nav>
 
 	  <div class="content grid-container">
             <header class="indicator-intro"><p>MARKET RESEARCH</p><h1>Market Indicators</h1><p>Explore economic charts from FRED, Federal Reserve Bank of St. Louis, alongside stock and market-quote widgets. Open each source link for chart controls, release dates, units, and original data providers.</p></header>
-			<section class="indicator-topic" id="indices"><h2>Major Indices and Indicators</h2><div class="indicator-cards"><article class="indicator-card fred-card">
-<div class="index-selector" role="group" aria-label="Choose market index">
-<button type="button" data-index-series="NASDAQ100" aria-pressed="false">Nasdaq 100</button>
-<button type="button" data-index-series="SP500" aria-pressed="true">S&amp;P 500</button>
-<button type="button" data-index-series="DJIA" aria-pressed="false">Dow Jones (DJI)</button>
-<button type="button" data-index-series="NASDAQSOX" aria-pressed="false">PHLX Semiconductor (SOX)</button>
-</div>
-<h3 id="selected-index-title">S&amp;P 500</h3><p class="chart-description">Daily index observations; not a real-time quote.</p>
-<iframe id="selected-index-chart" data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=SP500&amp;width=670&amp;height=475" title="FRED: S&amp;P 500" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a id="selected-index-source" href="https://fred.stlouisfed.org/series/SP500" target="_blank" rel="noopener noreferrer">Open SP500 on FRED &rarr;</a></p>
-<p class="chart-source"><a href="https://www.tradingview.com/symbols/TVC-RUT/" target="_blank" rel="noopener noreferrer">Open Russell 2000 (RUT) on TradingView &rarr;</a></p>
-</article></div></section>
 <section class="indicator-topic" id="job_data"><h2>Job Data</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Nonfarm Payrolls</h3><p class="chart-description">Employment level, seasonally adjusted.</p>
 <iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PAYEMS&amp;width=670&amp;height=475" title="FRED: Nonfarm Payrolls" width="670" height="525" loading="lazy"></iframe>
@@ -174,248 +169,6 @@
 <h3>VIX</h3><p class="chart-description">Daily CBOE volatility index. Compare with the S&amp;P 500 chart above.</p>
 <iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=VIXCLS&amp;width=670&amp;height=475" title="FRED: VIX" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener noreferrer">Open VIXCLS on FRED &rarr;</a></p>
-</article></div></section>
-<section class="indicator-topic" id="sector_etfs">
-<h2>U.S. Sector ETFs</h2>
-<div class="indicator-cards">
-<article class="indicator-card indicator-card-wide">
-<p class="chart-description">Choose one of the 11 Select Sector SPDR ETFs to view its price chart. These are ETF prices.</p>
-<div class="tradingview-widget-container">
-<div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
-{
-  "symbols": [
-    [
-      "Communication Services (XLC)",
-      "AMEX:XLC|12M"
-    ],
-    [
-      "Consumer Discretionary (XLY)",
-      "AMEX:XLY|12M"
-    ],
-    [
-      "Consumer Staples (XLP)",
-      "AMEX:XLP|12M"
-    ],
-    [
-      "Energy (XLE)",
-      "AMEX:XLE|12M"
-    ],
-    [
-      "Financials (XLF)",
-      "AMEX:XLF|12M"
-    ],
-    [
-      "Health Care (XLV)",
-      "AMEX:XLV|12M"
-    ],
-    [
-      "Industrials (XLI)",
-      "AMEX:XLI|12M"
-    ],
-    [
-      "Materials (XLB)",
-      "AMEX:XLB|12M"
-    ],
-    [
-      "Real Estate (XLRE)",
-      "AMEX:XLRE|12M"
-    ],
-    [
-      "Technology (XLK)",
-      "AMEX:XLK|12M"
-    ],
-    [
-      "Utilities (XLU)",
-      "AMEX:XLU|12M"
-    ]
-  ],
-  "chartOnly": false,
-  "width": "100%",
-  "height": 400,
-  "locale": "en",
-  "colorTheme": "light",
-  "autosize": false,
-  "showVolume": false,
-  "chartType": "line",
-  "dateRanges": [
-    "1m|30",
-    "3m|60",
-    "12m|1D",
-    "60m|1W",
-    "all|1M"
-  ]
-}
-</script>
-</div>
-<p class="chart-source"><a href="https://www.ssga.com/us/en/intermediary/capabilities/equities/sector-investing/select-sector-etfs" target="_blank" rel="noopener noreferrer">View fund details at State Street &rarr;</a></p>
-</article>
-</div>
-</section>
-<section class="indicator-topic" id="live_markets"><h2>Stock Watchlist and Market Quotes</h2><div class="indicator-cards"><article class="indicator-card" id="stocks">
-<h3 class="stock-tracking-title">Stock Tracking</h3>
-
-					<!-- TradingView Widget BEGIN -->
-					<div class="tradingview-widget-container">
-						<div class="tradingview-widget-container__widget"></div>
-						<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>{
-  "symbols": [
-    [
-      "Apple",
-      "AAPL|1D"
-    ],
-    [
-      "Google",
-      "GOOGL|1D"
-    ],
-    [
-      "Microsoft",
-      "MSFT|1D"
-    ],
-    [
-      "NASDAQ:TSLA|1D"
-    ],
-    [
-      "NASDAQ:NVDA|1D"
-    ],
-    [
-      "NASDAQ:META|1D"
-    ]
-  ],
-  "chartOnly": false,
-  "width": "100%",
-  "height": 400,
-  "locale": "en",
-  "colorTheme": "light",
-  "autosize": false,
-  "showVolume": false,
-  "showMA": false,
-  "hideDateRanges": false,
-  "hideMarketStatus": false,
-  "hideSymbolLogo": false,
-  "scalePosition": "right",
-  "scaleMode": "Normal",
-  "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif",
-  "fontSize": "10",
-  "noTimeScale": false,
-  "valuesTracking": "1",
-  "changeMode": "price-and-percent",
-  "chartType": "area",
-  "maLineColor": "#2962FF",
-  "maLineWidth": 1,
-  "maLength": 9,
-  "lineWidth": 2,
-  "lineType": 0,
-  "dateRanges": [
-    "1d|1",
-    "1m|30",
-    "3m|60",
-    "12m|1D",
-    "60m|1W",
-    "all|1M"
-  ]
-}</script>
-					</div>
-</article>
-<article class="indicator-card indicator-card-wide" id="market_data">
-<h2>Market Quotes</h2>
-<p class="chart-description">Nasdaq 100 is included below as a CFD quote. For the actual daily-close index, use the Nasdaq 100 button in <a href="#indices">Major Indices and Indicators</a>. CFD prices can differ from the underlying index.</p>
-
-					<div class="tradingview-widget-container">
-						<div class="tradingview-widget-container__widget"></div>
-						<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>{
-  "width": "100%",
-  "height": 550,
-  "symbolsGroups": [
-    {
-      "name": "Indices",
-      "originalName": "Indices",
-      "symbols": [
-        {
-          "name": "FOREXCOM:SPXUSD",
-          "displayName": "S&P 500 (CFD)"
-        },
-        {
-          "name": "FOREXCOM:NSXUSD",
-          "displayName": "Nasdaq 100 (CFD)"
-        },
-        {
-          "name": "FOREXCOM:DJI",
-          "displayName": "Dow Jones (CFD)"
-        },
-        {
-          "name": "TVC:RUT",
-          "displayName": "Russell 2000"
-        },
-        {
-          "name": "INDEX:NKY",
-          "displayName": "Nikkei 225"
-        },
-        {
-          "name": "INDEX:DEU40",
-          "displayName": "DAX Index"
-        },
-        {
-          "name": "FOREXCOM:UKXGBP",
-          "displayName": "FTSE 100 Index"
-        }
-      ]
-    },
-    {
-      "name": "Forex",
-      "originalName": "Forex",
-      "symbols": [
-        {
-          "name": "FX:EURUSD",
-          "displayName": "EUR to USD"
-        },
-        {
-          "name": "FX:GBPUSD",
-          "displayName": "GBP to USD"
-        },
-        {
-          "name": "FX:USDJPY",
-          "displayName": "USD to JPY"
-        },
-        {
-          "name": "FX:USDCHF",
-          "displayName": "USD to CHF"
-        },
-        {
-          "name": "FX:AUDUSD",
-          "displayName": "AUD to USD"
-        },
-        {
-          "name": "FX:USDCAD",
-          "displayName": "USD to CAD"
-        }
-      ]
-    },
-    {
-      "name": "Stocks",
-      "symbols": [
-        {
-          "name": "NASDAQ:TSLA"
-        },
-        {
-          "name": "NASDAQ:NVDA"
-        },
-        {
-          "name": "NASDAQ:AAPL"
-        },
-        {
-          "name": "NASDAQ:AMD"
-        }
-      ]
-    }
-  ],
-  "showSymbolLogo": true,
-  "isTransparent": false,
-  "colorTheme": "light",
-  "locale": "en",
-  "backgroundColor": "#ffffff"
-}</script>
-					</div>
 </article></div></section>
 </div> <!--end of content div-->
 

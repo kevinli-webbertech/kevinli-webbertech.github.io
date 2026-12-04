@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Watchlist | Kevin Li</title>
-    <link rel="stylesheet" href="../css/index.css?v=shared-typography-3">
+    <link rel="stylesheet" href="../css/index.css?v=shared-hamburger">
+    <script src="../js/site-menu.js" defer></script>
     <style>
         .watchlist-quotes {
             margin: 0 .75rem 1.5rem;
@@ -14,14 +15,20 @@
 <body>
     <div class="column">
         <nav id="nav_menu" aria-label="Main navigation">
-            <ul>
+            <button type="button" class="home-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="home-menu-links" hidden>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <path d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+            <a class="home-menu-brand" href="../index.html">Nebula Research</a>
+            <ul id="home-menu-links">
                 <li><a href="../index.html">home</a></li>
                 <li><a href="indicator.html">indicator</a></li>
+                <li><a href="watchlist.html" aria-current="page">Watchlist</a></li>
                 <li><a href="news.html">news</a></li>
                 <li><a href="trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="../courses.htm">Courses</a></li>
                 <li><a href="investment.html">Investment</a></li>
-                <li><a href="watchlist.html" aria-current="page">Watchlist</a></li>
             </ul>
         </nav>
         <main class="content rcorners">
@@ -34,7 +41,7 @@
                 <script src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
                 {
                     "width": "100%",
-                    "height": 520,
+                    "height": 850,
                     "locale": "en",
                     "colorTheme": "light",
                     "showSymbolLogo": true,
@@ -47,7 +54,8 @@
                                 { "name": "SP:SPX", "displayName": "S&P 500" },
                                 { "name": "FOREXCOM:NSXUSD", "displayName": "Nasdaq 100 (CFD)" },
                                 { "name": "INDEX:NKY", "displayName": "Nikkei 225" },
-                                { "name": "INDEX:DEU40", "displayName": "DAX Index" }
+                                { "name": "INDEX:DEU40", "displayName": "DAX Index" },
+                                { "name": "FOREXCOM:UKXGBP", "displayName": "FTSE 100 Index" }
                             ]
                         },
                         {
@@ -57,11 +65,229 @@
                                 { "name": "NASDAQ:NVDA", "displayName": "NVDA" },
                                 { "name": "NASDAQ:GOOGL", "displayName": "GOOGL" }
                             ]
+                        },
+                        {
+                            "name": "ETFs",
+                            "symbols": [
+                                { "name": "AMEX:IVV", "displayName": "iShares Core S&P500 ETF|IVV" },
+                                { "name": "AMEX:VOO", "displayName": "Vanguard S&P500 ETF|VOO" },
+                                { "name": "AMEX:SCHD", "displayName": "Schwab US Dividend Equity ETF|SCHD" },
+                                { "name": "AMEX:RSP", "displayName": "Invesco S&P500 Equal weighted|RSP" },
+                                { "name": "AMEX:IWY", "displayName": "iShares Russell Top 200 Growth ETF|IWY" },
+                                { "name": "AMEX:SPLV", "displayName": "Invesco S&P 500 Low Volatility ETF|SPLV" },
+                                { "name": "AMEX:USMV", "displayName": "iShares MSCI USA Min Vol Factor ETF|USMV" },
+                                { "name": "AMEX:MOAT", "displayName": "VanEck Wide ETF|MOAT" },
+                                { "name": "AMEX:XLB", "displayName": "SPDR Materials ETF | XLB" },
+                                { "name": "AMEX:VNQ", "displayName": "Vanguard Real Estate ETF|VNQ" },
+                                { "name": "AMEX:IWM", "displayName": "iShares Russell 2000 ETF|IWM" },
+                                { "name": "AMEX:MINT", "displayName": "PIMCO Enhanced Short Maturity Active ETF|MINT" },
+                                { "name": "AMEX:GLD", "displayName": "SPDR Gold Trust|GLD" }
+                            ]
+                        },
+                        {
+                            "name": "Sector ETFs",
+                            "symbols": [
+                                { "name": "AMEX:XLK", "displayName": "SPDR Technology ETF | XLK" },
+                                { "name": "AMEX:XLC", "displayName": "SPDR Communication ETF | XLC" },
+                                { "name": "AMEX:XLF", "displayName": "SPDR Financial ETF | XLF" },
+                                { "name": "AMEX:XLV", "displayName": "SPDR Healthcare ETF | XLV" },
+                                { "name": "AMEX:XLP", "displayName": "SPDR Consumer Staples ETF | XLP" },
+                                { "name": "AMEX:XLY", "displayName": "SPDR Consumer Discretionary ETF | XLY" },
+                                { "name": "AMEX:XLU", "displayName": "SPDR Utility ETF | XLU" },
+                                { "name": "AMEX:XLI", "displayName": "SPDR Industrial ETF | XLI" }
+                            ]
                         }
                     ]
                 }
                 </script>
             </div>
+            <section class="watchlist-quotes" id="us_stocks_screen" aria-labelledby="us-stocks-heading">
+                <h2 id="us-stocks-heading">U.S. Stocks</h2>
+                <div class="tradingview-widget-container">
+                    <div class="tradingview-widget-container__widget"></div>
+                    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-screener.js" async>
+                    {
+                        "width": "100%",
+                        "height": 800,
+                        "defaultColumn": "overview",
+                        "defaultScreen": "most_capitalized",
+                        "showToolbar": true,
+                        "locale": "en",
+                        "market": "us",
+                        "colorTheme": "light"
+                    }
+                    </script>
+                </div>
+            </section>
+            <section class="watchlist-quotes" id="live_markets" aria-labelledby="live-markets-heading">
+                <h2 id="live-markets-heading">Stock Watchlist and Market Quotes</h2>
+                <article id="stocks">
+                    <h3>Stock Tracking</h3>
+                    <div class="tradingview-widget-container">
+                        <div class="tradingview-widget-container__widget"></div>
+                        <script src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+                        {
+                          "symbols": [
+                            [
+                              "Apple",
+                              "AAPL|1D"
+                            ],
+                            [
+                              "Google",
+                              "GOOGL|1D"
+                            ],
+                            [
+                              "Microsoft",
+                              "MSFT|1D"
+                            ],
+                            [
+                              "NASDAQ:TSLA|1D"
+                            ],
+                            [
+                              "NASDAQ:NVDA|1D"
+                            ],
+                            [
+                              "NASDAQ:META|1D"
+                            ]
+                          ],
+                          "chartOnly": false,
+                          "width": "100%",
+                          "height": 400,
+                          "locale": "en",
+                          "colorTheme": "light",
+                          "autosize": false,
+                          "showVolume": false,
+                          "showMA": false,
+                          "hideDateRanges": false,
+                          "hideMarketStatus": false,
+                          "hideSymbolLogo": false,
+                          "scalePosition": "right",
+                          "scaleMode": "Normal",
+                          "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif",
+                          "fontSize": "10",
+                          "noTimeScale": false,
+                          "valuesTracking": "1",
+                          "changeMode": "price-and-percent",
+                          "chartType": "area",
+                          "maLineColor": "#2962FF",
+                          "maLineWidth": 1,
+                          "maLength": 9,
+                          "lineWidth": 2,
+                          "lineType": 0,
+                          "dateRanges": [
+                            "1d|1",
+                            "1m|30",
+                            "3m|60",
+                            "12m|1D",
+                            "60m|1W",
+                            "all|1M"
+                          ]
+                        }
+                        </script>
+                    </div>
+                </article>
+                <article id="market_data">
+                    <h3>Market Quotes</h3>
+                    <p>Nasdaq 100 is included below as a CFD quote. For the actual daily-close index, use the Nasdaq 100 button in <a href="../index.html#indices">Major Indices and Indicators</a>. CFD prices can differ from the underlying index.</p>
+                    <div class="tradingview-widget-container">
+                        <div class="tradingview-widget-container__widget"></div>
+                        <script src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
+                        {
+                          "width": "100%",
+                          "height": 550,
+                          "symbolsGroups": [
+                            {
+                              "name": "Indices",
+                              "originalName": "Indices",
+                              "symbols": [
+                                {
+                                  "name": "FOREXCOM:SPXUSD",
+                                  "displayName": "S&P 500 (CFD)"
+                                },
+                                {
+                                  "name": "FOREXCOM:NSXUSD",
+                                  "displayName": "Nasdaq 100 (CFD)"
+                                },
+                                {
+                                  "name": "FOREXCOM:DJI",
+                                  "displayName": "Dow Jones (CFD)"
+                                },
+                                {
+                                  "name": "TVC:RUT",
+                                  "displayName": "Russell 2000"
+                                },
+                                {
+                                  "name": "INDEX:NKY",
+                                  "displayName": "Nikkei 225"
+                                },
+                                {
+                                  "name": "INDEX:DEU40",
+                                  "displayName": "DAX Index"
+                                },
+                                {
+                                  "name": "FOREXCOM:UKXGBP",
+                                  "displayName": "FTSE 100 Index"
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Forex",
+                              "originalName": "Forex",
+                              "symbols": [
+                                {
+                                  "name": "FX:EURUSD",
+                                  "displayName": "EUR to USD"
+                                },
+                                {
+                                  "name": "FX:GBPUSD",
+                                  "displayName": "GBP to USD"
+                                },
+                                {
+                                  "name": "FX:USDJPY",
+                                  "displayName": "USD to JPY"
+                                },
+                                {
+                                  "name": "FX:USDCHF",
+                                  "displayName": "USD to CHF"
+                                },
+                                {
+                                  "name": "FX:AUDUSD",
+                                  "displayName": "AUD to USD"
+                                },
+                                {
+                                  "name": "FX:USDCAD",
+                                  "displayName": "USD to CAD"
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Stocks",
+                              "symbols": [
+                                {
+                                  "name": "NASDAQ:TSLA"
+                                },
+                                {
+                                  "name": "NASDAQ:NVDA"
+                                },
+                                {
+                                  "name": "NASDAQ:AAPL"
+                                },
+                                {
+                                  "name": "NASDAQ:AMD"
+                                }
+                              ]
+                            }
+                          ],
+                          "showSymbolLogo": true,
+                          "isTransparent": false,
+                          "colorTheme": "light",
+                          "locale": "en",
+                          "backgroundColor": "#ffffff"
+                        }
+                        </script>
+                    </div>
+                </article>
+            </section>
         </main>
     </div>
     <footer class="footer">Copyright@Webbertech.com</footer>

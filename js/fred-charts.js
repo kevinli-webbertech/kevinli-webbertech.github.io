@@ -27,7 +27,8 @@
     NASDAQ100: 'Nasdaq 100',
     SP500: 'S&P 500',
     DJIA: 'Dow Jones Industrial Average (DJI)',
-    NASDAQSOX: 'PHLX Semiconductor Index (SOX)'
+    NASDAQSOX: 'PHLX Semiconductor Index (SOX)',
+    VIXCLS: 'CBOE Volatility Index (VIX)'
   };
   document.querySelectorAll('[data-index-series]').forEach(function (button) {
     button.addEventListener('click', function () {

@@ -4,8 +4,9 @@
 <head>
 	<title>Nebula Research</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="css/index.css?v=home-chart-headings">
-	<script src="js/fred-charts.js?v=responsive-charts" defer></script>
+	<link rel="stylesheet" href="css/index.css?v=shared-hamburger">
+    <script src="js/site-menu.js" defer></script>
+	<script src="js/fred-charts.js?v=vix-index" defer></script>
   <link rel="stylesheet" href="css/latest-changes.css">
   <script src="js/latest-changes.js?v=pinned-announcement" defer></script>
 </head>
@@ -14,13 +15,6 @@
  <div class="row home-layout">
   <div class="column left" id= "left_sidebar">
     <h2 class="home-sidebar-brand">Nebula Research</h2>
-
-    <div id="sidebar">
-		<ul>
-			<li><a href="https://fred.stlouisfed.org/docs/api/fred/">FRED API</a></li>
-			<li><a href="#fed_data">FRED Data</a></li>
-		</ul>
-	</div>
 
 	<div id="news">
 		<!-- TradingView Widget BEGIN -->
@@ -55,12 +49,12 @@
             <ul id="home-menu-links">
                 <li><a href="index.html">home</a></li>
                 <li><a href="html/indicator.html">indicator</a></li>
+                <li><a href="html/watchlist.html">Watchlist</a></li>
                 <li><a href="html/news.html">news</a></li>
 
                 <li><a href="html/trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="courses.htm">Courses</a></li>
                 <li><a href="html/investment.html">Investment</a></li>
-                <li><a href="html/watchlist.html">Watchlist</a></li>
             </ul>
        </nav>
 
@@ -144,150 +138,105 @@
 				   <!-- TradingView Widget END -->
 			</section>
 
-			<p>
-            <!---ETF Monitor--->
-			<section class="" id="">
-			<!-- TradingView Widget BEGIN -->
-				<div class="tradingview-widget-container">
-					<div class="tradingview-widget-container__widget"></div>
-					<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>{
-  "width": "100%",
-  "height": 550,
-  "symbolsGroups": [
-    {
-      "name": "Indices",
-      "originalName": "Indices",
-      "symbols": [
-        {
-          "name": "FOREXCOM:DJI",
-          "displayName": "Dow Jones (CFD)"
-        },
-        {
-          "name": "FRED:SP500",
-          "displayName": "SP500"
-        },
-        {
-          "name": "FOREXCOM:NSXUSD",
-          "displayName": "Nasdaq 100 (CFD)"
-        },
-        {
-          "name": "INDEX:NKY",
-          "displayName": "Nikkei 225"
-        },
-        {
-          "name": "INDEX:DEU40",
-          "displayName": "DAX Index"
-        },
-        {
-          "name": "FOREXCOM:UKXGBP",
-          "displayName": "FTSE 100 Index"
-        }
-      ]
-    },
-    {
-      "name": "ETF",
-      "symbols": [
-        {
-          "name": "AMEX:IVV",
-          "displayName": "iShares Core S&P500 ETF|IVV"
-        },
-        {
-          "name": "AMEX:VOO",
-          "displayName": "Vanguard S&P500 ETF|VOO"
-        },
-        {
-          "name": "AMEX:SCHD",
-          "displayName": "Schwab US Dividend Equity ETF|SCHD"
-        },
-        {
-          "name": "AMEX:RSP",
-          "displayName": "Invesco S&P500 Equal weighted|RSP"
-        },
-        {
-          "name": "AMEX:IWY",
-          "displayName": "iShares Russell Top 200 Growth ETF|IWY"
-        },
-        {
-          "name": "AMEX:SPLV",
-          "displayName": "Invesco S&P 500 Low Volatility ETF|SPLV"
-        },
-        {
-          "name": "AMEX:USMV",
-          "displayName": "iShares MSCI USA Min Vol Factor ETF|USMV"
-        },
-        {
-          "name": "AMEX:MOAT",
-          "displayName": "VanEck Wide ETF|MOAT"
-        },
-        {
-          "name": "AMEX:XLK",
-          "displayName": "SPDR Technology ETF|XLK"
-        },
-        {
-          "name": "AMEX:XLC",
-          "displayName": "SPDR Communication ETF|XLC"
-        },
-        {
-          "name": "AMEX:XLF",
-          "displayName": "SPDR Financial ETF|XLF"
-        },
-        {
-          "name": "AMEX:XLV",
-          "displayName": "SPDR Healthcare ETF|XLV"
-        },
-        {
-          "name": "AMEX:XLP",
-          "displayName": "SPDR Consumer Staples ETF| XLP"
-        },
-        {
-          "name": "AMEX:XLY",
-          "displayName": "SPDR Consumer Discretionary ETF|XLY"
-        },
-        {
-          "name": "AMEX:XLU",
-          "displayName": "SPDR Utility ETF|XLU"
-        },
-        {
-          "name": "AMEX:XLI",
-          "displayName": "SPDR Industrial ETF|XLI"
-        },
-        {
-          "name": "AMEX:XLB",
-          "displayName": "Nyams Material ETF|XLM"
-        },
-        {
-          "name": "AMEX:VNQ",
-          "displayName": "Vanguard Real Estate ETF|VNQ"
-        },
-        {
-          "name": "AMEX:IWM",
-          "displayName": "iShares Russell 2000 ETF|IWM"
-        },
-        {
-          "name": "AMEX:MINT",
-          "displayName": "PIMCO Enhanced Short Maturity Active ETF|MINT"
-        },
-        {
-          "name": "AMEX:GLD",
-          "displayName": "SPDR Gold Trust|GLD"
-        }
-      ]
-    }
-  ],
-  "showSymbolLogo": true,
-  "isTransparent": false,
-  "colorTheme": "light",
-  "locale": "en",
-  "backgroundColor": "#ffffff"
-}</script>
-				</div>
-				<!-- TradingView Widget END -->
-			</section>
+            <section id="indices" aria-labelledby="indices-heading">
+                <h2 id="indices-heading">Major Indices and Indicators</h2>
+                <div class="fred-charts">
+                    <div class="grid-flow">
+                        <div>
+                            <div class="index-selector" role="group" aria-label="Choose market index">
+                                <button type="button" data-index-series="NASDAQ100" aria-pressed="false">Nasdaq 100</button>
+                                <button type="button" data-index-series="SP500" aria-pressed="true">S&amp;P 500</button>
+                                <button type="button" data-index-series="DJIA" aria-pressed="false">Dow Jones (DJI)</button>
+                                <button type="button" data-index-series="NASDAQSOX" aria-pressed="false">PHLX Semiconductor (SOX)</button>
+                                <button type="button" data-index-series="VIXCLS" aria-pressed="false">CBOE Volatility Index (VIX)</button>
+                            </div>
+                            <h3 id="selected-index-title">S&amp;P 500</h3><p class="chart-description">Daily index observations; not a real-time quote.</p>
+                            <iframe id="selected-index-chart" data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=SP500&amp;width=670&amp;height=475" title="FRED: S&amp;P 500" width="670" height="525" loading="lazy"></iframe>
+                            <p class="chart-source"><a id="selected-index-source" href="https://fred.stlouisfed.org/series/SP500" target="_blank" rel="noopener noreferrer">Open SP500 on FRED &rarr;</a></p>
+                            <p class="chart-source"><a href="https://www.tradingview.com/symbols/TVC-RUT/" target="_blank" rel="noopener noreferrer">Open Russell 2000 (RUT) on TradingView &rarr;</a></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sector_etfs" aria-labelledby="sector-etfs-heading">
+                <h2 id="sector-etfs-heading">U.S. Sector ETFs</h2>
+                <p class="chart-description">Choose one of the 11 Select Sector SPDR ETFs to view its price chart. These are ETF prices.</p>
+                <div class="tradingview-widget-container">
+                <div class="tradingview-widget-container__widget"></div>
+                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+                {
+                  "symbols": [
+                    [
+                      "Communication Services (XLC)",
+                      "AMEX:XLC|12M"
+                    ],
+                    [
+                      "Consumer Discretionary (XLY)",
+                      "AMEX:XLY|12M"
+                    ],
+                    [
+                      "Consumer Staples (XLP)",
+                      "AMEX:XLP|12M"
+                    ],
+                    [
+                      "Energy (XLE)",
+                      "AMEX:XLE|12M"
+                    ],
+                    [
+                      "Financials (XLF)",
+                      "AMEX:XLF|12M"
+                    ],
+                    [
+                      "Health Care (XLV)",
+                      "AMEX:XLV|12M"
+                    ],
+                    [
+                      "Industrials (XLI)",
+                      "AMEX:XLI|12M"
+                    ],
+                    [
+                      "Materials (XLB)",
+                      "AMEX:XLB|12M"
+                    ],
+                    [
+                      "Real Estate (XLRE)",
+                      "AMEX:XLRE|12M"
+                    ],
+                    [
+                      "Technology (XLK)",
+                      "AMEX:XLK|12M"
+                    ],
+                    [
+                      "Utilities (XLU)",
+                      "AMEX:XLU|12M"
+                    ]
+                  ],
+                  "chartOnly": false,
+                  "width": "100%",
+                  "height": 400,
+                  "locale": "en",
+                  "colorTheme": "light",
+                  "autosize": false,
+                  "showVolume": false,
+                  "chartType": "line",
+                  "dateRanges": [
+                    "1m|30",
+                    "3m|60",
+                    "12m|1D",
+                    "60m|1W",
+                    "all|1M"
+                  ]
+                }
+                </script>
+                </div>
+                <p class="chart-source"><a href="https://www.ssga.com/us/en/intermediary/capabilities/equities/sector-investing/select-sector-etfs" target="_blank" rel="noopener noreferrer">View fund details at State Street &rarr;</a></p>
+            </section>
 
 			<!-- the following are coming from the data from https://fred.stlouisfed.org/ -->
 			<h2>U.S. Macro Overview</h2>
 
-			<div class="content grid-container fred-charts" id="fed_data">
+			<div class="fred-charts" id="fed_data">
 				<section class="grid-flow">
 					<div id="unemployment_rate">
 						<h3>Unemployment Rate</h3>
@@ -349,28 +298,6 @@
 				</section>
 			</div>
 
-			<h2>U.S. Stocks</h2>
-			<section class="" id="us_stocks_screen">
-
-				<!-- TradingView Widget BEGIN -->
-			    <div class="tradingview-widget-container one_column">
-			      <div class="tradingview-widget-container__widget"></div>
-			      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-screener.js" async>
-			      {
-			      "width": "100%",
-			      "height": 800,
-			      "defaultColumn": "overview",
-			      "defaultScreen": "most_capitalized",
-			      "showToolbar": true,
-			      "locale": "en",
-			      "market": "us",
-			      "colorTheme": "light"
-			    }
-			      </script>
-    				</div>
-   				 <!-- TradingView Widget END -->
-			</section>
-
 		  <section class="" id="Google_analytics">
 			  <!-- Google Analytics -->
 			  <!-- TradingView Widget BEGIN -->
@@ -400,13 +327,5 @@
 	</footer>
 </div>
 <script src="js/bookmark.js"></script>
-<script>
-    const homeMenuToggle = document.querySelector(".home-menu-toggle");
-    homeMenuToggle.hidden = false;
-    homeMenuToggle.addEventListener("click", () => {
-        const isOpen = homeMenuToggle.getAttribute("aria-expanded") === "true";
-        homeMenuToggle.setAttribute("aria-expanded", String(!isOpen));
-    });
-</script>
 </body>
 </html>

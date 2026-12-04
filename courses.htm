@@ -4,9 +4,10 @@
 <head>
 	<title>Courses | Kevin Li</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="css/index.css?v=shared-typography-3">
+	<link rel="stylesheet" href="css/index.css?v=shared-hamburger">
+    <script src="js/site-menu.js" defer></script>
     <link rel="stylesheet" href="css/tree.css" />
-	<link rel="stylesheet" href="css/blog.css?v=tablet-course-menu" />
+	<link rel="stylesheet" href="css/blog.css?v=course-navigation-top" />
 
 	<!---The followings are needed for authentication -->
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/core.js"></script>
@@ -21,7 +22,25 @@
 </head>
 
 <body data-course-verification-pending>
- <div class="row">
+ <div class="row course-layout">
+       <nav id="nav_menu" aria-label="Main navigation">
+            <button type="button" class="home-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="home-menu-links" hidden>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <path d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+            <a class="home-menu-brand" href="index.html">Nebula Research</a>
+            <ul id="home-menu-links">
+                <li><a href="index.html">home</a></li>
+                <li><a href="html/indicator.html" onclick="">indicator</a></li>
+                <li><a href="html/watchlist.html">Watchlist</a></li>
+                <li><a href="html/news.html">news</a></li>
+
+                <li><a href="html/trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
+                <li><a href="courses.htm">Courses</a></li>
+                <li><a href="html/investment.html">Investment</a></li>
+            </ul>
+       </nav>
   <div class="column left" id= "left_sidebar">
 	 <h2>Kevin's Courses</h2>
     <div class="sidebar_content" id="sidebar_content">
@@ -1014,18 +1033,6 @@
   </div>
 
   <div class="column right">
-       <nav id="nav_menu">
-            <ul>
-                <li><a href="index.html">home</a></li>
-                <li><a href="html/indicator.html" onclick="">indicator</a></li>
-                <li><a href="html/news.html">news</a></li>
-
-                <li><a href="html/trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
-                <li><a href="courses.htm">Courses</a></li>
-                <li><a href="html/investment.html">Investment</a></li>
-                <li><a href="html/watchlist.html">Watchlist</a></li>
-            </ul>
-       </nav>
  
   	
 	  <!-- https://www.tradingview.com/markets/world-economy/ 

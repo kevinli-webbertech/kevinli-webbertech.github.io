@@ -140,13 +140,17 @@ pre {
   overflow: hidden;
 }
 
-#nav_menu  ul{
+#nav_menu {
+  background-color: #fff;
+}
+
+#nav_menu ul {
   position: fixed;
   list-style-type: none;
   margin-left: 150px;
   padding: 0;
   overflow: hidden;
-  background-color: e9f2f9;
+  background-color: #fff;
 }
 
 #nav_menu li {
@@ -165,9 +169,12 @@ pre {
   text-decoration: none;
 }
 
-/* Change the link color to #111 (black) on hover */
-#nav_menu li a:hover {
-  background-color: rgb(222, 221, 218);
+#nav_menu a:hover,
+#nav_menu a:focus-visible,
+#nav_menu a[aria-current="page"],
+#nav_menu .home-menu-toggle:not([hidden]):is(:hover, :focus-visible) {
+  background-color: #eaf1f8;
+  color: #174c7b;
 }
 
 #nav_menu .home-menu-toggle,
@@ -194,6 +201,17 @@ pre {
   margin: 0 0 .625rem;
   text-wrap: pretty;
 }
+
+#indices,
+#sector_etfs {
+  margin-bottom: 1.5rem;
+  scroll-margin-top: 4rem;
+}
+
+.index-selector { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.index-selector button { padding: 9px 14px; border: 1px solid #cbd8e5; border-radius: 6px; background: #fff; color: #243447; font: inherit; cursor: pointer; }
+.index-selector button[aria-pressed="true"] { background: #174c7b; color: #fff; border-color: #174c7b; }
+.index-selector button:focus-visible { outline: 3px solid #3979b1; outline-offset: 2px; }
 
 .hot-badge {
   display: inline-block;
@@ -259,7 +277,7 @@ pre {
     order: 1;
   }
 
-  .home-layout #nav_menu {
+  #nav_menu {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -281,7 +299,7 @@ pre {
     text-decoration: none;
   }
 
-  .home-layout #nav_menu ul {
+  #nav_menu ul {
     flex-basis: 100%;
   }
 
