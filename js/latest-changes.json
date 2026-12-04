@@ -1,5 +1,10 @@
 [
   {
+    "sha": "d73d365e",
+    "date": "2026-12-03T20:58:22-05:00",
+    "message": "Unify site navigation and reorganize market charts"
+  },
+  {
     "sha": "37944fb1",
     "date": "2026-12-03T20:27:26-05:00",
     "message": "Add market watchlist and update site navigation"
@@ -18,10 +23,5 @@
     "sha": "af690d86",
     "date": "2026-12-03T16:42:33-05:00",
     "message": "Number final project testing as step four"
-  },
-  {
-    "sha": "ba5049f2",
-    "date": "2026-12-03T16:38:48-05:00",
-    "message": "Pin Nebula Media in the website popup"
   }
 ]

@@ -9,8 +9,20 @@
 .indicator-page #indicator a { display: block; padding: 9px 12px; color: #3e526a; text-decoration: none; border-radius: 6px; font-size: .93rem; overflow-wrap: anywhere; }
 .indicator-page #indicator a:hover { background: #eaf1f8; color: #174c7b; }
 .indicator-page .column.right { width: auto; margin: 0; background: transparent; min-width: 0; }
-.indicator-page #nav_menu { padding: 14px 24px; background: #fff; border-bottom: 1px solid #dce3ec; }
-.indicator-page #nav_menu ul { position: static; display: flex; flex-wrap: wrap; gap: 2px; margin: 0; padding: 0; background: transparent; }
+.indicator-page #nav_menu {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  padding: 10px;
+  background: #fff;
+  border-bottom: 1px solid #dce3ec;
+}
+.indicator-page #nav_menu .home-menu-brand { display: block; }
+.indicator-page #nav_menu .home-menu-toggle:not([hidden]) { display: inline-grid; }
+.indicator-page #nav_menu .home-menu-toggle:not([hidden])[aria-expanded="false"] ~ ul { display: none; }
+.indicator-page #nav_menu ul { position: static; display: flex; flex-wrap: wrap; flex-basis: 100%; gap: 2px; margin: 0; padding: 0; background: transparent; }
 .indicator-page #nav_menu li { float: none; }
 .indicator-page #nav_menu a[aria-current="page"] { background: #eaf1f8; color: #174c7b; }
 .indicator-page .content { margin: 0; padding: clamp(16px, 3vw, 36px); background: transparent; }
@@ -25,12 +37,9 @@
 .indicator-page .footer { width: auto; max-width: 100%; padding: 20px; margin: 0; color: #536b85; }
 @media (max-width: 900px) {
   .indicator-page > .row:first-child { grid-template-columns: 1fr; }
-  .indicator-page .column.right { display: contents; }
-  .indicator-page #nav_menu { grid-row: 1; }
   .indicator-page #left_sidebar { position: static; max-height: none; border-right: 0; border-bottom: 1px solid #dce3ec; padding: 18px; }
   .indicator-page #indicator ul { display: flex; flex-wrap: wrap; gap: 4px; }
   .indicator-page #indicator a { background: #f3f6fa; padding: 7px 10px; }
-  .indicator-page #nav_menu { padding: 10px; }
 }
 @media (prefers-reduced-motion: no-preference) { html:has(.indicator-page) { scroll-behavior: smooth; } }
 
