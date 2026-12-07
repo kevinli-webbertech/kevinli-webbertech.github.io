@@ -16,33 +16,7 @@
 
 .home-page #nav_menu {
   grid-column: 1 / -1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .75rem;
   padding: .625rem clamp(1rem, 3vw, 2rem);
-  border-bottom: 1px solid #dce3ec;
-}
-
-.home-page #nav_menu .home-menu-brand {
-  display: block;
-}
-
-.home-page #nav_menu .home-menu-toggle:not([hidden]) {
-  display: inline-grid;
-}
-
-.home-page #nav_menu .home-menu-toggle:not([hidden])[aria-expanded="false"] ~ ul {
-  display: none;
-}
-
-.home-page #nav_menu ul {
-  position: static;
-  display: flex;
-  flex-wrap: wrap;
-  flex-basis: 100%;
-  margin: 0;
-  overflow: visible;
 }
 
 .home-page #nav_menu li a {

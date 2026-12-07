@@ -199,6 +199,10 @@ body {
 	.course-layout > #nav_menu {
 		margin-left: 20%;
 	}
+
+	.course-layout > .column.right > .content {
+		margin-top: .75rem;
+	}
 }
 
 @media (max-width: 1280px) {

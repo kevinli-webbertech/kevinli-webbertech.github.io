@@ -9,22 +9,8 @@
 .indicator-page #indicator a { display: block; padding: 9px 12px; color: #3e526a; text-decoration: none; border-radius: 6px; font-size: .93rem; overflow-wrap: anywhere; }
 .indicator-page #indicator a:hover { background: #eaf1f8; color: #174c7b; }
 .indicator-page .column.right { width: auto; margin: 0; background: transparent; min-width: 0; }
-.indicator-page #nav_menu {
-  grid-column: 1 / -1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .75rem;
-  padding: 10px;
-  background: #fff;
-  border-bottom: 1px solid #dce3ec;
-}
-.indicator-page #nav_menu .home-menu-brand { display: block; }
-.indicator-page #nav_menu .home-menu-toggle:not([hidden]) { display: inline-grid; }
-.indicator-page #nav_menu .home-menu-toggle:not([hidden])[aria-expanded="false"] ~ ul { display: none; }
-.indicator-page #nav_menu ul { position: static; display: flex; flex-wrap: wrap; flex-basis: 100%; gap: 2px; margin: 0; padding: 0; background: transparent; }
-.indicator-page #nav_menu li { float: none; }
-.indicator-page #nav_menu a[aria-current="page"] { background: #eaf1f8; color: #174c7b; }
+.indicator-page #nav_menu { grid-column: 1 / -1; }
+.indicator-page #nav_menu ul { gap: 2px; }
 .indicator-page .content { margin: 0; padding: clamp(16px, 3vw, 36px); background: transparent; }
 .indicator-intro { margin-bottom: 28px; max-width: 850px; }
 .indicator-intro > p:first-child { font-size: .75rem; letter-spacing: .12em; color: #536b85; }
