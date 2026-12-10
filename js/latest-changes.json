@@ -1,5 +1,15 @@
 [
   {
+    "sha": "9634a2ac",
+    "date": "2026-12-06T23:48:58-05:00",
+    "message": "new files"
+  },
+  {
+    "sha": "d54dc095",
+    "date": "2026-12-06T23:43:02-05:00",
+    "message": "Publish bilingual broad-market and sector ETF guides"
+  },
+  {
     "sha": "444f1cad",
     "date": "2026-12-03T21:15:41-05:00",
     "message": "Refresh homepage layout and expand market sentiment indicators"
@@ -13,15 +23,5 @@
     "sha": "d73d365e",
     "date": "2026-12-03T20:58:22-05:00",
     "message": "Unify site navigation and reorganize market charts"
-  },
-  {
-    "sha": "37944fb1",
-    "date": "2026-12-03T20:27:26-05:00",
-    "message": "Add market watchlist and update site navigation"
-  },
-  {
-    "sha": "8b4acea6",
-    "date": "2026-12-03T18:01:47-05:00",
-    "message": "Show Kubernetes deployment directory in Step 2"
   }
 ]

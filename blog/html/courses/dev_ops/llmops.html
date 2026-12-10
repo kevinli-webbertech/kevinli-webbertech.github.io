@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LLMOps</title>
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="/css/llmops-calculator.css">
+    <script src="/js/llmops-cost-calculator.js" defer></script>
+</head>
+<body>
+    <nav id="breadcrumb" class="breadcrumb" aria-label="Breadcrumb"></nav>
+    <script src="/js/breadcrumb.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2/webcomponents-loader.min.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/gh/zerodevx/zero-md@1/src/zero-md.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/core.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/md5.js"></script>
+    <script src="/dist/js/bundle.min.js"></script>
+    <div class="column content">
+        <zero-md src="../../../md/courses/dev_ops/llmops.md"></zero-md>
+        <section class="llmops-calculator" id="llm-caching-cost-calculator" aria-labelledby="llm-caching-cost-title">
+            <h3 id="llm-caching-cost-title">Interactive LLM caching cost calculator</h3>
+            <p>Adjust your workload, prices, and cache rates to estimate how much caching could save.</p>
+            <div class="llmops-calculator__panel">
+                <div class="llmops-calculator__control">
+                    <label for="llmops-monthly-requests">Monthly requests</label>
+                    <span data-value="monthlyRequests" aria-hidden="true">100,000</span>
+                    <input id="llmops-monthly-requests" name="monthlyRequests" type="range" min="0" max="1000000" step="1000" value="100000" aria-valuetext="100,000">
+                </div>
+                <div class="llmops-calculator__control">
+                    <label for="llmops-input-tokens">Average input tokens</label>
+                    <span data-value="inputTokens" aria-hidden="true">2,000</span>
+                    <input id="llmops-input-tokens" name="inputTokens" type="range" min="0" max="25000" step="100" value="2000" aria-valuetext="2,000">
+                </div>
+                <div class="llmops-calculator__control">
+                    <label for="llmops-output-tokens">Average output tokens</label>
+                    <span data-value="outputTokens" aria-hidden="true">500</span>
+                    <input id="llmops-output-tokens" name="outputTokens" type="range" min="0" max="6000" step="50" value="500" aria-valuetext="500">
+                </div>
+                <div class="llmops-calculator__rates" role="group" aria-label="US dollars per million tokens">
+                    <div>
+                        <label for="llmops-input-price">Input $/1M</label>
+                        <input id="llmops-input-price" name="inputPrice" type="number" min="0" max="1000000" step="any" value="2">
+                    </div>
+                    <div>
+                        <label for="llmops-cached-price">Cached input $/1M</label>
+                        <input id="llmops-cached-price" name="cachedPrice" type="number" min="0" max="1000000" step="any" value="0.2">
+                    </div>
+                    <div>
+                        <label for="llmops-output-price">Output $/1M</label>
+                        <input id="llmops-output-price" name="outputPrice" type="number" min="0" max="1000000" step="any" value="8">
+                    </div>
+                </div>
+                <div class="llmops-calculator__control">
+                    <label for="llmops-redis-hit-rate">Redis response cache hit rate</label>
+                    <span data-value="redisHitRate" aria-hidden="true">60%</span>
+                    <input id="llmops-redis-hit-rate" name="redisHitRate" type="range" min="0" max="100" step="1" value="60" aria-valuetext="60%">
+                </div>
+                <div class="llmops-calculator__control">
+                    <label for="llmops-provider-cached-share">Provider cached input share on remaining requests</label>
+                    <span data-value="providerCachedShare" aria-hidden="true">50%</span>
+                    <input id="llmops-provider-cached-share" name="providerCachedShare" type="range" min="0" max="100" step="1" value="50" aria-valuetext="50%">
+                </div>
+                <dl class="llmops-calculator__totals">
+                    <div>
+                        <dt>Without caching / month</dt>
+                        <dd data-total="baseline">$800.00</dd>
+                    </div>
+                    <div>
+                        <dt>Combined caching / month</dt>
+                        <dd data-total="combined">$248.00</dd>
+                    </div>
+                    <div>
+                        <dt>Monthly savings</dt>
+                        <dd data-total="monthly-savings">$552.00</dd>
+                    </div>
+                    <div>
+                        <dt>Annual savings</dt>
+                        <dd data-total="annual-savings">$6,624.00</dd>
+                    </div>
+                </dl>
+                <ul class="llmops-calculator__comparison" aria-label="Monthly cost comparison">
+                    <li>
+                        <span>No caching</span>
+                        <strong data-cost="baseline">$800.00</strong>
+                        <div class="llmops-calculator__track" aria-hidden="true">
+                            <span class="llmops-calculator__bar" data-bar="baseline" style="width: 100%"></span>
+                        </div>
+                    </li>
+                    <li>
+                        <span>Redis response caching</span>
+                        <strong data-cost="redis">$320.00</strong>
+                        <div class="llmops-calculator__track" aria-hidden="true">
+                            <span class="llmops-calculator__bar" data-bar="redis" style="width: 40%"></span>
+                        </div>
+                    </li>
+                    <li>
+                        <span>Combined caching</span>
+                        <strong data-cost="combined">$248.00</strong>
+                        <div class="llmops-calculator__track" aria-hidden="true">
+                            <span class="llmops-calculator__bar" data-bar="combined" style="width: 31%"></span>
+                        </div>
+                    </li>
+                </ul>
+                <p class="llmops-calculator__note">These estimates use hypothetical API token prices. Redis hosting, embeddings, cache-write charges, and other infrastructure costs are separate.</p>
+                <p class="llmops-calculator__status" role="status" aria-atomic="true" data-status></p>
+            </div>
+        </section>
+        <zero-md id="implement-cost-tracking-in-python" src="../../../md/courses/dev_ops/llmops-cost-tracking-python.md"></zero-md>
+        <zero-md id="llmops-production" src="../../../md/courses/dev_ops/llmops-production.md"></zero-md>
+        <zero-md src="../../../md/disclaimer.md"></zero-md>
+        <button type="button" onclick="window.print()">Save as PDF</button>
+    </div>
+    <script src="/js/bookmark.js"></script>
+</body>
+</html>
