@@ -35,15 +35,19 @@
       dialog.setAttribute('aria-labelledby', 'latest-changes-title');
       const title = document.createElement('h2');
       title.id = 'latest-changes-title';
-      title.textContent = 'Latest website changes';
-      // Keep this announcement outside the rotating commit list.
-      const announcement = document.createElement('p');
-      const channel = document.createElement('a');
-      channel.href = 'https://www.youtube.com/@nebulamedia-u8b';
-      channel.target = '_blank';
-      channel.rel = 'noopener noreferrer';
-      channel.textContent = 'Nebula Media on YouTube';
-      announcement.append(channel, ' — AI technology updates and financial research');
+      title.textContent = 'Subscribe to Nebula Media on YouTube';
+      // Keep this reminder outside the rotating commit list.
+      const reminder = document.createElement('p');
+      reminder.className = 'subscribe-reminder';
+      reminder.textContent = 'Please take a few seconds to subscribe and click the bell icon to get notifications for new videos: AI technology updates and financial research.';
+      const subscribe = document.createElement('a');
+      subscribe.className = 'subscribe-link';
+      subscribe.href = 'https://www.youtube.com/@nebulamedia-u8b?sub_confirmation=1';
+      subscribe.target = '_blank';
+      subscribe.rel = 'noopener noreferrer';
+      subscribe.textContent = 'Subscribe on YouTube';
+      const changesHeading = document.createElement('h3');
+      changesHeading.textContent = 'Latest website changes';
       popupList = document.createElement('ul');
       popupList.innerHTML = '<li>Loading latest changes…</li>';
       const form = document.createElement('form');
@@ -52,7 +56,7 @@
       button.type = 'submit';
       button.textContent = 'Confirm and close';
       form.append(button);
-      dialog.append(title, announcement, popupList, form);
+      dialog.append(title, reminder, subscribe, changesHeading, popupList, form);
       document.body.append(dialog);
       dialog.showModal();
       try { window.sessionStorage.setItem(popupSessionKey, '1'); }

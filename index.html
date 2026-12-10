@@ -5,11 +5,11 @@
 	<title>Nebula Research</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="css/index.css?v=all-widths-menu">
-    <link rel="stylesheet" href="css/home.css?v=all-widths-menu">
+    <link rel="stylesheet" href="css/home.css?v=sidebar-notices">
     <script src="js/site-menu.js" defer></script>
 	<script src="js/fred-charts.js?v=vix-index" defer></script>
-  <link rel="stylesheet" href="css/latest-changes.css">
-  <script src="js/latest-changes.js?v=pinned-announcement" defer></script>
+  <link rel="stylesheet" href="css/latest-changes.css?v=subscribe-reminder">
+  <script src="js/latest-changes.js?v=subscribe-reminder" defer></script>
 </head>
 
 <body class="home-page">
@@ -54,6 +54,11 @@
 	</div>
 		<!-- TradingView Widget END -->
 	</div>
+
+	<section class="sidebar-notices" id="notices" aria-labelledby="notices-heading">
+		<h2 id="notices-heading">Notices</h2>
+		<iframe src="notices.html" title="Notices" loading="lazy"></iframe>
+	</section>
   </div>
 
   <div class="column right">

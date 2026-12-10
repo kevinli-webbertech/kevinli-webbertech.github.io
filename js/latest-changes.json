@@ -1,5 +1,10 @@
 [
   {
+    "sha": "6713a6b4",
+    "date": "2026-12-10T10:37:51-05:00",
+    "message": "new course"
+  },
+  {
     "sha": "9634a2ac",
     "date": "2026-12-06T23:48:58-05:00",
     "message": "new files"
@@ -18,10 +23,5 @@
     "sha": "3faf5c94",
     "date": "2026-12-03T21:07:59-05:00",
     "message": "Show Indicators hamburger menu on desktop"
-  },
-  {
-    "sha": "d73d365e",
-    "date": "2026-12-03T20:58:22-05:00",
-    "message": "Unify site navigation and reorganize market charts"
   }
 ]
