@@ -1,5 +1,10 @@
 [
   {
+    "sha": "41596eee",
+    "date": "2026-12-10T17:02:27-05:00",
+    "message": "Move notices to the index left sidebar and add subscribe reminder popup"
+  },
+  {
     "sha": "6713a6b4",
     "date": "2026-12-10T10:37:51-05:00",
     "message": "new course"
@@ -18,10 +23,5 @@
     "sha": "444f1cad",
     "date": "2026-12-03T21:15:41-05:00",
     "message": "Refresh homepage layout and expand market sentiment indicators"
-  },
-  {
-    "sha": "3faf5c94",
-    "date": "2026-12-03T21:07:59-05:00",
-    "message": "Show Indicators hamburger menu on desktop"
   }
 ]

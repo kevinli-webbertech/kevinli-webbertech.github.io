@@ -196,8 +196,41 @@ body {
 }
 
 @media (min-width: 1281px) {
+	.course-layout {
+		display: grid;
+		grid-template-columns: minmax(16rem, 20%) minmax(0, 1fr);
+		align-items: start;
+	}
+
+	.course-layout::after {
+		content: none;
+	}
+
 	.course-layout > #nav_menu {
-		margin-left: 20%;
+		grid-column: 1 / -1;
+	}
+
+	.course-layout > .column {
+		position: static;
+		float: none;
+		width: auto;
+		min-width: 0;
+		min-height: 0;
+		margin: 0;
+	}
+
+	.course-layout > #left_sidebar {
+		position: sticky;
+		top: 0;
+		height: 100vh;
+		box-sizing: border-box;
+		overflow-x: hidden;
+		overflow-y: auto;
+	}
+
+	.course-layout > .column.right {
+		min-height: 100vh;
+		overflow: visible;
 	}
 
 	.course-layout > .column.right > .content {
@@ -245,6 +278,10 @@ body {
 #sidebar_content li { position: relative; margin: 2px 0; min-width: 0; }
 #sidebar_content .caret { position: relative; display: block; padding: 7px 5px 7px 19px; font-weight: 600; overflow-wrap: anywhere; }
 #sidebar_content .caret::before { position: absolute; left: 4px; top: 10px; width: 9px; margin: 0; font-size: 9px; line-height: 1; color: #64748b; }
+#sidebar_content #trading-courses-sidebar { display: flex; flex-wrap: wrap; align-items: center; }
+#sidebar_content #trading-courses-sidebar > .nested,
+#sidebar_content #trading-courses-sidebar > #trading-unlock-box { flex-basis: 100%; }
+#sidebar_content #trading-courses-sidebar .trading-lock-icon { margin-left: 2px; }
 #sidebar_content .nested { border-left: 1px solid #e5e7eb; margin-left: 7px; }
 #sidebar_content .nested > ol { padding-inline-start: 0 !important; }
 #sidebar_content a { display: block; position: relative; padding: 5px 5px 5px 14px; font-size: .9375rem; line-height: 1.5; overflow-wrap: anywhere; }

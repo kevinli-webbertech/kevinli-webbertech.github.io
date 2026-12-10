@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-labelledby="t d">
+  <title id="t">MLOps reference architecture</title>
+  <desc id="d">Five stages from data sources to serving and monitoring, supported by an orchestration layer and a platform layer, with a feedback path that triggers retraining.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 z" fill="#475569"/>
+    </marker>
+    <marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 z" fill="#be123c"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="470" fill="#f8fafc"/>
+  <text x="560" y="26" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#1f2937">MLOps Reference Architecture</text>
+
+  <path d="M1000 80 V64 H560 V78" stroke="#be123c" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#r)"/>
+  <text x="780" y="57" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#be123c">Drift or performance alert triggers retraining</text>
+
+  <g font-family="Arial, sans-serif">
+    <g text-anchor="middle" font-size="16" font-weight="bold">
+      <rect x="30" y="80" width="180" height="40" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+      <text x="120" y="106" fill="#1e293b">Data Sources</text>
+      <rect x="250" y="80" width="180" height="40" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+      <text x="340" y="106" fill="#1e3a8a">Data &amp; Features</text>
+      <rect x="470" y="80" width="180" height="40" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+      <text x="560" y="106" fill="#14532d">Train &amp; Track</text>
+      <rect x="690" y="80" width="180" height="40" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <text x="780" y="106" fill="#78350f">Release</text>
+      <rect x="910" y="80" width="180" height="40" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+      <text x="1000" y="106" fill="#7f1d1d">Serve &amp; Monitor</text>
+    </g>
+
+    <g fill="#ffffff" stroke="#cbd5e1" stroke-width="2">
+      <rect x="30" y="120" width="180" height="190" rx="8"/>
+      <rect x="250" y="120" width="180" height="190" rx="8"/>
+      <rect x="470" y="120" width="180" height="190" rx="8"/>
+      <rect x="690" y="120" width="180" height="190" rx="8"/>
+      <rect x="910" y="120" width="180" height="190" rx="8"/>
+    </g>
+
+    <g font-size="13" fill="#334155">
+      <text x="44" y="152">• Operational databases</text>
+      <text x="44" y="184">• APIs &amp; SaaS data</text>
+      <text x="44" y="216">• Event streams (Kafka)</text>
+      <text x="44" y="248">• Files &amp; object storage</text>
+      <text x="44" y="280">• Labels &amp; user feedback</text>
+
+      <text x="264" y="152">• Ingest: Airflow, Spark</text>
+      <text x="264" y="184">• Great Expectations tests</text>
+      <text x="264" y="216">• Version: DVC, lakeFS</text>
+      <text x="264" y="248">• Feature store: Feast</text>
+      <text x="264" y="280">• Offline + online features</text>
+
+      <text x="484" y="152">• Notebooks &amp; IDEs</text>
+      <text x="484" y="184">• scikit-learn, PyTorch</text>
+      <text x="484" y="216">• XGBoost, TensorFlow</text>
+      <text x="484" y="248">• Tracking: MLflow</text>
+      <text x="484" y="280">• Tuning: Optuna, Ray Tune</text>
+
+      <text x="704" y="152">• Model registry: MLflow</text>
+      <text x="704" y="184">• Automated tests &amp; gates</text>
+      <text x="704" y="216">• CI: GitHub Actions</text>
+      <text x="704" y="248">• Docker image build</text>
+      <text x="704" y="280">• CD: Argo CD, Helm</text>
+
+      <text x="924" y="152">• Serve: KServe, FastAPI</text>
+      <text x="924" y="184">• Batch, real-time, stream</text>
+      <text x="924" y="216">• Prometheus + Grafana</text>
+      <text x="924" y="248">• Drift: Evidently</text>
+      <text x="924" y="280">• Alerts &amp; dashboards</text>
+    </g>
+
+    <g stroke="#475569" stroke-width="2.5" marker-end="url(#a)">
+      <line x1="210" y1="100" x2="248" y2="100"/>
+      <line x1="430" y1="100" x2="468" y2="100"/>
+      <line x1="650" y1="100" x2="688" y2="100"/>
+      <line x1="870" y1="100" x2="908" y2="100"/>
+    </g>
+
+    <rect x="250" y="330" width="620" height="44" rx="8" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="560" y="350" font-size="15" font-weight="bold" text-anchor="middle" fill="#4c1d95">Orchestration &amp; Automation</text>
+    <text x="560" y="367" font-size="13" text-anchor="middle" fill="#334155">Airflow, Kubeflow Pipelines, Prefect, Dagster: schedules and triggers training</text>
+
+    <rect x="30" y="390" width="1060" height="44" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+    <text x="560" y="410" font-size="15" font-weight="bold" text-anchor="middle" fill="#1e293b">Platform</text>
+    <text x="560" y="427" font-size="13" text-anchor="middle" fill="#334155">Git and GitHub, Docker, Kubernetes, Terraform, AWS / GCP / Azure, IAM and secrets</text>
+  </g>
+</svg>

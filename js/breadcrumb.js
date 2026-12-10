@@ -2,7 +2,8 @@
   function labelize(segment) {
     return decodeURIComponent(segment)
       .replace(/[-_]+/g, " ")
-      .replace(/\b\w/g, (c) => c.toUpperCase());
+      .replace(/\b\w/g, (c) => c.toUpperCase())
+      .replace(/\bMl Ops\b|\bMlops\b/g, "MLOps");
   }
 
   function getCrumbHref(acc) {
