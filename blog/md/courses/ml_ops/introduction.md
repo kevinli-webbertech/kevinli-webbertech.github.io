@@ -1,5 +1,9 @@
 # Introduction to MLOps
 
+**MLOps = Machine Learning + DevOps + Data Engineering**
+
+This course breaks MLOps down into focused topics: this introduction covers core concepts and the lifecycle, followed by dedicated pages on the [technology stack](technology_stack.html), [data versioning, experiment tracking, and feature stores](data_versioning_and_tracking.html), [model deployment and serving](model_deployment.html), [monitoring and drift](monitoring_and_drift.html), [pipeline automation](pipeline_automation.html), and an [example project with a learning roadmap](example_project.html).
+
 ## What is MLOps?
 
 **MLOps** (Machine Learning Operations) is a set of practices that combines Machine Learning, DevOps, and Data Engineering to deploy and maintain ML models in production reliably and efficiently.
@@ -22,17 +26,35 @@ MLOps solves these problems by automating and standardizing the end-to-end ML wo
 
 ---
 
+## DevOps vs. MLOps vs. LLMOps
+
+| Feature | DevOps | MLOps | LLMOps |
+| --- | --- | --- | --- |
+| Primary asset | Source code | Data and models | Prompts, models and context |
+| Version control | Git | Git, DVC, model registry | Git, prompt registry |
+| Testing | Unit and integration | Accuracy, precision, recall | Response quality, hallucination |
+| Deployment | Application | Trained model | LLM application |
+| Monitoring | CPU, memory, errors | Model accuracy, drift | Tokens, cost, latency, quality |
+| Continuous training | No | Often | Optional |
+| GPU requirements | Usually no | Often | Depends on hosting |
+| Common tools | Jenkins, Docker | MLflow, Kubeflow | Langfuse, LiteLLM |
+
+MLOps extends DevOps, while LLMOps specializes in operating applications built around large language models.
+
+---
+
 ## The ML Lifecycle
 
-```
-Data Collection → Data Preprocessing → Feature Engineering
-       ↓
-Model Training → Model Evaluation → Model Validation
-       ↓
-Model Packaging → Model Deployment → Model Monitoring
-       ↓
-          Feedback Loop (retrain as needed)
-```
+<figure style="margin: 1.25rem 0; max-width: 520px; break-inside: avoid;">
+  <img src="../../../images/mlops/lifecycle.png" alt="Nine-stage MLOps lifecycle: data sources, data engineering, feature engineering, model training, experiment tracking, model registry, model deployment, production monitoring, and continuous retraining, with a feedback loop back to model training." width="1040" height="1520" style="display: block; max-width: 100%; height: auto;">
+  <figcaption>A machine learning application can deteriorate even when its source code remains unchanged, because real-world data patterns change — hence the continuous feedback loop back into training.</figcaption>
+</figure>
+
+| Mechanism | Full name | Purpose |
+| --- | --- | --- |
+| CI | Continuous Integration | Automatically test code, data and models |
+| CD | Continuous Delivery/Deployment | Automatically release validated models |
+| CT | Continuous Training | Retrain models when new data or performance degradation warrants it |
 
 ### Phases Explained
 
@@ -86,11 +108,20 @@ Enable data scientists, ML engineers, and DevOps teams to work together using sh
 
 ## MLOps Maturity Levels
 
-| Level | Description |
-|---|---|
-| **Level 0** | Manual process — scripts run locally, models deployed by hand |
-| **Level 1** | ML pipeline automation — training pipelines automated, CT enabled |
-| **Level 2** | CI/CD pipeline automation — full automation from code commit to production deployment |
+```
+Level 0: Manual ML  →  Level 1: Automated ML pipeline  →  Level 2: Full CI/CD/CT
+```
+
+| Capability | Level 0 | Level 1 | Level 2 |
+|---|---|---|---|
+| Data preparation | Manual | Automated | Automated |
+| Model training | Manual | Automated | Automated |
+| Experiment tracking | Optional | Yes | Yes |
+| Model deployment | Manual | Partial automation | Automated |
+| Continuous training | No | Yes | Yes |
+| Drift monitoring | Limited | Supported | Integrated |
+| CI/CD | Limited | Partial | Full |
+| Rollback | Manual | Supported | Integrated |
 
 Most organizations start at Level 0 and gradually mature toward Level 2.
 

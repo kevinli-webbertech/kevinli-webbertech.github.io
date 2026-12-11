@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
-	<title>Market Indicators | Kevin Li</title>
+	<title>Nebula Research — Market Indicators</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="../css/index.css?v=all-widths-menu">
     <script src="../js/site-menu.js" defer></script>
@@ -23,16 +23,15 @@
                 <li><a href="../index.html">home</a></li>
                 <li><a href="indicator.html" aria-current="page">indicator</a></li>
                 <li><a href="watchlist.html">Watchlist</a></li>
-                <li><a href="news.html">news</a></li>
-
-                <li><a href="trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
                 <li><a href="../courses.htm">Courses</a></li>
                 <li><a href="investment.html">Investment</a></li>
+                <li><a href="trading_course.html">trading course<span class="hot-badge">HOT</span></a></li>
+                <li><a href="news.html">news</a></li>
             </ul>
        </nav>
   <div class="column left" id= "left_sidebar">
     <h2>Market Indicators</h2>
-    <nav id="indicator" aria-label="Indicator topics"><ul><li><a href="https://fred.stlouisfed.org/docs/api/fred/">FRED API</a></li><li><a href="../index.html#fed_data">FRED Data</a></li><li><a href="../index.html#indices">Major Indices and Indicators</a></li><li><a href="#job_data">Job Data</a></li><li><a href="#personal_finance">Personal Finance</a></li><li><a href="#housing_sales">Housing Sales</a></li><li><a href="#car_sales">Vehicle Sales</a></li><li><a href="#retails">Retail Sales</a></li><li><a href="#housing_supply">Housing Supply</a></li><li><a href="#durable_goods">Durable Goods Orders</a></li><li><a href="#economic_growth">Economic Growth</a></li><li><a href="#copper_ppi">Copper and Producer Prices</a></li><li><a href="#oil_cpi">Oil and Consumer Prices</a></li><li><a href="#inflation_expectations">Inflation Expectations</a></li><li><a href="#interest_rates">US Interest Rates</a></li><li><a href="#credit_risk">Market Sentiment and Credit Risk</a></li><li><a href="../index.html#sector_etfs">U.S. Sector ETFs</a></li><li><a href="watchlist.html#live_markets">Stocks and Quotes</a></li></ul></nav>
+    <nav id="indicator" aria-label="Indicator topics"><ul><li><a href="../index.html#indices">Major Indices and Indicators</a></li><li><a href="#credit_risk">Market Sentiment and Credit Risk</a></li><li><a href="#interest_rates">US Interest Rates</a></li><li><a href="#inflation_expectations">Inflation Expectations</a></li><li><a href="#economic_growth">Economic Growth</a></li><li><a href="#job_data">Job Data</a></li><li><a href="#personal_finance">Personal Finance</a></li><li><a href="#housing_sales">Housing Sales</a></li><li><a href="#car_sales">Vehicle Sales</a></li><li><a href="#retails">Retail Sales</a></li><li><a href="#housing_supply">Housing Supply</a></li><li><a href="#durable_goods">Durable Goods Orders</a></li><li><a href="#copper_ppi">Copper and Producer Prices</a></li><li><a href="#oil_cpi">Oil and Consumer Prices</a></li><li><a href="../index.html#sector_etfs">U.S. Sector ETFs</a></li><li><a href="watchlist.html#live_markets">Stocks and Quotes</a></li><li><a href="https://fred.stlouisfed.org/docs/api/fred/">FRED API</a></li><li><a href="../index.html#fed_data">FRED Data</a></li></ul></nav>
     <p></p>
   </div>
 
@@ -40,6 +39,74 @@
 
 	  <div class="content grid-container">
             <header class="indicator-intro"><p>MARKET RESEARCH</p><h1>Market Indicators</h1><p>Explore economic charts from FRED, Federal Reserve Bank of St. Louis, alongside stock and market-quote widgets. Open each source link for chart controls, release dates, units, and original data providers.</p></header>
+<section class="indicator-topic" id="credit_risk">
+<h2>Market Sentiment and Credit Risk</h2>
+<p class="chart-description">Use these measures to track volatility, demand for riskier bonds, and broader financial stress.</p>
+<div class="indicator-cards"><article class="indicator-card fred-card">
+<h3>US High-Yield Credit Spread</h3><p class="chart-description">ICE BofA US High Yield option-adjusted spread over Treasuries. Wider spreads indicate investors are demanding more compensation for junk-bond risk.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=BAMLH0A0HYM2&amp;width=670&amp;height=475" title="FRED: US High-Yield Credit Spread" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" target="_blank" rel="noopener noreferrer">Open BAMLH0A0HYM2 on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>VIX</h3><p class="chart-description">Daily measure of expected S&amp;P 500 volatility over the next 30 days, derived from option prices.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=VIXCLS&amp;width=670&amp;height=475" title="FRED: VIX" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener noreferrer">Open VIXCLS on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>U.S. Investment-Grade Credit Spread</h3><p class="chart-description">Compare with the high-yield spread to see how much more risk premium the lower-rated bonds command.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=BAMLC0A0CM&amp;width=670&amp;height=475" title="FRED: U.S. Investment-Grade Credit Spread" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/BAMLC0A0CM" target="_blank" rel="noopener noreferrer">Open BAMLC0A0CM on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>S&amp;P 500 Three-Month Implied Volatility</h3><p class="chart-description">Compare this with the 30-day VIX to see whether expected volatility is higher in the near term.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=VXVCLS&amp;width=670&amp;height=475" title="FRED: S&amp;P 500 Three-Month Implied Volatility" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/VXVCLS" target="_blank" rel="noopener noreferrer">Open VXVCLS on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>St. Louis Fed Financial Stress Index</h3><p class="chart-description">Weekly composite of rates, spreads, and other market indicators. Values above zero indicate above-average financial stress.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=STLFSI4&amp;width=670&amp;height=475" title="FRED: St. Louis Fed Financial Stress Index" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/STLFSI4" target="_blank" rel="noopener noreferrer">Open STLFSI4 on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>Chicago Fed National Financial Conditions Index</h3><p class="chart-description">Weekly measure of financial conditions. Positive values indicate tighter-than-average conditions.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=NFCI&amp;width=670&amp;height=475" title="FRED: Chicago Fed National Financial Conditions Index" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/NFCI" target="_blank" rel="noopener noreferrer">Open NFCI on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card indicator-card-wide">
+<h3>Equity Put/Call Ratio</h3><p class="chart-description">Cboe reports daily put volume relative to call volume. A higher ratio can signal more defensive positioning.</p>
+<p class="chart-source"><a href="https://www.cboe.com/us/options/market_statistics/daily/" target="_blank" rel="noopener noreferrer">View equity and total put/call ratios at Cboe &rarr;</a></p>
+</article>
+</div></section>
+<section class="indicator-topic" id="interest_rates"><h2>US Interest Rates</h2><div class="indicator-cards"><article class="indicator-card fred-card">
+<h3>Federal Funds Effective Rate</h3><p class="chart-description">Monthly effective rate, not the target-range upper limit.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=FEDFUNDS&amp;width=670&amp;height=475" title="FRED: Federal Funds Effective Rate" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/FEDFUNDS" target="_blank" rel="noopener noreferrer">Open FEDFUNDS on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>10-Year Treasury Yield</h3><p class="chart-description">Daily constant-maturity Treasury yield.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DGS10&amp;width=670&amp;height=475" title="FRED: 10-Year Treasury Yield" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener noreferrer">Open DGS10 on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>Federal Funds Target Range Upper Limit</h3><p class="chart-description">Daily upper bound of the FOMC target range.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DFEDTARU&amp;width=670&amp;height=475" title="FRED: Federal Funds Target Range Upper Limit" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/DFEDTARU" target="_blank" rel="noopener noreferrer">Open DFEDTARU on FRED &rarr;</a></p>
+</article></div></section>
+<section class="indicator-topic" id="inflation_expectations"><h2>Inflation Expectations</h2><div class="indicator-cards"><article class="indicator-card fred-card">
+<h3>10-Year Breakeven Inflation</h3><p class="chart-description">Market-based inflation compensation; not a forecast of the Fed&#8217;s policy rate.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=T10YIE&amp;width=670&amp;height=475" title="FRED: 10-Year Breakeven Inflation" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/T10YIE" target="_blank" rel="noopener noreferrer">Open T10YIE on FRED &rarr;</a></p>
+</article></div></section>
+<section class="indicator-topic" id="economic_growth"><h2>Economic Growth</h2><div class="indicator-cards"><article class="indicator-card fred-card">
+<h3>Weekly Economic Index</h3><p class="chart-description">Weekly activity index; distinct from reported GDP growth.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=WEI&amp;width=670&amp;height=475" title="FRED: Weekly Economic Index" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/WEI" target="_blank" rel="noopener noreferrer">Open WEI on FRED &rarr;</a></p>
+</article>
+<article class="indicator-card fred-card">
+<h3>Real GDP</h3><p class="chart-description">Inflation-adjusted GDP level. Use FRED&#8217;s Edit Graph controls to view a growth-rate transformation.</p>
+<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=GDPC1&amp;width=670&amp;height=475" title="FRED: Real GDP" width="670" height="525" loading="lazy"></iframe>
+<p class="chart-source"><a href="https://fred.stlouisfed.org/series/GDPC1" target="_blank" rel="noopener noreferrer">Open GDPC1 on FRED &rarr;</a></p>
+</article></div></section>
 <section class="indicator-topic" id="job_data"><h2>Job Data</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Nonfarm Payrolls</h3><p class="chart-description">Employment level, seasonally adjusted.</p>
 <iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PAYEMS&amp;width=670&amp;height=475" title="FRED: Nonfarm Payrolls" width="670" height="525" loading="lazy"></iframe>
@@ -110,16 +177,6 @@
 <iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=GACDISA066MSFRBNY&amp;width=670&amp;height=475" title="FRED: Empire State Manufacturing Survey" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/GACDISA066MSFRBNY" target="_blank" rel="noopener noreferrer">Open GACDISA066MSFRBNY on FRED &rarr;</a></p>
 </article></div></section>
-<section class="indicator-topic" id="economic_growth"><h2>Economic Growth</h2><div class="indicator-cards"><article class="indicator-card fred-card">
-<h3>Weekly Economic Index</h3><p class="chart-description">Weekly activity index; distinct from reported GDP growth.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=WEI&amp;width=670&amp;height=475" title="FRED: Weekly Economic Index" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/WEI" target="_blank" rel="noopener noreferrer">Open WEI on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card fred-card">
-<h3>Real GDP</h3><p class="chart-description">Inflation-adjusted GDP level. Use FRED&#8217;s Edit Graph controls to view a growth-rate transformation.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=GDPC1&amp;width=670&amp;height=475" title="FRED: Real GDP" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/GDPC1" target="_blank" rel="noopener noreferrer">Open GDPC1 on FRED &rarr;</a></p>
-</article></div></section>
 <section class="indicator-topic" id="copper_ppi"><h2>Copper and Producer Prices</h2><div class="indicator-cards"><article class="indicator-card fred-card">
 <h3>Global Copper Price</h3><p class="chart-description">Monthly price in US dollars per metric ton; not a copper/gold ratio.</p>
 <iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=PCOPPUSDM&amp;width=670&amp;height=475" title="FRED: Global Copper Price" width="670" height="525" loading="lazy"></iframe>
@@ -140,64 +197,6 @@
 <iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=CPIAUCSL&amp;width=670&amp;height=475" title="FRED: Consumer Price Index" width="670" height="525" loading="lazy"></iframe>
 <p class="chart-source"><a href="https://fred.stlouisfed.org/series/CPIAUCSL" target="_blank" rel="noopener noreferrer">Open CPIAUCSL on FRED &rarr;</a></p>
 </article></div></section>
-<section class="indicator-topic" id="inflation_expectations"><h2>Inflation Expectations</h2><div class="indicator-cards"><article class="indicator-card fred-card">
-<h3>10-Year Breakeven Inflation</h3><p class="chart-description">Market-based inflation compensation; not a forecast of the Fed&#8217;s policy rate.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=T10YIE&amp;width=670&amp;height=475" title="FRED: 10-Year Breakeven Inflation" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/T10YIE" target="_blank" rel="noopener noreferrer">Open T10YIE on FRED &rarr;</a></p>
-</article></div></section>
-<section class="indicator-topic" id="interest_rates"><h2>US Interest Rates</h2><div class="indicator-cards"><article class="indicator-card fred-card">
-<h3>Federal Funds Effective Rate</h3><p class="chart-description">Monthly effective rate, not the target-range upper limit.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=FEDFUNDS&amp;width=670&amp;height=475" title="FRED: Federal Funds Effective Rate" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/FEDFUNDS" target="_blank" rel="noopener noreferrer">Open FEDFUNDS on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card fred-card">
-<h3>10-Year Treasury Yield</h3><p class="chart-description">Daily constant-maturity Treasury yield.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DGS10&amp;width=670&amp;height=475" title="FRED: 10-Year Treasury Yield" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener noreferrer">Open DGS10 on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card fred-card">
-<h3>Federal Funds Target Range Upper Limit</h3><p class="chart-description">Daily upper bound of the FOMC target range.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=DFEDTARU&amp;width=670&amp;height=475" title="FRED: Federal Funds Target Range Upper Limit" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/DFEDTARU" target="_blank" rel="noopener noreferrer">Open DFEDTARU on FRED &rarr;</a></p>
-</article></div></section>
-<section class="indicator-topic" id="credit_risk">
-<h2>Market Sentiment and Credit Risk</h2>
-<p class="chart-description">Use these measures to track volatility, demand for riskier bonds, and broader financial stress.</p>
-<div class="indicator-cards"><article class="indicator-card fred-card">
-<h3>US High-Yield Credit Spread</h3><p class="chart-description">ICE BofA US High Yield option-adjusted spread over Treasuries. Wider spreads indicate investors are demanding more compensation for junk-bond risk.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=BAMLH0A0HYM2&amp;width=670&amp;height=475" title="FRED: US High-Yield Credit Spread" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" target="_blank" rel="noopener noreferrer">Open BAMLH0A0HYM2 on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card fred-card">
-<h3>VIX</h3><p class="chart-description">Daily measure of expected S&amp;P 500 volatility over the next 30 days, derived from option prices.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=VIXCLS&amp;width=670&amp;height=475" title="FRED: VIX" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener noreferrer">Open VIXCLS on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card fred-card">
-<h3>U.S. Investment-Grade Credit Spread</h3><p class="chart-description">Compare with the high-yield spread to see how much more risk premium the lower-rated bonds command.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=BAMLC0A0CM&amp;width=670&amp;height=475" title="FRED: U.S. Investment-Grade Credit Spread" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/BAMLC0A0CM" target="_blank" rel="noopener noreferrer">Open BAMLC0A0CM on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card fred-card">
-<h3>S&amp;P 500 Three-Month Implied Volatility</h3><p class="chart-description">Compare this with the 30-day VIX to see whether expected volatility is higher in the near term.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=VXVCLS&amp;width=670&amp;height=475" title="FRED: S&amp;P 500 Three-Month Implied Volatility" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/VXVCLS" target="_blank" rel="noopener noreferrer">Open VXVCLS on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card fred-card">
-<h3>St. Louis Fed Financial Stress Index</h3><p class="chart-description">Weekly composite of rates, spreads, and other market indicators. Values above zero indicate above-average financial stress.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=STLFSI4&amp;width=670&amp;height=475" title="FRED: St. Louis Fed Financial Stress Index" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/STLFSI4" target="_blank" rel="noopener noreferrer">Open STLFSI4 on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card fred-card">
-<h3>Chicago Fed National Financial Conditions Index</h3><p class="chart-description">Weekly measure of financial conditions. Positive values indicate tighter-than-average conditions.</p>
-<iframe data-fred-chart data-fred-fit-height src="https://fred.stlouisfed.org/graph/graph-landing.php?id=NFCI&amp;width=670&amp;height=475" title="FRED: Chicago Fed National Financial Conditions Index" width="670" height="525" loading="lazy"></iframe>
-<p class="chart-source"><a href="https://fred.stlouisfed.org/series/NFCI" target="_blank" rel="noopener noreferrer">Open NFCI on FRED &rarr;</a></p>
-</article>
-<article class="indicator-card indicator-card-wide">
-<h3>Equity Put/Call Ratio</h3><p class="chart-description">Cboe reports daily put volume relative to call volume. A higher ratio can signal more defensive positioning.</p>
-<p class="chart-source"><a href="https://www.cboe.com/us/options/market_statistics/daily/" target="_blank" rel="noopener noreferrer">View equity and total put/call ratios at Cboe &rarr;</a></p>
-</article>
-</div></section>
 </div> <!--end of content div-->
 
   </div> <!-- Right column -->
