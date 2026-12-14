@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>什么是做市商（Market Maker） | 投资研究</title>
+  <link rel="alternate" hreflang="en" href="market_makers_EN.html">
+  <style>
+    body { margin: 0; color: #1c2733; font: 16px/1.6 system-ui, "Microsoft YaHei", sans-serif; }
+    main { max-width: 55rem; margin: 2rem auto; padding: 0 1rem; }
+    a { color: #174f85; }
+    .breadcrumb { padding-bottom: .75rem; border-bottom: 1px solid #d8e0e8; }
+    .breadcrumb, .downloads { display: flex; flex-wrap: wrap; gap: .25rem .875rem; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 1.5em; }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; min-width: 30rem; border-collapse: collapse; font-size: .9em; }
+    th, td { padding: .45em .55em; border: 1px solid #b9c7d5; text-align: start; }
+    th { background: #e9f2f9; }
+    tbody th { background: inherit; }
+    li + li { margin-top: .5em; }
+    figure { margin: 1rem 0; }
+    figure img { max-width: 100%; height: auto; border-radius: .5rem; }
+    .flow ol { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 1rem 0; }
+    .flow li { background: #e9f2f9; border: 1px solid #b9c7d5; border-radius: .5rem; padding: .5em .75em; font-size: .9em; }
+    .flow li + li::before { content: "\2192"; margin-inline-end: .5rem; color: #174f85; }
+    blockquote { margin: 1em 0; padding: .5em 1em; border-inline-start: 3px solid #b9c7d5; color: #45566a; font-size: .95em; }
+    @page { size: letter; margin: .5in; }
+    @media print {
+      body { font-size: 10.5pt; line-height: 1.35; print-color-adjust: exact; }
+      main { max-width: none; margin: 0; padding: 0; }
+      .breadcrumb, .downloads { display: none; }
+      h1, h2 { break-after: avoid; }
+      h1 { margin: 0 0 .45em; font-size: 1.8em; }
+      h2 { margin: .85em 0 .35em; font-size: 1.35em; }
+      p { margin: .6em 0; orphans: 3; widows: 3; }
+      ol { margin: .5em 0; }
+      tr, li { break-inside: avoid; }
+      .table-scroll { overflow: visible; }
+      table { min-width: 0; }
+      th, td { padding: .3em .45em; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="breadcrumb" aria-label="路径导航">
+      <a href="../../../index.html">首页</a>
+      <a href="../../../html/investment.html#fin-products">投资研究</a>
+      <a href="market_makers_EN.html" lang="en" hreflang="en">English</a>
+    </nav>
+    <p class="downloads">
+      <a href="../../md/investment/market_makers_CN.pdf" type="application/pdf" download>下载 PDF</a>
+      <a href="../../md/investment/market_makers_CN.md" download>下载 Markdown</a>
+    </p>
+    <h1>什么是做市商（Market Maker）</h1>
+<figure><img alt="什么是做市商" src="../../images/investment/market_makers_thumb.png" /></figure>
+<blockquote>
+<p>配套素材：<code>什么是做市商_v1.png</code>、<code>什么是做市商_v2.png</code>
+本文数据为公开资料整理，截至 2026年12月，仅作科普参考，不构成投资建议。买卖价差示例为示意性数字，非实时报价。</p>
+</blockquote>
+<h2>定义</h2>
+<p><strong>做市商（Market Maker）</strong>是持续在交易所或场外市场报出买价（Bid）和卖价（Ask）的机构，承担为市场提供流动性的角色。它们通过买卖价差（Bid-Ask Spread）赚取利润，同时承担持有库存（Inventory）的风险。</p>
+<p>在现代美股市场，绝大多数做市业务由高频交易（HFT）公司完成，例如 <strong>Citadel Securities、Virtu Financial、Jane Street</strong> 等。据行业估算，<strong>Citadel Securities 约占美股总成交量的 25%，并执行约 50% 的散户股票订单</strong>（第三方行业资料估算，非官方披露数字，仅供数量级参考）。</p>
+<h2>如何读懂双边报价（真实场景示例）</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>报价</th>
+<th>每股价格</th>
+<th>对投资者的含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买价 Bid</td>
+<td>$9.98</td>
+<td>做市商愿意买入的价格，投资者可以按此价卖出</td>
+</tr>
+<tr>
+<td>卖价 Ask</td>
+<td>$10.02</td>
+<td>做市商愿意卖出的价格，投资者可以按此价买入</td>
+</tr>
+</tbody>
+</table></div>
+<p>买卖价差为每股 <strong>$0.04</strong>。如果 $10.02 的卖价仍然有效且至少有 1,000 股可成交，按此价买入 1,000 股需支付 <strong>$10,020</strong>（费用另计）。报价会随市场实时变化，显示价格也只适用于当时的可成交数量。</p>
+<h3>补充示例：多档盘口（Level 2）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>报价类型</th>
+<th>价格</th>
+<th>数量（股）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买价 Bid</td>
+<td>$101.28</td>
+<td>2,500</td>
+</tr>
+<tr>
+<td>买价 Bid</td>
+<td>$101.27</td>
+<td>4,000</td>
+</tr>
+<tr>
+<td>买价 Bid</td>
+<td>$101.26</td>
+<td>6,200</td>
+</tr>
+<tr>
+<td>卖价 Ask</td>
+<td>$101.29</td>
+<td>2,800</td>
+</tr>
+<tr>
+<td>卖价 Ask</td>
+<td>$101.30</td>
+<td>4,500</td>
+</tr>
+<tr>
+<td>卖价 Ask</td>
+<td>$101.31</td>
+<td>5,600</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>示例表格为示意性盘口数据，用于说明买卖价差的概念，非真实市场报价。</em></p>
+<div class="flow" role="img" aria-label="flow diagram"><ol><li>投资者 A（买方）</li><li>做市商 Market Maker</li><li>投资者 B（卖方）</li><li>做市利润</li></ol></div>
+
+<h2>做市商如何赚钱、又承担什么风险</h2>
+<p>买卖价差是做市商潜在的收入来源。一个简化的量化例子：做市商报价 Bid $50.00 / Ask $50.01，如果它在 $50.00 买入、在 $50.01 卖出，每股赚 $0.01 价差；假设每天成交 100 万股，粗略毛利约为 <strong>$10,000</strong>（尚未扣除技术成本、交易所费用、人工成本）。</p>
+<p>但如果做市商买入股票后，价格在其卖出或对冲之前下跌，这笔头寸的亏损可能超过已经赚取的价差——对冲成本和交易成本也会影响最终的实际损益。</p>
+<h2>美国市场实例</h2>
+<p><strong>Citadel Securities</strong> 为美国股票提供流动性，并在纽约证券交易所担任指定做市商（Designated Market Maker）。<strong>Virtu Financial</strong> 在包括美国在内的多个市场为不同证券提供做市服务。据第三方行业资料估算，<strong>Citadel Securities 约占美股总成交量的 25%，并执行约 50% 的散户股票订单</strong>（非官方披露数字，仅供数量级参考）。</p>
+<h2>资产管理、证券经纪与做市如何并存</h2>
+<p>多家知名机构同时经营不止一类业务；同一品牌下，具体由哪个法律实体扮演什么角色，取决于交易中提供的是哪项服务：</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>机构</th>
+<th>业务分工</th>
+<th>披露/角色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vanguard（先锋领航）</td>
+<td>管理基金，并通过 Vanguard Brokerage Services 提供零售证券经纪服务</td>
+<td>证券经纪</td>
+</tr>
+<tr>
+<td>Fidelity Investments（富达投资）</td>
+<td>管理投资，并通过 Fidelity Brokerage Services LLC 处理客户委托</td>
+<td>证券经纪</td>
+</tr>
+<tr>
+<td>Charles Schwab（嘉信理财）</td>
+<td>Schwab Asset Management 管理嘉信的基金和 ETF；Charles Schwab &amp; Co. 提供证券经纪服务</td>
+<td>经纪与投资顾问</td>
+</tr>
+<tr>
+<td>J.P. Morgan（摩根大通）</td>
+<td>管理投资，通过 J.P. Morgan Securities LLC 提供证券经纪服务，并在股票和固定收益等市场参与做市</td>
+<td>证券经纪 + 做市</td>
+</tr>
+<tr>
+<td>Goldman Sachs（高盛）</td>
+<td>管理客户资产；Goldman Sachs &amp; Co. LLC 还为客户执行证券经纪交易，并开展做市业务</td>
+<td>SEC 备案</td>
+</tr>
+</tbody>
+</table></div>
+<p>例如：通过 Fidelity（富达）买入 Vanguard（先锋领航）的 ETF 时，Vanguard 管理该基金，Fidelity 处理你的买入委托，而做市商则可能作为交易对手、把 ETF 份额卖给你。</p>
+<h2>做市商 vs 券商（Broker）</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>主要职责</th>
+<th>美国市场实例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>客户经纪商（Broker）</td>
+<td>接收客户委托，将订单发送至执行渠道或以其他方式安排成交</td>
+<td>Charles Schwab、Fidelity Brokerage Services、Vanguard Brokerage Services、Interactive Brokers LLC、Robinhood Financial LLC、E*TRADE（摩根士丹利）、Merrill Edge（美国银行）</td>
+</tr>
+<tr>
+<td>做市商（Market Maker）</td>
+<td>报出买卖价格和可成交数量，可能作为买方或卖方成交，并承担相应的头寸风险</td>
+<td>Citadel Securities、Virtu Financial、Jane Street、Susquehanna (SIG)、Optiver、IMC Trading</td>
+</tr>
+<tr>
+<td>兼有两类业务的机构</td>
+<td>Goldman Sachs &amp; Co. LLC 提供证券经纪服务并参与做市；J.P. Morgan 也开展两类业务；GTS 旗下 GTS Securities 负责做市，GTS Execution Services 提供代理执行服务</td>
+<td>Goldman Sachs &amp; Co. LLC、J.P. Morgan 证券经纪/做市、GTS</td>
+</tr>
+</tbody>
+</table></div>
+<p>一个有公开披露的实例：<strong>Charles Schwab（嘉信理财）2026 年第一季度订单路由报告</strong>将 Citadel Securities 和 Virtu Americas 列为部分美国股票订单的执行渠道。</p>
+<p>延伸阅读：<a href="what_is_aum_CN.html">什么是 AUM</a> · <a href="brokerages_broker_dealers_CN.html">什么是 Broker（券商/经纪商）</a></p>
+<h2>做市商的角色与风险</h2>
+<ul>
+<li><strong>提供流动性</strong>：让投资者可以随时以合理价格买卖，减少"找不到对手方"的等待时间。</li>
+<li><strong>承担库存风险</strong>：在买入和卖出之间的时间差里，价格可能向不利方向移动。</li>
+<li><strong>逆向选择风险</strong>：当有信息优势的交易对手（如知情交易者）与做市商成交时，做市商可能持续亏损。</li>
+<li><strong>集中度风险</strong>：如果极少数做市商占据了大部分成交量（如上文 Citadel Securities 的市占率），一旦其系统或资金出现问题，可能对市场流动性造成系统性影响。</li>
+</ul>
+<h2>参考来源</h2>
+<ul>
+<li>NEBULA BUSINESS 视频脚本：《做市商》，美国证券市场</li>
+<li>SEC：Trade execution and quote size</li>
+<li>Citadel Securities：Equities market making</li>
+<li>Virtu Financial：Form 10-K</li>
+<li>Charles Schwab 2026 年第一季度订单路由报告</li>
+<li><a href="https://fffinstill.com/learning/concepts/market-makers-liquidity-providers">fffinstill：Market Makers &amp; Liquidity Providers</a>（行业市占率与价差机制的科普说明，第三方估算）</li>
+<li><a href="https://www.theethicsreporter.com/kevin-nutter/market-maker-spread-economics">The Ethics Reporter：Market Maker Profit / Bid-Ask Spread</a></li>
+</ul>
+  </main>
+</body>
+</html>

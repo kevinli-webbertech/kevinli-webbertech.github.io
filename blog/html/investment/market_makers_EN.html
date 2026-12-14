@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Makers | Investment</title>
+  <link rel="alternate" hreflang="zh-Hans" href="market_makers_CN.html">
+  <style>
+    body { margin: 0; color: #1c2733; font: 16px/1.6 system-ui, "Microsoft YaHei", sans-serif; }
+    main { max-width: 55rem; margin: 2rem auto; padding: 0 1rem; }
+    a { color: #174f85; }
+    .breadcrumb { padding-bottom: .75rem; border-bottom: 1px solid #d8e0e8; }
+    .breadcrumb, .downloads { display: flex; flex-wrap: wrap; gap: .25rem .875rem; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 1.5em; }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; min-width: 30rem; border-collapse: collapse; font-size: .9em; }
+    th, td { padding: .45em .55em; border: 1px solid #b9c7d5; text-align: start; }
+    th { background: #e9f2f9; }
+    tbody th { background: inherit; }
+    li + li { margin-top: .5em; }
+    figure { margin: 1rem 0; }
+    figure img { max-width: 100%; height: auto; border-radius: .5rem; }
+    .flow ol { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 1rem 0; }
+    .flow li { background: #e9f2f9; border: 1px solid #b9c7d5; border-radius: .5rem; padding: .5em .75em; font-size: .9em; }
+    .flow li + li::before { content: "\2192"; margin-inline-end: .5rem; color: #174f85; }
+    blockquote { margin: 1em 0; padding: .5em 1em; border-inline-start: 3px solid #b9c7d5; color: #45566a; font-size: .95em; }
+    @page { size: letter; margin: .5in; }
+    @media print {
+      body { font-size: 10.5pt; line-height: 1.35; print-color-adjust: exact; }
+      main { max-width: none; margin: 0; padding: 0; }
+      .breadcrumb, .downloads { display: none; }
+      h1, h2 { break-after: avoid; }
+      h1 { margin: 0 0 .45em; font-size: 1.8em; }
+      h2 { margin: .85em 0 .35em; font-size: 1.35em; }
+      p { margin: .6em 0; orphans: 3; widows: 3; }
+      ol { margin: .5em 0; }
+      tr, li { break-inside: avoid; }
+      .table-scroll { overflow: visible; }
+      table { min-width: 0; }
+      th, td { padding: .3em .45em; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../../index.html">Home</a>
+      <a href="../../../html/investment.html#fin-products">Investment</a>
+      <a href="market_makers_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+    </nav>
+    <p class="downloads">
+      <a href="../../md/investment/market_makers_EN.pdf" type="application/pdf" download>Download PDF</a>
+      <a href="../../md/investment/market_makers_EN.md" download>Download Markdown</a>
+    </p>
+    <h1>Market Makers</h1>
+<figure><img alt="What is a market maker" src="../../images/investment/market_makers_thumb.png" /></figure>
+<blockquote>
+<p>Companion graphics: <code>什么是做市商_v1.png</code>, <code>什么是做市商_v2.png</code>
+Compiled from public disclosures as of December 2026. Educational material only, not investment advice. Quote examples are illustrative, not live prices.</p>
+</blockquote>
+<h2>Definition</h2>
+<p>A <strong>market maker</strong> provides liquidity by quoting prices and quantities at which it is willing to buy and sell a security. It may trade for its own account and manage the position that results, earning a potential profit from the bid-ask spread while bearing inventory risk.</p>
+<p>In modern U.S. equity markets, most market making is done by high-frequency trading (HFT) firms such as <strong>Citadel Securities</strong>, <strong>Virtu Financial</strong>, and <strong>Jane Street</strong>. Third-party industry estimates suggest <strong>Citadel Securities handles roughly 25% of total U.S. equity volume and executes about 50% of retail equity orders</strong> (not an official disclosure figure — treat as an order-of-magnitude estimate).</p>
+<h2>Reading a two-sided quote (real-world example)</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quote</th>
+<th>Price per share</th>
+<th>What it means for an investor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bid</td>
+<td>$9.98</td>
+<td>Price at which the market maker is willing to buy</td>
+</tr>
+<tr>
+<td>Ask</td>
+<td>$10.02</td>
+<td>Price at which the market maker is willing to sell</td>
+</tr>
+</tbody>
+</table></div>
+<p>The bid-ask spread is <strong>$0.04</strong> per share. If the ask remains available for at least 1,000 shares, buying them at $10.02 costs <strong>$10,020</strong> before fees. Quotes can change, and the displayed price only applies to the available quantity.</p>
+<h3>A deeper look: multi-level (Level 2) quotes</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quote type</th>
+<th>Price</th>
+<th>Quantity (shares)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bid</td>
+<td>$101.28</td>
+<td>2,500</td>
+</tr>
+<tr>
+<td>Bid</td>
+<td>$101.27</td>
+<td>4,000</td>
+</tr>
+<tr>
+<td>Bid</td>
+<td>$101.26</td>
+<td>6,200</td>
+</tr>
+<tr>
+<td>Ask</td>
+<td>$101.29</td>
+<td>2,800</td>
+</tr>
+<tr>
+<td>Ask</td>
+<td>$101.30</td>
+<td>4,500</td>
+</tr>
+<tr>
+<td>Ask</td>
+<td>$101.31</td>
+<td>5,600</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>This table is an illustrative order book used to explain the bid-ask spread concept, not real market data.</em></p>
+<div class="flow" role="img" aria-label="flow diagram"><ol><li>Investor A (buyer)</li><li>Market Maker</li><li>Investor B (seller)</li><li>Market-making profit</li></ol></div>
+
+<h2>How a market maker earns revenue and takes risk</h2>
+<p>The spread is a potential source of revenue. A simplified example: a market maker quotes Bid $50.00 / Ask $50.01. If it buys at $50.00 and sells at $50.01, it earns $0.01 per share; at 1 million shares traded per day, that is roughly <strong>$10,000</strong> in gross profit before technology costs, exchange fees, and personnel.</p>
+<p>But if a market maker buys shares and the price falls before it can sell or hedge, the loss on that position can outweigh the spread it earned. Hedging and transaction costs also affect the final profit or loss.</p>
+<h2>U.S. examples</h2>
+<p><strong>Citadel Securities</strong> provides liquidity in U.S. equities and serves as a Designated Market Maker on the New York Stock Exchange. <strong>Virtu Financial</strong> makes markets across securities and trading venues, including in the United States.</p>
+<h2>Where asset management, brokerage, and market making overlap</h2>
+<p>Several firms operate more than one of these businesses. AUM measures the assets a firm manages; the role it plays in a given trade depends on the specific entity involved and the service it provides.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Firm</th>
+<th>What it does</th>
+<th>Disclosures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vanguard</td>
+<td>Manages funds and offers retail brokerage through Vanguard Brokerage Services</td>
+<td>Brokerage</td>
+</tr>
+<tr>
+<td>Fidelity Investments</td>
+<td>Manages investments and handles customer orders through Fidelity Brokerage Services LLC</td>
+<td>Brokerage</td>
+</tr>
+<tr>
+<td>Charles Schwab</td>
+<td>Schwab Asset Management manages Schwab funds and ETFs; Charles Schwab &amp; Co. provides brokerage services</td>
+<td>Brokerage and advice</td>
+</tr>
+<tr>
+<td>J.P. Morgan</td>
+<td>Manages investments, offers brokerage through J.P. Morgan Securities LLC, and makes markets in products including equities and fixed income</td>
+<td>Brokerage, market making</td>
+</tr>
+<tr>
+<td>Goldman Sachs</td>
+<td>Manages client assets; Goldman Sachs &amp; Co. LLC also executes brokerage trades for clients and makes markets</td>
+<td>SEC filing</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you buy a Vanguard ETF through Fidelity, Vanguard manages the fund and Fidelity handles your order. A market maker may sell you the ETF shares as the counterparty.</p>
+<h2>Broker vs. market maker</h2>
+<p>A broker takes your order and arranges execution. A market maker quotes prices and may take the other side of a trade using its own account. A financial group can do both, sometimes through separate affiliates.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th>What it does</th>
+<th>U.S. examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Customer broker</td>
+<td>Accepts customer orders and routes or otherwise arranges their execution</td>
+<td>Charles Schwab, Fidelity Brokerage Services, Vanguard Brokerage Services, Interactive Brokers LLC, Robinhood Financial LLC, E*TRADE from Morgan Stanley, Merrill Edge (Bank of America)</td>
+</tr>
+<tr>
+<td>Market maker</td>
+<td>Quotes prices and quantities; may trade as the buyer or seller and take on the resulting position risk</td>
+<td>Citadel Securities, Virtu Financial, Jane Street, Susquehanna (SIG), Optiver, IMC Trading</td>
+</tr>
+<tr>
+<td>Businesses with both roles</td>
+<td>Goldman Sachs &amp; Co. LLC offers brokerage and makes markets; J.P. Morgan has brokerage and market-making businesses; at GTS, GTS Securities makes markets and GTS Execution Services offers agency execution</td>
+<td>Goldman Sachs &amp; Co. LLC, J.P. Morgan brokerage, J.P. Morgan market making, GTS</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a documented example, <strong>Charles Schwab's first-quarter 2026 order routing report</strong> lists Citadel Securities and Virtu Americas as destinations for some U.S. stock orders.</p>
+<p>Further reading: <a href="what_is_aum_EN.html">What Is AUM</a> · <a href="brokerages_broker_dealers_EN.html">Brokerages and Broker-Dealers</a></p>
+<h2>Role and risks of a market maker</h2>
+<ul>
+<li><strong>Provides liquidity</strong>: lets investors buy and sell at a reasonable price without waiting to find a counterparty.</li>
+<li><strong>Bears inventory risk</strong>: prices can move unfavorably in the gap between buying and selling.</li>
+<li><strong>Adverse-selection risk</strong>: trading against better-informed counterparties can produce persistent losses.</li>
+<li><strong>Concentration risk</strong>: if a small number of market makers handle most of the volume (as with Citadel Securities' estimated share above), a disruption at one firm could have a systemic effect on market liquidity.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>NEBULA BUSINESS video script: "Market Makers," U.S. securities market</li>
+<li>SEC: Trade execution and quote size</li>
+<li>Citadel Securities: Equities market making</li>
+<li>Virtu Financial: Form 10-K</li>
+<li>Charles Schwab Q1 2026 order routing report</li>
+<li><a href="https://fffinstill.com/learning/concepts/market-makers-liquidity-providers">fffinstill: Market Makers &amp; Liquidity Providers</a> (third-party estimate of market share and spread mechanics)</li>
+<li><a href="https://www.theethicsreporter.com/kevin-nutter/market-maker-spread-economics">The Ethics Reporter: Market Maker Profit / Bid-Ask Spread</a></li>
+</ul>
+  </main>
+</body>
+</html>
