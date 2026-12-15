@@ -8,6 +8,12 @@ A **market maker** provides liquidity by quoting prices and quantities at which 
 
 In modern U.S. equity markets, most market making is done by high-frequency trading (HFT) firms such as **Citadel Securities**, **Virtu Financial**, and **Jane Street**. Third-party industry estimates suggest **Citadel Securities handles roughly 25% of total U.S. equity volume and executes about 50% of retail equity orders** (not an official disclosure figure — treat as an order-of-magnitude estimate).
 
+## Market structure overview
+
+![Simplified US equity market structure: a retail trader sends a buy/sell order to a broker, which routes it to a market maker or a stock exchange; market makers also trade on exchanges](../../images/investment/market_structure_overview.png)
+
+A retail (individual) trader places a buy/sell order with a broker, such as Fidelity, Schwab, or Interactive Brokers (IBKR), which handles order routing and account management and sends back a trade confirmation. The broker routes that order to a **market maker** (for example, Citadel Securities or Virtu), which provides liquidity by quoting bid and ask prices, or directly to a **stock exchange** (for example, NYSE or NASDAQ), which matches buyers and sellers through an electronic order book. Market makers also trade on exchanges themselves, so the two destinations are not mutually exclusive.
+
 ## Reading a two-sided quote (real-world example)
 
 | Quote | Price per share | What it means for an investor |
@@ -41,6 +47,10 @@ flowchart LR
 
 The spread is a potential source of revenue. A simplified example: a market maker quotes Bid $50.00 / Ask $50.01. If it buys at $50.00 and sells at $50.01, it earns $0.01 per share; at 1 million shares traded per day, that is roughly **$10,000** in gross profit before technology costs, exchange fees, and personnel.
 
+![Market maker revenue example: a market maker quotes a bid of $99.98 and an ask of $100.02, buying shares from a retail seller at the bid and selling to a retail buyer at the ask, capturing the $0.04 bid-ask spread](../../images/investment/market_maker_spread_example.png)
+
+Another illustrative example: a market maker quotes Bid $99.98 / Ask $100.02 — a **$0.04** bid-ask spread. A retail seller's shares (routed through a broker) are bought at the $99.98 bid, and a retail buyer's order (also routed through a broker) is filled at the $100.02 ask. On 1,000 shares, that spread is worth **$40** in potential gross revenue, assuming both sides execute at the quoted prices, before hedging, fees, and inventory losses.
+
 But if a market maker buys shares and the price falls before it can sell or hedge, the loss on that position can outweigh the spread it earned. Hedging and transaction costs also affect the final profit or loss.
 
 ## U.S. examples
@@ -71,6 +81,19 @@ A broker takes your order and arranges execution. A market maker quotes prices a
 | Market maker | Quotes prices and quantities; may trade as the buyer or seller and take on the resulting position risk | Citadel Securities, Virtu Financial, Jane Street, Susquehanna (SIG), Optiver, IMC Trading |
 | Businesses with both roles | Goldman Sachs & Co. LLC offers brokerage and makes markets; J.P. Morgan has brokerage and market-making businesses; at GTS, GTS Securities makes markets and GTS Execution Services offers agency execution | Goldman Sachs & Co. LLC, J.P. Morgan brokerage, J.P. Morgan market making, GTS |
 
+### Responsibilities and business models at a glance
+
+![Table comparing the responsibilities and business models of a retail trader, a broker, and a market maker](../../images/investment/responsibilities_business_models.png)
+
+| | Retail trader | Broker | Market maker |
+|---|---|---|---|
+| Main role | Invest or trade | Provide market access | Provide liquidity |
+| Examples | Individual investors | Fidelity, IBKR, Schwab | Citadel Securities, Virtu |
+| Revenue | Capital gains, dividends | Interest, commissions, fees, PFOF where applicable | Bid-ask spread, trading revenue |
+| Main risk | Investment losses | Operational and credit risk | Inventory and market risk |
+| Holds stocks | Usually | Sometimes | Often, as inventory |
+| Sets bid and ask quotes | Can submit limit orders | Not necessarily | Yes |
+
 ### Market maker vs. institutional trader
 
 A market maker is **not** the same thing as an institutional trader. A market maker's defining function is quoting continuous two-sided prices and standing ready to act as the counterparty on either side of a trade, earning the bid-ask spread while bearing inventory risk. An institutional trader is any large institution — a mutual fund, pension fund, hedge fund, or bank trading desk — that buys or sells in large size, and typically **takes** the liquidity that a market maker posts rather than providing it. Some firms (for example, a bank's trading desk) can act as a market maker in some products and as an institutional trader in others, but the two labels describe different roles, not the same participant.
@@ -78,6 +101,27 @@ A market maker is **not** the same thing as an institutional trader. A market ma
 For a documented example, **Charles Schwab's first-quarter 2026 order routing report** lists Citadel Securities and Virtu Americas as destinations for some U.S. stock orders.
 
 Further reading: [What Is AUM](what_is_aum_EN.md) · [Brokerages and Broker-Dealers](brokerages_broker_dealers_EN.md)
+
+## Payment for order flow (PFOF)
+
+Some market makers pay retail brokers for routing customer orders to them.
+
+![Payment for Order Flow (PFOF): a retail trader's order flows to a broker, the broker routes that order flow to a market maker, and the market maker pays the broker](../../images/investment/pfof_flow.png)
+
+Not all brokers accept PFOF for stock orders. Brokers are subject to best-execution obligations regardless of their compensation arrangements.
+
+### The relationship in simple terms
+
+![Summary diagram of the retail trader, broker, market maker, and stock exchange relationship](../../images/investment/market_structure_relationship_summary.png)
+
+- **Retail trader**: Seeks investment returns from price movements and dividends.
+- **Broker**: Acts as an intermediary connecting investors to trading venues.
+- **Market maker**: Acts as a liquidity provider, facilitating transactions and seeking trading profits.
+- **Stock exchange**: Provides an organized marketplace for matching orders.
+
+A broker is like a real estate agent, a market maker is like a dealer who buys and sells inventory, and an exchange is like a marketplace.
+
+For retail investors, zero-commission trading does not necessarily mean zero trading costs. Bid-ask spreads, slippage, and execution quality are also important.
 
 ## Role and risks of a market maker
 

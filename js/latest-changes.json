@@ -1,5 +1,10 @@
 [
   {
+    "sha": "f29e83cf",
+    "date": "2026-12-15T16:02:14-05:00",
+    "message": "Add market maker vs. institutional trader clarification"
+  },
+  {
     "sha": "1bd0bb51",
     "date": "2026-12-15T12:25:16-05:00",
     "message": "Add persistent YouTube subscribe button to investment.html"
@@ -18,10 +23,5 @@
     "sha": "0e218beb",
     "date": "2026-12-14T21:11:22-05:00",
     "message": "Add YouTube subscribe gate, fix nav/title consistency, reorganize LLMOps and MLOps courses, add Copilot pricing doc"
-  },
-  {
-    "sha": "bc91a581",
-    "date": "2026-12-14T18:23:22-05:00",
-    "message": "Add 9 bilingual investment articles (AUM, market makers, brokers, FOMO, ETF investing)"
   }
 ]
