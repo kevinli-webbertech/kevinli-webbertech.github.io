@@ -1,8 +1,5 @@
 # Financial Product Investment Risk
 
-![Financial product investment risk](../../images/investment/financial_product_investment_risks_thumb.png)
-
-> Companion graphics: `金融产品投资风险_v1.png`, `金融产品投资风险_v2.png`
 > Compiled from the U.S. SEC's investor-education website (Investor.gov) and other public sources, as of December 2026. Educational material only, not investment advice.
 
 ## Defining risk

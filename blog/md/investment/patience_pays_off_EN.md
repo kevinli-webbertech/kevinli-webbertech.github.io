@@ -1,8 +1,5 @@
 # Opportunities Come to Those Who Wait
 
-![Opportunities come to those who wait](../../images/investment/patience_pays_off_thumb.png)
-
-> Companion graphic: `机会是等出来的.png`
 > Compiled from third-party summaries of J.P. Morgan Asset Management and other public research, as of December 2026. Educational material only, not investment advice. Past results do not guarantee future performance.
 
 ## Core idea

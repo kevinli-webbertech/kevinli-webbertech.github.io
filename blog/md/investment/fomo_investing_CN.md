@@ -1,8 +1,5 @@
 # 什么是 FOMO 情绪（Fear of Missing Out）
 
-![什么是FOMO情绪](../../images/investment/fomo_investing_thumb.png)
-
-> 配套素材：`什么是FOMO情绪.png`
 > 本文为行为金融学科普整理，截至 2026年12月，不构成投资建议。历史案例仅用于说明现象，不代表未来会重演。
 
 ## 定义

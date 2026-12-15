@@ -1,8 +1,5 @@
 # Why Invest in ETFs
 
-![Why invest in ETFs](../../images/investment/why_invest_in_etfs_thumb.png)
-
-> Companion graphics: `为什么要投资ETF_v1.png`, `为什么要投资ETF_v2.png`
 > Compiled from public data as of December 2026, educational material only, not investment advice. Fund size and fees change over time; check each provider's website for the latest figures.
 
 ## Definition

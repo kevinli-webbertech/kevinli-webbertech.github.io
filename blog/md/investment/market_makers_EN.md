@@ -1,8 +1,5 @@
 # Market Makers
 
-![What is a market maker](../../images/investment/market_makers_thumb.png)
-
-> Companion graphics: `什么是做市商_v1.png`, `什么是做市商_v2.png`
 > Compiled from public disclosures as of December 2026. Educational material only, not investment advice. Quote examples are illustrative, not live prices.
 
 ## Definition

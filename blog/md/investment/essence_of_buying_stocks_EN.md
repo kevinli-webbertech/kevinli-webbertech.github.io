@@ -1,8 +1,5 @@
 # What Buying Stocks Actually Means for Retail Investors
 
-![The essence of buying stocks](../../images/investment/essence_of_buying_stocks_thumb.png)
-
-> Companion graphics: `散户买股票的本质是什么_v1.png`, `散户买股票的本质是什么_v2.png`
 > Compiled from public data as of December 2026, educational material only, not investment advice. Past returns do not guarantee future performance.
 
 ## The core idea: buying a stock means buying partial ownership

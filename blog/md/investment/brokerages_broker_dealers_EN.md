@@ -1,8 +1,5 @@
 # Brokerages and Broker-Dealers
 
-![What is a broker](../../images/investment/brokerages_broker_dealers_thumb.png)
-
-> Companion graphic: `什么是broker.png`
 > Educational material as of December 2026, not investment advice. Check each broker's website for current commissions and fees.
 
 ## Definition

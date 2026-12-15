@@ -1,8 +1,5 @@
 # What Is FOMO (Fear of Missing Out)
 
-![What is FOMO sentiment](../../images/investment/fomo_investing_thumb.png)
-
-> Companion graphic: `什么是FOMO情绪.png`
 > Behavioral-finance educational material as of December 2026, not investment advice. Historical cases illustrate a pattern; they do not predict a repeat.
 
 ## Definition

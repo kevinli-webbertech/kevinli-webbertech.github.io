@@ -1,8 +1,5 @@
 # 什么是 Broker（券商/经纪商）
 
-![什么是broker](../../images/investment/brokerages_broker_dealers_thumb.png)
-
-> 配套素材：`什么是broker.png`
 > 本文为科普整理，截至 2026年12月，不构成投资建议。具体佣金、费用请以各券商官网最新披露为准。
 
 ## 定义

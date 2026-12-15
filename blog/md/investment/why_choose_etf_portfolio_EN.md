@@ -1,8 +1,5 @@
 # Why Choose an ETF Portfolio (Combining Multiple ETFs)
 
-![Why choose an ETF portfolio](../../images/investment/why_choose_etf_portfolio_thumb.png)
-
-> Companion graphic: `为什么要选择ETF组合.png`
 > Backtest figures below come from third-party historical backtests over specific periods; past results do not predict future performance. Educational material only, not investment advice.
 
 ## Definition

@@ -1,8 +1,5 @@
 # What Is AUM (Assets Under Management)
 
-![What is AUM](../../images/investment/what_is_aum_thumb.png)
-
-> Companion graphics: `什么是AUM_v1.png`, `什么是AUM_v2.png`
 > Compiled from public disclosures as of December 2026. Educational material only, not investment advice. AUM changes daily with market moves and fund flows.
 
 ## Definition

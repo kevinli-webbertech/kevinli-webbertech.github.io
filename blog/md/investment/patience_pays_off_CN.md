@@ -1,8 +1,5 @@
 # 机会是等出来的
 
-![机会是等出来的](../../images/investment/patience_pays_off_thumb.png)
-
-> 配套素材：`机会是等出来的.png`
 > 本文数据来自第三方对 J.P. Morgan Asset Management 等公开研究的整理，截至 2026年12月，仅作科普参考，不构成投资建议。历史数据不代表未来表现。
 
 ## 核心观点

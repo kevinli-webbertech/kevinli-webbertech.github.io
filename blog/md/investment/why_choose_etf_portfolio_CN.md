@@ -1,8 +1,5 @@
 # 散户投资系列：为什么要选择 ETF 组合
 
-![为什么要选择ETF组合](../../images/investment/why_choose_etf_portfolio_thumb.png)
-
-> 配套素材：`为什么要选择ETF组合.png`
 > 本文数据来自第三方历史回测（Backtest），回测结果取决于所选历史区间，不代表未来表现，仅作科普参考，不构成投资建议。
 
 ## 定义

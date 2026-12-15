@@ -1,8 +1,5 @@
 # 金融产品投资风险
 
-![金融产品投资风险](../../images/investment/financial_product_investment_risks_thumb.png)
-
-> 配套素材：`金融产品投资风险_v1.png`、`金融产品投资风险_v2.png`
 > 本文参考美国证监会投资者教育网站（Investor.gov）等公开资料整理，截至 2026年12月，仅作科普参考，不构成投资建议。
 
 ## 风险的定义
