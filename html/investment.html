@@ -47,6 +47,49 @@
                 grid-template-columns: repeat(3, minmax(0, 1fr));
             }
         }
+
+        /* Persistent floating button; stays visible while scrolling the page. */
+        .yt-subscribe-float {
+            position: fixed;
+            right: 1rem;
+            bottom: 1rem;
+            z-index: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: .4rem;
+            padding: .65rem 1.1rem;
+            border-radius: 999px;
+            background: #c4302b;
+            color: #fff;
+            font-weight: 600;
+            font-size: .95rem;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, .3);
+        }
+
+        .yt-subscribe-float:hover {
+            background: #a82824;
+        }
+
+        .yt-subscribe-float:focus-visible {
+            outline: 3px solid #111;
+            outline-offset: 3px;
+        }
+
+        .yt-subscribe-float svg {
+            width: 1.1rem;
+            height: 1.1rem;
+            flex: none;
+        }
+
+        @media (max-width: 30rem) {
+            .yt-subscribe-float {
+                right: .5rem;
+                bottom: .5rem;
+                padding: .55rem .9rem;
+                font-size: .85rem;
+            }
+        }
     </style>
 </head>
 <body>
@@ -172,5 +215,9 @@
         </main>
     </div>
     <footer class="footer">Copyright@Webbertech.com</footer>
+    <a class="yt-subscribe-float" href="https://www.youtube.com/@nebulamedia-u8b?sub_confirmation=1" target="_blank" rel="noopener noreferrer" aria-label="Subscribe to Nebula Media on YouTube">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.7 12 4.7 12 4.7s-5.9 0-7.6.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.5 7.6.5 7.6.5s5.9 0 7.6-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8ZM10 15.5v-7l6 3.5Z"/></svg>
+        Subscribe on YouTube
+    </a>
 </body>
 </html>
