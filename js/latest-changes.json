@@ -1,5 +1,10 @@
 [
   {
+    "sha": "1bd0bb51",
+    "date": "2026-12-15T12:25:16-05:00",
+    "message": "Add persistent YouTube subscribe button to investment.html"
+  },
+  {
     "sha": "a3089364",
     "date": "2026-12-15T12:18:57-05:00",
     "message": "Enable YouTube subscribe content locker across course pages"
@@ -18,10 +23,5 @@
     "sha": "bc91a581",
     "date": "2026-12-14T18:23:22-05:00",
     "message": "Add 9 bilingual investment articles (AUM, market makers, brokers, FOMO, ETF investing)"
-  },
-  {
-    "sha": "89627575",
-    "date": "2026-12-10T18:15:36-05:00",
-    "message": "Add MLOps docs and diagrams, rename sidebar to MLOps, and refine courses layout"
   }
 ]

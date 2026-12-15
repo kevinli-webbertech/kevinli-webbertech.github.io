@@ -71,6 +71,10 @@ A broker takes your order and arranges execution. A market maker quotes prices a
 | Market maker | Quotes prices and quantities; may trade as the buyer or seller and take on the resulting position risk | Citadel Securities, Virtu Financial, Jane Street, Susquehanna (SIG), Optiver, IMC Trading |
 | Businesses with both roles | Goldman Sachs & Co. LLC offers brokerage and makes markets; J.P. Morgan has brokerage and market-making businesses; at GTS, GTS Securities makes markets and GTS Execution Services offers agency execution | Goldman Sachs & Co. LLC, J.P. Morgan brokerage, J.P. Morgan market making, GTS |
 
+### Market maker vs. institutional trader
+
+A market maker is **not** the same thing as an institutional trader. A market maker's defining function is quoting continuous two-sided prices and standing ready to act as the counterparty on either side of a trade, earning the bid-ask spread while bearing inventory risk. An institutional trader is any large institution — a mutual fund, pension fund, hedge fund, or bank trading desk — that buys or sells in large size, and typically **takes** the liquidity that a market maker posts rather than providing it. Some firms (for example, a bank's trading desk) can act as a market maker in some products and as an institutional trader in others, but the two labels describe different roles, not the same participant.
+
 For a documented example, **Charles Schwab's first-quarter 2026 order routing report** lists Citadel Securities and Virtu Americas as destinations for some U.S. stock orders.
 
 Further reading: [What Is AUM](what_is_aum_EN.md) · [Brokerages and Broker-Dealers](brokerages_broker_dealers_EN.md)
