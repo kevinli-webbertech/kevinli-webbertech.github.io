@@ -33,6 +33,7 @@ SLUGS = list(TITLES.keys())
 HTML_TEMPLATE = """<!doctype html>
 <html lang="en">
 <head>
+  <script src="/js/ga4-analytics.js" defer></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title}</title>

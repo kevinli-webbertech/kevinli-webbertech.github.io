@@ -1,5 +1,15 @@
 [
   {
+    "sha": "9e6a234c",
+    "date": "2026-12-16T20:22:51-05:00",
+    "message": "fix a few bugs and added new content and features"
+  },
+  {
+    "sha": "089ea84d",
+    "date": "2026-12-15T16:29:12-05:00",
+    "message": "Add market structure diagrams to Market Makers article"
+  },
+  {
     "sha": "f29e83cf",
     "date": "2026-12-15T16:02:14-05:00",
     "message": "Add market maker vs. institutional trader clarification"
@@ -13,15 +23,5 @@
     "sha": "a3089364",
     "date": "2026-12-15T12:18:57-05:00",
     "message": "Enable YouTube subscribe content locker across course pages"
-  },
-  {
-    "sha": "48f3349a",
-    "date": "2026-12-14T22:01:42-05:00",
-    "message": "Update broad-market ETF guide, remove thumbnails, bilingual nav tweaks"
-  },
-  {
-    "sha": "0e218beb",
-    "date": "2026-12-14T21:11:22-05:00",
-    "message": "Add YouTube subscribe gate, fix nav/title consistency, reorganize LLMOps and MLOps courses, add Copilot pricing doc"
   }
 ]
