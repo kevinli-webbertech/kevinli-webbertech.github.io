@@ -30,6 +30,10 @@
         document.addEventListener('course-verified', init, { once: true });
         return;
       }
+      if (document.body.hasAttribute('data-site-notice-pending')) {
+        document.addEventListener('site-notice-acknowledged', init, { once: true });
+        return;
+      }
       const dialog = document.createElement('dialog');
       dialog.className = 'latest-changes-dialog';
       dialog.setAttribute('aria-labelledby', 'latest-changes-title');

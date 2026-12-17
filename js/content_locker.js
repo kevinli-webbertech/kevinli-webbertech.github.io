@@ -124,9 +124,11 @@ const injectModal = () => {
 };
 
 // Function to add blurred class to all elements except the modal itself
+// and the site-notice-banner.js disclosure banner (which must stay usable
+// so visitors can dismiss it even while the course content is locked).
 const addBlurredContentClass = () => {
     Array.from(document.body.children).forEach((child) => {
-        if (child.id !== 'content-locker-modal') {
+        if (child.id !== 'content-locker-modal' && child.id !== 'site-notice-banner') {
             child.classList.add('content-locker-blurred');
         }
     });
