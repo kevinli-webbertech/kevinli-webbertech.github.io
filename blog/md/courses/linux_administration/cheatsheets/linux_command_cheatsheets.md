@@ -1,6 +1,83 @@
-# Linux Ref
+# Linux Command Cheatsheets
 
-## help commands
+Use this quick reference for common administration tasks. The detailed examples below cover Bash and typical GNU/Linux utilities. Package managers vary by distribution, and the service and journal examples require systemd.
+
+## Everyday administration quick reference
+
+### Identify the system and inspect files
+
+- `cat /etc/os-release` identifies the distribution. `uname -r` shows the running kernel release.
+- `command -v python3` shows how the shell resolves a command. `type -a python3` shows all Bash matches.
+- `realpath ./report.txt` resolves a path to its absolute form. `stat report.txt` shows file metadata.
+- `find . -type f -name '*.log'` finds log files below the current directory. `grep -nF 'ERROR' app.log` shows literal matches with line numbers.
+- `mktemp -d` creates a temporary directory and prints its path. `sha256sum -c checksums.txt` verifies files against a checksum list from a trusted source.
+- `id` shows your user ID and group memberships. `ls -ld ./shared` shows the permissions and ownership of the directory itself.
+
+### Check storage, memory, and processes
+
+- `lsblk -f` lists block devices and filesystem information. `findmnt --target "$PWD"` shows which filesystem contains the current directory.
+- `df -h .` shows free space on that filesystem. `du -sh .` estimates the space used by the current directory and its contents.
+- `free -h` summarizes memory and swap. `uptime` shows uptime and load averages.
+- `pgrep -af python` finds matching processes and displays their command lines. `ps -p 1234 -o pid,ppid,%cpu,%mem,args` inspects a particular process. Substitute its actual PID for `1234`.
+
+### Inspect networking and services
+
+- `ip -brief address` summarizes network interfaces and addresses. `ip route` displays the routing table.
+- `ss -lnt` lists listening TCP sockets using numeric ports. `getent hosts example.com` checks host name resolution through the system's configured lookup sources.
+- `systemctl --failed` lists failed units. `systemctl status example.service` checks one unit.
+- `journalctl -b -u example.service --no-pager -n 50` displays up to 50 recent entries for that unit from the current boot. Substitute the actual unit name.
+
+[Filesystem lookup manual](https://man7.org/linux/man-pages/man8/findmnt.8.html) · [Socket statistics manual](https://man7.org/linux/man-pages/man8/ss.8.html) · [Systemd journal manual](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html)
+
+## Common tasks
+
+**Read the latest errors in a log.** Include line numbers in the search results, then show the last ten matches.
+
+```bash
+grep -niF 'error' app.log | tail -n 10
+```
+
+**Find files by name.** Search under the current directory for regular files ending in `.conf`. Quote the pattern so `find` handles it.
+
+```bash
+find . -type f -name '*.conf'
+```
+
+**See which project directories use the most space.** Show totals one level below the current directory, largest first.
+
+```bash
+du -h --max-depth=1 . | sort -hr | head -n 10
+```
+
+**Check a script and make it executable.** If the Bash syntax check succeeds, grant execute permission to the file owner. The syntax check leaves the script unrun.
+
+```bash
+bash -n backup.sh && chmod u+x backup.sh
+ls -l backup.sh
+```
+
+**Preview a backup copy.** List the files `rsync` would copy. The slash after `project/` selects the directory's contents. Remove `-n` when you're ready to copy.
+
+```bash
+rsync -avn project/ backup/
+```
+
+**Troubleshoot a local service on a systemd host.** For an installed service such as Nginx, check its status, read its latest messages from this boot, and see whether a TCP socket is listening on port 80.
+
+```bash
+systemctl status nginx.service --no-pager
+journalctl -b -u nginx.service -n 20 --no-pager
+ss -lnt 'sport = :80'
+```
+
+## Related cheatsheets
+
+- [Vim Editor](/blog/html/courses/linux_administration/cheatsheets/editor_vim.html)
+- [Nano Editor](/blog/html/courses/linux_administration/cheatsheets/editor_nano.html)
+- [/etc Directory](/blog/html/courses/linux_administration/cheatsheets/etc_dir.html)
+
+
+## Help commands
 
 * `compgen`
 
@@ -28,7 +105,7 @@
 
 ## Files
 
-* `touch` Creates a new empty file
+* `touch` Updates timestamps and creates an empty file if it does not exist
 * `rm` Deletes a file or directories
 * `cp` Copies files and directories, including their content
 * `mv` Moves or renames files and directories
@@ -40,23 +117,23 @@
 * `zip` and `unzip` Creates and extracts a ZIP archive
 * `tar` Archives files without compression in a TAR format
 * `gzip` Manipulate archives with .gz extension.s
-* `bzip` and `bunzip2` Manipulate archives with .bz2 extension.
+* `bzip2` and `bunzip2` Manipulate archives with .bz2 extension.
 
 ### Examples
 
 `tar -v` Get verbose output while manipulating TAR archives. May combine this option with others, e.g., tar -tvf.
 
-`tar -cf archive.tar` Create a TAR archive named archive.tar containing Y.
+`tar -cf archive.tar Y` Create a TAR archive containing Y.
 
 `tar -xf archive.tar` Extract the TAR archive named archive.tar.
 
 `tar -tf archive.tar` List contents of the TAR archive named archive.tar.
 
-`tar -czf archive.tar.gz` Create a gzip-compressed TAR archive named archive.tar.gz containing Y.
+`tar -czf archive.tar.gz Y` Create a gzip-compressed TAR archive containing Y.
 
 `tar -xzf archive.tar.gz` Extract the gzip-compressed TAR archive named archive.tar.gz.
 
-`tar -cjf archiave.tar.bz2` Create a bzip2-compressed TAR archive named archive.tar.bz2 containing Y.
+`tar -cjf archive.tar.bz2 Y` Create a bzip2-compressed TAR archive containing Y.
 
 `tar -xjf archive.tar.bz2` Extract the bzip2-compressed TAR archive named archive.tar.bz2.
 
@@ -70,15 +147,15 @@
 
 `bzip2 Y` Create a bzip2 archive named Y.bz2 containing Y.
 
-`bzip2 -d Y.gz`  Decompress the bzip2 archive Y.bz2.
+`bzip2 -d Y.bz2`  Decompress the bzip2 archive Y.bz2.
 
-`bunzip2 Y.gz` Extract Y.bz2 and recover the original file Y.
+`bunzip2 Y.bz2` Extract Y.bz2 and recover the original file Y.
 
-`zip -r Z.zip` Zip to the ZIP archive Z.zip.
+`zip -r Z.zip directory/` Create a ZIP archive containing the directory.
 
 `unzip Z.zip` Unzip Z.zip to the current directory.
 
-`unzip Z.zip` List contents of Z.zip.
+`unzip -l Z.zip` List contents of Z.zip.
 
 ## Editor
 
@@ -644,8 +721,8 @@ These commands provide storage details regarding your Linux machine.
 ```bash
 du -ah Disk usage in human readable format (KB, MB etc.)
 du -sh Total disk usage of the current directory
-du -h Free and used space on mounted filesystems
-du -i Free and used inodes on mounted filesystems
+df -h Free and used space on mounted filesystems
+df -i Free and used inodes on mounted filesystems
 fdisk -l List disk partitions, sizes, and types
 free -h	Display free and used memory in human readable units.
 free -m	Display free and used memory in MB.
@@ -1029,9 +1106,9 @@ This command is used to keep our system clean and tidy. It removes all the cache
 
 Sometimes the packages which are automatically installed to satisfy the dependencies of other packages, are no longer needed then the autoremove command is used to remove this kind of packages.
 
-`sudo apt-get list`
+`apt list`
 
-It also gives details (version, architecture and repository source) about package but only if package is available or installed in our system. `sudo apt-get list firefox`
+It also gives details (version, architecture and repository source) about package but only if package is available or installed in our system. `apt list firefox`
 
 To get more options, check with -h,
 

@@ -1,24 +1,40 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <script src="/js/ga4-analytics.js" defer></script>
-  <script src="/js/site-notice-banner.js?v=2" defer></script>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://kevinli-webbertech.github.io/css/index.css">
+    <title>14-Week Course | Linux Administration Syllabus</title>
+    <link rel="stylesheet" href="/css/index.css">
+    <script src="/js/ga4-analytics.js" defer></script>
+    <script src="/js/site-notice-banner.js?v=2" defer></script>
+    <style>
+        .syllabus-content {
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 70rem;
+            margin-inline: auto;
+            padding-inline: 1rem;
+        }
+
+        @media print {
+            .breadcrumb, .syllabus-print {
+                display: none;
+            }
+        }
+    </style>
 </head>
 <body>
     <nav id="breadcrumb" class="breadcrumb" aria-label="Breadcrumb"></nav>
-    <script src="https://kevinli-webbertech.github.io/js/breadcrumb.js" defer></script>
+    <script src="/js/breadcrumb.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2/webcomponents-loader.min.js"></script>
     <script type="module" src="https://cdn.jsdelivr.net/gh/zerodevx/zero-md@1/src/zero-md.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/core.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/md5.js"></script>
-    <script src="https://kevinli-webbertech.github.io/dist/js/bundle.min.js"></script>
-    <script>function saveAsPDF(){window.print();}</script>
-    <div class="column content">
-        <zero-md src="../../../md/courses/linux_administration/syllabus.md"></zero-md>
-        <button onclick="saveAsPDF()">Save as PDF</button>
-    </div>
-    <script src="https://kevinli-webbertech.github.io/js/bookmark.js"></script>
+    <script src="/dist/js/bundle.min.js"></script>
+    <main class="column content syllabus-content">
+        <zero-md src="/blog/md/courses/linux_administration/syllabus.md"></zero-md>
+        <button class="syllabus-print" type="button" onclick="window.print()">Save as PDF</button>
+    </main>
+    <script src="/js/bookmark.js"></script>
 </body>
 </html>

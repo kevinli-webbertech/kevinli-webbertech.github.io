@@ -2,9 +2,9 @@
 
 This homework will be using two labs content linked from the following URL,
 
-* https://kevinli-webbertech.github.io/blog/html/courses/dev_ops/linux/labs/setup_samba_server.html (50 pts)
+* https://kevinli-webbertech.github.io/blog/html/courses/linux_administration/labs/setup_samba_server.html (50 pts)
 
-* https://kevinli-webbertech.github.io/blog/html/courses/dev_ops/linux/labs/mounting_samba_share.html (50 pts)
+* https://kevinli-webbertech.github.io/blog/html/courses/linux_administration/labs/mounting_samba_share.html (50 pts)
 
 >> Requirement:
 > Please provide a word/pdf report

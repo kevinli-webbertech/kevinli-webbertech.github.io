@@ -1,58 +1,35 @@
-# Linux Distribution
+# Linux Distributions
 
-1. What is a Linux Distribution?
+A Linux distribution, or **distro**, combines the Linux kernel with system utilities, a package manager, and a collection of software. Distributions differ in what they include, where their packages come from, and how frequently those packages change.
 
-- Kernel and Software Packages: Each Linux distribution includes the Linux kernel, system tools, and applications. Distributions use package managers to install, update, and manage these software packages.
+## What to compare
 
-- Package Managers: Common package managers include APT (used in Debian and its derivatives like Ubuntu), YUM and DNF (used in Red Hat and its derivatives like Fedora), and Pacman (used in Arch Linux).
+- **Package manager.** Installs and updates software from repositories and handles dependencies. Debian and Ubuntu use APT, Fedora and modern RHEL use DNF, and Arch uses Pacman.
+- **Release model.** Fixed releases group major changes into versions and receive updates for a defined support period. Rolling releases deliver newer packages continuously through regular updates.
+- **Purpose.** A desktop distribution prioritizes everyday use, a server distribution emphasizes predictable maintenance, and a specialized distribution serves a particular workload.
 
-2. Major Linux Distributions
+## Compare common distributions
 
-`Debian`
+| Distribution | Package manager | What it is used for |
+| --- | --- | --- |
+| Debian | APT | General-purpose systems and servers. Debian Stable favors predictable updates. |
+| Ubuntu | APT | Desktops and servers. Based on Debian and available in long-term support (LTS) releases. |
+| Linux Mint, elementary OS, and Zorin OS | APT | Desktop-focused options. The main Linux Mint edition, elementary OS, and Zorin OS are based on Ubuntu. Linux Mint also offers a Debian edition. |
+| Fedora | DNF | Workstations and development environments that benefit from newer software on a regular release schedule. |
+| Red Hat Enterprise Linux (RHEL) | DNF | Enterprise systems with a published lifecycle and commercial support options. |
+| CentOS Stream | DNF | A community distribution that tracks development of the next minor RHEL release. |
+| Arch Linux and Manjaro | Pacman | Rolling-release systems. Arch offers more control over setup, while Manjaro offers preconfigured desktop editions. |
+| openSUSE Leap and Tumbleweed | Zypper | Leap follows a fixed release schedule. Tumbleweed follows a rolling release model. |
+| Solus | eopkg | An independent rolling-release distribution focused on desktop use. |
+| Alpine Linux | apk | A small distribution for minimal systems and containers, built around musl libc and BusyBox. |
+| Kali Linux | APT | A Debian-based distribution for security testing and digital forensics. |
 
-A stable and conservative distribution widely used in server environments. Its package manager is APT.
+The original **CentOS Linux** has reached end of life. **CentOS Stream** is a separate distribution that sits upstream of RHEL. [CentOS Project comparison](https://www.centos.org/cl-vs-cs/)
 
-`Ubuntu`
+## Choose one for practice
 
-Based on Debian, it targets both desktop and server users, offering a user-friendly experience and broad hardware support. Suitable for beginners.
+- **First Linux lab:** Start with Ubuntu LTS in a virtual machine. Use the same distribution as your lab instructions when they specify one.
+- **Enterprise administration:** Use RHEL or CentOS Stream to become familiar with DNF and the Red Hat ecosystem.
+- **Compare update models:** Try openSUSE Leap and Tumbleweed to see how fixed and rolling releases differ. [openSUSE distribution guide](https://doc.opensuse.org/documentation/tumbleweed/pick_an_image/)
 
-`Kali Linux`
-
-Based on Debian, it is designed for penetration testing, security auditing, and digital forensics. Its package manager is APT.
-
-`Fedora`
-
-A cutting-edge distribution showcasing the latest technologies and features. Its package manager is DNF.
-
-`CentOs`
-
-Based on Red Hat Enterprise Linux (RHEL), it offers enterprise-level stability, commonly used in server environments.
-
-`Arch Linux`
-
-Aimed at simplicity and user control, suitable for advanced users. Its package manager is Pacman.
-
-`openSUSE`
-
-Offers two versions: Leap (stable, suitable for servers) and Tumbleweed (rolling release, suitable for desktop users). Its package manager is Zypper.
-
-There are numerous Linux distributions, each tailored to different needs and preferences. Here are some of the most popular and widely used Linux distributions:
-
-## Linux Distribution and Summary
-
-| Distribution | Based On | Target Audience | Features | Package Manager |
-| --- | --- | --- | --- | --- |
-| Ubuntu | Debian | Beginners, desktop users, and servers | User-friendly, large community support, regular updates, and long-term support (LTS) versions available | APT |
-| Kali Linux | Debian | Security professionals, penetration testers | Pre-installed with numerous security tools, tailored for penetration testing and ethical hacking | APT |
-| Debian | Independent | Experienced users, servers, and stability-focused environments | Highly stable, conservative in updates, wide software repository | APT |
-| Fedora | Red Hat | Developers, cutting-edge users, and desktop users | Up-to-date with the latest technologies, strong focus on free and open-source software | DNF |
-| CentOS | Red Hat Enterprise Linux (RHEL) | Enterprise environments, servers | Enterprise-grade stability, long-term support, free RHEL alternative | YUM, transitioning to DNF |
-| Arch Linux | Independent | Advanced users, those who prefer customization and control | Rolling release, simplicity, lightweight, highly customizable | Pacman |
-| openSUSE | Independent | Desktop and server users, enterprise users | Two main versions (Leap for stability, Tumbleweed for rolling release), YaST configuration tool | Zypper |
-| Linux Mint | Ubuntu and Debian | Beginners, desktop users | User-friendly, comes with pre-installed codecs and drivers, Cinnamon desktop environment | APT |
-| Elementary OS | Ubuntu | Beginners, desktop users, those who prefer macOS-like interface | Elegant and clean design, Pantheon desktop environment, focus on simplicity and user experience | APT |
-| Manjaro | Arch Linux | Users who want the power of Arch with more user-friendliness | Rolling release, user-friendly installation, pre-configured desktop environments | Pacman |
-| Red Hat Enterprise Linux (RHEL) | Independent | Enterprise environments, servers | Enterprise-grade stability, commercial support, long-term support | YUM, transitioning to DNF |
-| Zorin OS | Ubuntu | Beginners, Windows switchers | Windows-like interface, user-friendly, pre-installed software for easy transition from Windows | APT |
-| Solus | Independent | Desktop users, beginners | Budgie desktop environment, focus on desktop experience, rolling release | eopkg |
-| [Alpine Linux](https://alpinelinux.org/) | musl libc and BusyBox | Containers, embedded systems, security-focused applications, and minimalist setups | Small footprint and efficient resource use; lightweight musl libc and BusyBox utilities; security features including PIE and stack smashing protection; timely security updates; popular for small Docker images; customizable minimal base with bare-metal, VM, and container installation options | APK (Alpine Package Keeper) |
+Once you have a distribution running, practice basic commands and file navigation in the [Linux Command Cheatsheets](/blog/html/courses/linux_administration/cheatsheets/linux_command_cheatsheets.html).

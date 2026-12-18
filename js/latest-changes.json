@@ -1,5 +1,20 @@
 [
   {
+    "sha": "2fb9c980",
+    "date": "2026-12-18T16:56:25-05:00",
+    "message": "Add Fall 2026 Canvas lab handouts"
+  },
+  {
+    "sha": "0ac49793",
+    "date": "2026-12-17T20:34:19-05:00",
+    "message": "Add explanatory text to quantum computer course images"
+  },
+  {
+    "sha": "7d800181",
+    "date": "2026-12-16T21:48:53-05:00",
+    "message": "Fix and roll out Google Analytics 4 site-wide"
+  },
+  {
     "sha": "9e6a234c",
     "date": "2026-12-16T20:22:51-05:00",
     "message": "fix a few bugs and added new content and features"
@@ -8,20 +23,5 @@
     "sha": "089ea84d",
     "date": "2026-12-15T16:29:12-05:00",
     "message": "Add market structure diagrams to Market Makers article"
-  },
-  {
-    "sha": "f29e83cf",
-    "date": "2026-12-15T16:02:14-05:00",
-    "message": "Add market maker vs. institutional trader clarification"
-  },
-  {
-    "sha": "1bd0bb51",
-    "date": "2026-12-15T12:25:16-05:00",
-    "message": "Add persistent YouTube subscribe button to investment.html"
-  },
-  {
-    "sha": "a3089364",
-    "date": "2026-12-15T12:18:57-05:00",
-    "message": "Enable YouTube subscribe content locker across course pages"
   }
 ]

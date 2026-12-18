@@ -35,7 +35,7 @@ kill -TERM $(ps aux | grep '[n]ginx: master' | awk '{print $2}')
 
 ### 2. Text Processing & Data Extraction with `awk`, `sed`, and `cut`
 
-**Goal:** From a CSV file [`data.csv`](https://kevinli-webbertech.github.io/blog/md/courses/dev_ops/linux/labs/data.csv), extract the second and fifth fields, change the delimiter from a comma to a pipe `|`, and save it to a new file.
+**Goal:** From a CSV file [`data.csv`](/blog/md/courses/linux_administration/labs/data.csv), extract the second and fifth fields, change the delimiter from a comma to a pipe `|`, and save it to a new file.
 
 **data.csv:**
 ```
