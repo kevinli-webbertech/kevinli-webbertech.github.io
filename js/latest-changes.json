@@ -1,5 +1,10 @@
 [
   {
+    "sha": "41400c22",
+    "date": "2026-12-19T14:27:08-05:00",
+    "message": "Publish bilingual investment research and ETF comparisons"
+  },
+  {
     "sha": "b08c1a61",
     "date": "2026-12-18T17:33:04-05:00",
     "message": "Reorganize course menus and Linux Administration materials"
@@ -18,10 +23,5 @@
     "sha": "7d800181",
     "date": "2026-12-16T21:48:53-05:00",
     "message": "Fix and roll out Google Analytics 4 site-wide"
-  },
-  {
-    "sha": "9e6a234c",
-    "date": "2026-12-16T20:22:51-05:00",
-    "message": "fix a few bugs and added new content and features"
   }
 ]
