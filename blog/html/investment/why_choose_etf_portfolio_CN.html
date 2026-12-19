@@ -2,7 +2,6 @@
 <html lang="zh-Hans">
 <head>
   <script src="/js/ga4-analytics.js" defer></script>
-  <script src="/js/site-notice-banner.js?v=2" defer></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>散户投资系列：为什么要选择 ETF 组合 | 投资研究</title>
@@ -12,7 +11,7 @@
     main { max-width: 55rem; margin: 2rem auto; padding: 0 1rem; }
     a { color: #174f85; }
     .breadcrumb { padding-bottom: .75rem; border-bottom: 1px solid #d8e0e8; }
-    .breadcrumb, .downloads { display: flex; flex-wrap: wrap; gap: .25rem .875rem; }
+    .breadcrumb { display: flex; flex-wrap: wrap; gap: .25rem .875rem; }
     h1, h2 { line-height: 1.25; }
     h2 { margin-top: 1.5em; }
     .table-scroll { overflow-x: auto; }
@@ -23,6 +22,7 @@
     li + li { margin-top: .5em; }
     figure { margin: 1rem 0; }
     figure img { max-width: 100%; height: auto; border-radius: .5rem; }
+    pre { padding: .75em; background: #f1f5f9; border: 1px solid #d8e0e8; overflow-x: auto; font-size: .875em; line-height: 1.4; }
     .flow ol { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 1rem 0; }
     .flow li { background: #e9f2f9; border: 1px solid #b9c7d5; border-radius: .5rem; padding: .5em .75em; font-size: .9em; }
     .flow li + li::before { content: "\2192"; margin-inline-end: .5rem; color: #174f85; }
@@ -31,7 +31,7 @@
     @media print {
       body { font-size: 10.5pt; line-height: 1.35; print-color-adjust: exact; }
       main { max-width: none; margin: 0; padding: 0; }
-      .breadcrumb, .downloads { display: none; }
+      .breadcrumb, .print-actions { display: none; }
       h1, h2 { break-after: avoid; }
       h1 { margin: 0 0 .45em; font-size: 1.8em; }
       h2 { margin: .85em 0 .35em; font-size: 1.35em; }
@@ -39,6 +39,7 @@
       ol { margin: .5em 0; }
       tr, li { break-inside: avoid; }
       .table-scroll { overflow: visible; }
+      pre { overflow: visible; white-space: pre-wrap; break-inside: avoid; }
       table { min-width: 0; }
       th, td { padding: .3em .45em; }
     }
@@ -51,14 +52,13 @@
       <a href="../../../html/investment.html#fin-products">投资研究</a>
       <a href="why_choose_etf_portfolio_EN.html" lang="en" hreflang="en">English</a>
     </nav>
-    <p class="downloads">
-      <a href="../../md/investment/why_choose_etf_portfolio_CN.pdf" type="application/pdf" download>下载 PDF</a>
-      <a href="../../md/investment/why_choose_etf_portfolio_CN.md" download>下载 Markdown</a>
+    <p class="print-actions">
+      <button type="button" onclick="window.print()">另存为 PDF</button>
     </p>
     <h1>散户投资系列：为什么要选择 ETF 组合</h1>
 <h2>定义</h2>
 <p><strong>ETF 组合（ETF Portfolio / Combo）</strong>指同时持有多只 ETF（例如覆盖不同资产类别、地区、风格因子），通过组合配置获得比单一 ETF 更全面的分散效果，并根据自身风险承受能力调整股债比例。</p>
-<p>最经典的例子是 Boglehead 社区推广的<strong>三基金组合（Three-Fund Portfolio）</strong>：美国全市场股票 + 国际股票 + 债券。</p>
+<p>最经典的例子是 <a href="https://www.bogleheads.org/wiki/Three_fund_portfolio">Bogleheads</a> 社区推广的<strong>三基金组合（Three-Fund Portfolio）</strong>：美国全市场股票 + 国际股票 + 债券。</p>
 <h2>常见 ETF 组合示例</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -71,23 +71,41 @@
 <tbody>
 <tr>
 <td>60/40 经典组合</td>
-<td>60% 美国全市场股票 (VTI) + 40% 债券 (BND)</td>
+<td>60% 美国全市场股票 (<a href="https://investor.vanguard.com/investment-products/etfs/profile/vti">VTI</a>) + 40% 债券 (<a href="https://investor.vanguard.com/investment-products/etfs/profile/bnd">BND</a>)</td>
 <td>60%</td>
 </tr>
 <tr>
 <td>三基金组合（Three-Fund）</td>
-<td>60% 美股 (VTI) + 20% 国际股票 (VXUS) + 20% 债券 (BND)，也有 42/18/40 等变体</td>
+<td>60% 美股 (<a href="https://investor.vanguard.com/investment-products/etfs/profile/vti">VTI</a>) + 20% 国际股票 (<a href="https://investor.vanguard.com/investment-products/etfs/profile/vxus">VXUS</a>) + 20% 债券 (<a href="https://investor.vanguard.com/investment-products/etfs/profile/bnd">BND</a>)，也有 42/18/40 等变体</td>
 <td>60–80%（视变体而定）</td>
 </tr>
 <tr>
 <td>黄金蝴蝶（Golden Butterfly，五资产）</td>
-<td>20% 大盘成长、20% 小盘价值、20% 现金类、20% 长期国债、20% 短期国债</td>
-<td>~60%</td>
+<td>各占 20%：<a href="https://investor.vanguard.com/investment-products/etfs/profile/voo">先锋标普 500 ETF（VOO）</a>、<a href="https://investor.vanguard.com/investment-products/etfs/profile/vbr">先锋晨星小盘价值 ETF（VBR）</a>、<a href="https://investor.vanguard.com/investment-products/etfs/profile/vglt">先锋长期美国国债 ETF（VGLT）</a>、<a href="https://investor.vanguard.com/investment-products/etfs/profile/vgsh">先锋短期美国国债 ETF（VGSH）</a>、<a href="https://www.spdrgoldshares.com/usa/gldm/">SPDR Gold MiniShares Trust（GLDM）</a></td>
+<td>40%</td>
 </tr>
 </tbody>
 </table></div>
+<p><strong>黄金蝴蝶基金示例（各占 20%）</strong></p>
+<ul>
+<li><a href="https://investor.vanguard.com/investment-products/etfs/profile/voo">先锋标普 500 ETF（VOO）</a> (美国大盘股)</li>
+<li><a href="https://investor.vanguard.com/investment-products/etfs/profile/vbr">先锋晨星小盘价值 ETF（VBR）</a> (美国小盘价值股)</li>
+<li><a href="https://investor.vanguard.com/investment-products/etfs/profile/vglt">先锋长期美国国债 ETF（VGLT）</a> (美国长期国债)</li>
+<li><a href="https://investor.vanguard.com/investment-products/etfs/profile/vgsh">先锋短期美国国债 ETF（VGSH）</a> (美国短期国债)</li>
+<li><a href="https://www.spdrgoldshares.com/usa/gldm/">SPDR Gold MiniShares Trust（GLDM）</a> (实物黄金)</li>
+</ul>
+<p>五项配置依据 <a href="https://portfoliocharts.com/portfolios/golden-butterfly-portfolio/?home=usa">Portfolio Charts 的原版策略</a>。</p>
+<h3>示例组合的资产配置</h3>
+<h4>经典 60/40 组合</h4>
+<figure><img alt="美国全市场股票 (VTI) 60%；债券 (BND) 40%" src="../../images/investment/etf_portfolio_60_40_CN.png" /></figure>
+<h4>三基金组合（60/20/20）</h4>
+<figure><img alt="美国全市场股票 (VTI) 60%；国际股票 (VXUS) 20%；债券 (BND) 20%" src="../../images/investment/etf_portfolio_three_fund_CN.png" /></figure>
+<h4>三基金组合变体（42/18/40）</h4>
+<figure><img alt="美国全市场股票 (VTI) 42%；国际股票 (VXUS) 18%；债券 (BND) 40%" src="../../images/investment/etf_portfolio_three_fund_variant_CN.png" /></figure>
+<h4>黄金蝴蝶组合</h4>
+<figure><img alt="VOO 美国大盘股 20%；VBR 美国小盘价值股 20%；VGLT 美国长期国债 20%；VGSH 美国短期国债 20%；GLDM 黄金 20%" src="../../images/investment/etf_portfolio_golden_butterfly_CN.png" /></figure>
 <h2>历史回测数据对比（第三方回测，区间不同，仅供参考）</h2>
-<p><strong>示例 1（15 年回测，riskharvest.com）：</strong></p>
+<p><strong>示例 1（15 年回测，riskharvest.com）：</strong> Risk Harvest 回测的黄金蝴蝶变体以第三项股票配置取代了原版策略中的黄金。</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -114,7 +132,7 @@
 <td>−22.7%</td>
 </tr>
 <tr>
-<td>黄金蝴蝶（五资产）</td>
+<td>黄金蝴蝶（Risk Harvest 变体）</td>
 <td>9.43%</td>
 <td>10.69%</td>
 <td>0.90</td>
@@ -147,7 +165,39 @@
 </tr>
 </tbody>
 </table></div>
-<p><em>注：两份回测使用的历史区间、起始资金、再平衡规则不同，数字之间不能直接混用比较，仅用于说明"更分散的组合不一定带来更高收益，但可能改变波动与回撤特征"这一规律。</em></p>
+<p><strong>表现对比（100% QQQ、100% VOO 与 60% VOO / 40% BND）：</strong> 三种配置均在 2021 年 12 月末投入 10,000 美元，持有至 2026 年 9 月末。股息再投资，60/40 组合每年 12 月再平衡，回撤以月末市值计算。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>组合</th>
+<th>期末价值</th>
+<th>年化回报</th>
+<th>最大回撤（按月末计算）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100% QQQ（景顺纳斯达克 100 ETF）</td>
+<td>约 $19,131</td>
+<td>14.6%</td>
+<td>−32.6%</td>
+</tr>
+<tr>
+<td>100% VOO（Vanguard 标普 500 ETF）</td>
+<td>$17,158</td>
+<td>12.0%</td>
+<td>−23.9%</td>
+</tr>
+<tr>
+<td>60% VOO / 40% BND</td>
+<td>$13,817</td>
+<td>7.0%</td>
+<td>−20.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p>在这段区间内，QQQ 的年化回报最高，月末最大回撤也最大。QQQ 数据根据已公布的月末总回报序列计算，期初金额统一为 10,000 美元。VOO 和 60/40 组合的数据来自 FinClaro。<a href="https://www.mutualfund.com/etf/qqq/performance">QQQ 月度数据</a> · <a href="https://finclaro.app/en/etf/backtester?a=VOO%3A100&amp;b=VOO%3A60%2CBND%3A40&amp;dca=0&amp;from=2021-12&amp;inv=10000&amp;reb=annual&amp;to=2026-09">FinClaro 回测</a></p>
+<p><em>各表的回测区间和计算方法不同，请在同一张表内比较。</em></p>
 <h2>为什么要用"组合"而不是单一 ETF</h2>
 <div class="flow" role="img" aria-label="flow diagram"><ol><li>单一 ETF 例如只买 VOO</li><li>行业/地区集中风险</li><li>ETF 组合 美股+国际股+债券</li><li>降低单一市场冲击 平滑波动</li></ol></div>
 

@@ -18,7 +18,7 @@ TITLES = {
     "why_choose_etf_portfolio": ("散户投资系列：为什么要选择 ETF 组合", "Why Choose an ETF Portfolio"),
     "essence_of_buying_stocks": ("散户买股票的本质是什么", "What Buying Stocks Actually Means for Retail Investors"),
     "financial_product_investment_risks": ("金融产品投资风险", "Financial Product Investment Risk"),
-    "patience_pays_off": ("机会是等出来的", "Opportunities Come to Those Who Wait"),
+    "patience_pays_off": ("机会是等出来的", "Why Patience Pays Off in Investing"),
 }
 
 SLUGS = list(TITLES.keys())
@@ -73,7 +73,7 @@ TEMPLATE = """<!doctype html>
     main {{ max-width: 55rem; margin: 2rem auto; padding: 0 1rem; }}
     a {{ color: #174f85; }}
     .breadcrumb {{ padding-bottom: .75rem; border-bottom: 1px solid #d8e0e8; }}
-    .breadcrumb, .downloads {{ display: flex; flex-wrap: wrap; gap: .25rem .875rem; }}
+    .breadcrumb {{ display: flex; flex-wrap: wrap; gap: .25rem .875rem; }}
     h1, h2 {{ line-height: 1.25; }}
     h2 {{ margin-top: 1.5em; }}
     .table-scroll {{ overflow-x: auto; }}
@@ -84,6 +84,7 @@ TEMPLATE = """<!doctype html>
     li + li {{ margin-top: .5em; }}
     figure {{ margin: 1rem 0; }}
     figure img {{ max-width: 100%; height: auto; border-radius: .5rem; }}
+    pre {{ padding: .75em; background: #f1f5f9; border: 1px solid #d8e0e8; overflow-x: auto; font-size: .875em; line-height: 1.4; }}
     .flow ol {{ display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 1rem 0; }}
     .flow li {{ background: #e9f2f9; border: 1px solid #b9c7d5; border-radius: .5rem; padding: .5em .75em; font-size: .9em; }}
     .flow li + li::before {{ content: "\\2192"; margin-inline-end: .5rem; color: #174f85; }}
@@ -92,7 +93,7 @@ TEMPLATE = """<!doctype html>
     @media print {{
       body {{ font-size: 10.5pt; line-height: 1.35; print-color-adjust: exact; }}
       main {{ max-width: none; margin: 0; padding: 0; }}
-      .breadcrumb, .downloads {{ display: none; }}
+      .breadcrumb, .print-actions {{ display: none; }}
       h1, h2 {{ break-after: avoid; }}
       h1 {{ margin: 0 0 .45em; font-size: 1.8em; }}
       h2 {{ margin: .85em 0 .35em; font-size: 1.35em; }}
@@ -100,6 +101,7 @@ TEMPLATE = """<!doctype html>
       ol {{ margin: .5em 0; }}
       tr, li {{ break-inside: avoid; }}
       .table-scroll {{ overflow: visible; }}
+      pre {{ overflow: visible; white-space: pre-wrap; break-inside: avoid; }}
       table {{ min-width: 0; }}
       th, td {{ padding: .3em .45em; }}
     }}
@@ -109,12 +111,11 @@ TEMPLATE = """<!doctype html>
   <main>
     <nav class="breadcrumb" aria-label="{breadcrumb_label}">
       <a href="../../../index.html">{home_label}</a>
-      <a href="../../../html/investment.html#fin-products">{section_label}</a>
+      <a href="../../../html/investment.html#{section_id}">{section_label}</a>
       <a href="{alt_file}" lang="{alt_lang_attr}" hreflang="{alt_hreflang}">{alt_label}</a>
     </nav>
-    <p class="downloads">
-      <a href="../../md/investment/{slug}_{lang}.pdf" type="application/pdf" download>{download_pdf_label}</a>
-      <a href="../../md/investment/{slug}_{lang}.md" download>{download_md_label}</a>
+    <p class="print-actions">
+      <button type="button" onclick="window.print()">{print_label}</button>
     </p>
     <h1>{title}</h1>
 {body}
@@ -127,12 +128,12 @@ LANG_STRINGS = {
     "CN": dict(
         lang_attr="zh-Hans", section_label="投资研究", breadcrumb_label="路径导航",
         home_label="首页", alt_label="English", alt_hreflang="en", alt_lang_attr="en",
-        download_pdf_label="下载 PDF", download_md_label="下载 Markdown",
+        print_label="另存为 PDF",
     ),
     "EN": dict(
         lang_attr="en", section_label="Investment", breadcrumb_label="Breadcrumb",
         home_label="Home", alt_label="中文", alt_hreflang="zh-Hans", alt_lang_attr="zh-Hans",
-        download_pdf_label="Download PDF", download_md_label="Download Markdown",
+        print_label="Save as PDF",
     ),
 }
 
@@ -181,6 +182,7 @@ def main():
                 slug=slug,
                 lang=lang,
                 alt_file=f"{slug}_{other_lang}.html",
+                section_id="fin-products",
                 **strings,
             )
             out_path = f"{HTML_DIR}/{slug}_{lang}.html"

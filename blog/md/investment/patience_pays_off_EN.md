@@ -1,4 +1,4 @@
-# Opportunities Come to Those Who Wait
+# Why Patience Pays Off in Investing
 
 > Compiled from third-party summaries of J.P. Morgan Asset Management and other public research, as of December 2026. Educational material only, not investment advice. Past results do not guarantee future performance.
 
