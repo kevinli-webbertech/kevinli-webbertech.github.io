@@ -12,7 +12,7 @@
     main { max-width: 55rem; margin: 2rem auto; padding: 0 1rem; }
     a { color: #174f85; }
     .breadcrumb { padding-bottom: .75rem; border-bottom: 1px solid #d8e0e8; }
-    .breadcrumb, .downloads { display: flex; flex-wrap: wrap; gap: .25rem .875rem; }
+    .breadcrumb { display: flex; flex-wrap: wrap; gap: .25rem .875rem; }
     h1, h2 { line-height: 1.25; }
     h2 { margin-top: 1.5em; }
     .table-scroll { overflow-x: auto; }
@@ -31,7 +31,7 @@
     @media print {
       body { font-size: 10.5pt; line-height: 1.35; print-color-adjust: exact; }
       main { max-width: none; margin: 0; padding: 0; }
-      .breadcrumb, .downloads { display: none; }
+      .breadcrumb, .print-actions { display: none; }
       h1, h2 { break-after: avoid; }
       h1 { margin: 0 0 .45em; font-size: 1.8em; }
       h2 { margin: .85em 0 .35em; font-size: 1.35em; }
@@ -51,9 +51,8 @@
       <a href="../../../html/investment.html#fin-products">Investment</a>
       <a href="brokerages_broker_dealers_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
     </nav>
-    <p class="downloads">
-      <a href="../../md/investment/brokerages_broker_dealers_EN.pdf" type="application/pdf" download>Download PDF</a>
-      <a href="../../md/investment/brokerages_broker_dealers_EN.md" download>Download Markdown</a>
+    <p class="print-actions">
+      <button type="button" onclick="window.print()">Save as PDF</button>
     </p>
     <h1>Brokerages and Broker-Dealers</h1>
 <h2>Definition</h2>
