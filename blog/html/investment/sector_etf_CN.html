@@ -36,6 +36,16 @@
       table { min-width: 0; }
       th, td { padding: .3em .45em; }
     }
+  
+    /* Article spacing + site footer (matches main pages) */
+    main { max-width: 55rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
+    @media print { .footer { border-top: none; margin-top: 1rem; } }
   </style>
 </head>
 <body>
@@ -93,5 +103,6 @@
       <li><strong>费用与交易。</strong> 比较年度费用率、买卖价差，以及成交价通常偏离基金份额净值的幅度。<a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24">美国证监会 ETF 投资者公告</a></li>
     </ol>
   </main>
+  <footer class="footer">Copyright@Webbertech.com</footer>
 </body>
 </html>

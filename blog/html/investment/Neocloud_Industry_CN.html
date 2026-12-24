@@ -33,6 +33,16 @@
       .table-scroll, pre { overflow: visible; }
       pre { white-space: pre-wrap; }
     }
+  
+    /* Article spacing + site footer (matches main pages) */
+    main { max-width: 55rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
+    @media print { .footer { border-top: none; margin-top: 1rem; } }
   </style>
 </head>
 <body>
@@ -818,5 +828,6 @@ Vultr            #### $3.50B
 <p>直接经营人工智能云的公司包括 CRWV、NBIS。新兴人工智能云服务商包括 IREN、CHRN。数据中心基础设施相关公司包括 APLD、CORZ、WULF、CIFR。能源和基础设施公司包括 HUT、RIOT。多元化云服务商包括 DOCN、ORCL。</p>
 <p>优先关注企业价值／营收、企业价值／息税折旧摊销前利润（EV/EBITDA）、债务／EBITDA、投入资本回报率（ROIC）以及自由现金流收益率。仅看市值会忽略融资义务和 GPU 折旧。以上比较仅供参考，排名未经当前数据核实，也不构成投资建议。</p>
   </main>
+  <footer class="footer">Copyright@Webbertech.com</footer>
 </body>
 </html>

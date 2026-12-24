@@ -33,6 +33,16 @@
       .table-scroll, pre { overflow: visible; }
       pre { white-space: pre-wrap; }
     }
+  
+    /* Article spacing + site footer (matches main pages) */
+    main { max-width: 55rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
+    @media print { .footer { border-top: none; margin-top: 1rem; } }
   </style>
 </head>
 <body>
@@ -402,5 +412,6 @@ Microsoft / OpenAI / 其他人工智能客户
 <p>应跟踪营收、待履约订单、GAAP 利润率、债务到期情况、利息覆盖倍数、自由现金流、资本支出、利用率、折旧及股数。CRWV 属于高增长、高杠杆、投机性较强的基础设施股票。估值需单独分析。当前股价、债务到期安排和估值倍数均未经核实。</p>
 <p><a href="https://investors.coreweave.com/financials/quarterly-results/">CoreWeave 投资者关系季度业绩</a></p>
   </main>
+  <footer class="footer">Copyright@Webbertech.com</footer>
 </body>
 </html>

@@ -43,6 +43,16 @@
       table { min-width: 0; }
       th, td { padding: .3em .45em; }
     }
+  
+    /* Article spacing + site footer (matches main pages) */
+    main { max-width: 55rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
+    @media print { .footer { border-top: none; margin-top: 1rem; } }
   </style>
 </head>
 <body>
@@ -205,5 +215,6 @@
 <p><strong>企业能否持续用经营活动现金流为资本开支提供资金，同时保留足够的流动性偿付债务及租赁义务？</strong> 可以先看经营活动现金流与现金资本开支总额的比值。高于 <strong>1 倍</strong>，意味着该期间的经营活动现金流覆盖了上述现金支出。再观察最近四个季度的同一指标，并把剩余现金与即将到期的债务、租赁付款及其他承诺对照。营运资金变动、特殊付款和基础设施交付时点都可能影响单季结果。</p>
 <p>按这一框架，<strong>微软的经营自筹能力最强，Alphabet 的资产负债表流动性最强</strong>。这项临时分析应在下一季度财报发布后重新评估，尤其要关注现金资本开支或租赁义务的增长是否超过经营活动现金流。</p>
   </main>
+  <footer class="footer">Copyright@Webbertech.com</footer>
 </body>
 </html>

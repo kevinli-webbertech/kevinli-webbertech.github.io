@@ -33,6 +33,16 @@
       .table-scroll, pre { overflow: visible; }
       pre { white-space: pre-wrap; }
     }
+  
+    /* Article spacing + site footer (matches main pages) */
+    main { max-width: 55rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
+    @media print { .footer { border-top: none; margin-top: 1rem; } }
   </style>
 </head>
 <body>
@@ -262,5 +272,6 @@
 <h2 id="来源说明">来源说明</h2>
 <p>原始对话称，相关说法来自 SpaceX 向美国证券交易委员会（SEC）提交的文件、SpaceX 2026 年第三季度财务业绩、路透社（2026 年 11 月 28 日）的报道，以及有关 Starbase 和美国联邦通信委员会批准事项的报道。导出时无法取得具体来源链接，因此此处仅记录原对话所述的来源，无法作为已核验的引文。本文未嵌入原有示意照片，图表均以便于移用的纯文本形式呈现。</p>
   </main>
+  <footer class="footer">Copyright@Webbertech.com</footer>
 </body>
 </html>

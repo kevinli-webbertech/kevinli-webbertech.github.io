@@ -43,6 +43,16 @@
       table { min-width: 0; }
       th, td { padding: .3em .45em; }
     }
+  
+    /* Article spacing + site footer (matches main pages) */
+    main { max-width: 55rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
+    @media print { .footer { border-top: none; margin-top: 1rem; } }
   </style>
 </head>
 <body>
@@ -342,5 +352,6 @@
 </table></div>
 <p><strong>总体判断：</strong> 微软兼具成熟的企业生态系统与快速增长的云业务，但其投资逻辑越来越依赖于 AI 需求能否在规模大幅扩张的基础设施之上，产生持续、稳健的现金回报。本文不构成买入或卖出建议。</p>
   </main>
+  <footer class="footer">Copyright@Webbertech.com</footer>
 </body>
 </html>

@@ -43,6 +43,16 @@
       table { min-width: 0; }
       th, td { padding: .3em .45em; }
     }
+  
+    /* Article spacing + site footer (matches main pages) */
+    main { max-width: 55rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
+    @media print { .footer { border-top: none; margin-top: 1rem; } }
   </style>
 </head>
 <body>
@@ -221,5 +231,6 @@
 <li><strong>Palo Alto Networks</strong> 的经营现金流最高，其中应收账款变动贡献了 15.86 亿美元。其公布的增长包括被收购业务，GAAP 营业利润率从 12.5% 降至 2.8%。下一个考验是这些被收购业务能否在完整开票周期内改善基础盈利能力和现金生成。 <a href="https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm">Palo Alto Networks 季度报告</a></li>
 </ul>
   </main>
+  <footer class="footer">Copyright@Webbertech.com</footer>
 </body>
 </html>
