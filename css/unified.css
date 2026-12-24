@@ -1,0 +1,11 @@
+/* Unified site template: typography, spacing, footer (2026-12-24) */
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:clamp(1rem,.95rem + .2vw,1.125rem);line-height:1.55}
+h1,h2,h3,h4,h5,h6{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
+h1{font-size:clamp(1.875rem,1.5rem + 1.25vw,2.75rem)}
+h2{font-size:clamp(1.375rem,1.2rem + .65vw,1.875rem)}
+h3{font-size:clamp(1.125rem,1.05rem + .35vw,1.375rem)}
+p{margin:0 0 1rem}
+zero-md{display:block;max-width:55rem;margin:2.5rem auto 3rem;padding:0 1.5rem}
+.footer{max-width:55rem;margin:3rem auto 0;padding:1.25rem 1.5rem 2rem;text-align:center;font-weight:600;border-top:1px solid #ccc}
+.footer p{font-weight:400;font-size:.9rem;margin-top:.5rem}
+@media(max-width:640px){zero-md{padding:0 1rem}}
