@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>RiskRatios | Hidden Test</title>
+<link rel="stylesheet" href="/css/unified.css"><script src="/js/ga4-analytics.js" defer></script>
+<style>main{max-width:55rem;margin:2.5rem auto 3rem;padding:0 1.5rem} table{border-collapse:collapse;overflow-x:auto;display:block} td,th{border:1px solid #999;padding:.35rem .5rem} img{max-width:100%}</style></head>
+<body><main><h1>RiskRatios</h1>
+<p>_Source: RiskRatios.odt · extracted 2026-12-25 · images embedded in original: 5_</p>
+<table><tr><th>Metric</th><th>SPYI</th><th>QQQI</th></tr>
+</table>
+<table><tr><th>Sharpe Ratio</th><th>~0.90</th><th>~0.71</th></tr>
+</table>
+<table><tr><th>Sortino Ratio</th><th>~1.36</th><th>~1.14</th></tr>
+</table>
+<table><tr><th>Omega Ratio</th><th>~1.23</th><th>~1.17</th></tr>
+</table>
+<table><tr><th>Calmar Ratio</th><th>~0.91</th><th>~0.74</th></tr>
+</table>
+<table><tr><th>Martin Ratio</th><th>~3.92</th><th>~2.93</th></tr>
+</table>
+<p>Hg</p>
+<p>Here’s a clear, practical explanation of each risk-adjusted return metric — what it measures, how it’s calculated (conceptually), and how to interpret it.</p>
+<h2>1️⃣ Sharpe Ratio</h2>
+<h4>✅ What it measures</h4>
+<p>Return per unit of total volatility (risk).</p>
+<h4>📌 Formula (conceptually)</h4>
+<h4>🧠 What it means</h4>
+<li>Uses total volatility (up + down moves).</li>
+<li>Penalizes upside volatility the same as downside.</li>
+<h4>📊 Interpretation</h4>
+<li>&gt; 1.0 = good</li>
+<li>&gt; 2.0 = very good</li>
+<li>Higher = better risk-adjusted performance.</li>
+<h4>⚠️ Limitation</h4>
+<p>Treats upside and downside volatility equally — not ideal for income or asymmetric strategies.</p>
+<h2>2️⃣ Sortino Ratio</h2>
+<h4>✅ What it measures</h4>
+<p>Return per unit of downside risk only.</p>
+<h4>📌 Formula (conceptually)</h4>
+<h4>🧠 What it means</h4>
+<li>Only penalizes negative volatility.</li>
+<li>Better for income strategies and trend-following systems.</li>
+<h4>📊 Interpretation</h4>
+<li>Higher = better.</li>
+<li>Usually higher than Sharpe if upside volatility dominates.</li>
+<h4>⚠️ Limitation</h4>
+<p>Still volatility-based; doesn’t consider drawdown depth or duration.</p>
+<h2>3️⃣ Omega Ratio</h2>
+<h4>✅ What it measures</h4>
+<p>Probability-weighted gains vs. losses relative to a threshold return.</p>
+<h4>📌 Concept</h4>
+<h4>🧠 What it means</h4>
+<li>Captures all moments of distribution, not just variance.</li>
+<li>Accounts for skewness and fat tails.</li>
+<li>More complete than Sharpe.</li>
+<h4>📊 Interpretation</h4>
+<li>&gt; 1.0 = favorable (more gains than losses)</li>
+<li>Higher = better.</li>
+<h4>⚠️ Limitation</h4>
+<p>Less intuitive and less commonly used.</p>
+<h2>4️⃣ Calmar Ratio</h2>
+<h4>✅ What it measures</h4>
+<p>Return relative to maximum drawdown.</p>
+<h4>📌 Formula</h4>
+<h4>🧠</h4>
+<h4>What it means</h4>
+<li>Focuses on worst peak-to-trough loss.</li>
+<li>Very relevant for traders and leveraged strategies.</li>
+<h4>📊 Interpretation</h4>
+<li>&gt; 1.0 = strong</li>
+<li>Higher = better recovery ability.</li>
+<h4>⚠️ Limitation</h4>
+<p>Uses only the single worst drawdown, ignores volatility elsewhere.</p>
+<h2>5️⃣ Martin Ratio (Ulcer Performance Index)</h2>
+<h4>✅ What it measures</h4>
+<p>Return adjusted for drawdown pain (depth + duration).</p>
+<h4>📌 Formula (conceptually)</h4>
+<p>Where:</p>
+<li>Ulcer Index measures both drawdown depth AND duration.</li>
+<h4>🧠 What it means</h4>
+<li>Penalizes prolonged underwater periods.</li>
+<li>More realistic measure of psychological pain.</li>
+<h4>📊 Interpretation</h4>
+<li>Higher = smoother recovery and less “stressful” equity curve.</li>
+<h4>⚠️ Limitation</h4>
+<p>Less widely reported.</p>
+<h2>📊 Quick Comparison Table</h2>
+<table><tr><th>Ratio</th><th>Penalizes</th><th>Best For</th></tr>
+</table>
+<table><tr><th>Sharpe</th><th>Total volatility</th><th>General portfolio comparison</th></tr>
+</table>
+<table><tr><th>Sortino</th><th>Downside volatility</th><th>Income &amp; trend strategies</th></tr>
+</table>
+<table><tr><th>Omega</th><th>Distribution skew</th><th>Advanced risk analysis</th></tr>
+</table>
+<table><tr><th>Calmar</th><th>Max drawdown</th><th>Traders / leveraged funds</th></tr>
+</table>
+<table><tr><th>Martin</th><th>Drawdown depth + duration</th><th>Realistic pain measurement</th></tr>
+</table>
+<h2>🔎 Simple Intuition</h2>
+<li>Sharpe → “How smooth is the ride?”</li>
+<li>Sortino → “How bad are the down moves?”</li>
+<li>Omega → “Do gains outweigh losses?”</li>
+<li>Calmar → “How bad was the worst crash?”</li>
+<li>Martin → “How long and deep was the pain?”</li>
+<p>If you&#x27;d like, I can also explain which one is best for high-income ETFs like SPYI/QQQI or for trading strategies (EMA, RSI, etc.) based on your use case.</p><p><a href="riskratios.md">Markdown</a> · <a href="../static_docs_test_hidden.html">Back to index</a></p></main><footer class="footer">Copyright@Webbertech.com</footer></body></html>
