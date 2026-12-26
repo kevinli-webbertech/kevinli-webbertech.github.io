@@ -1,5 +1,10 @@
 [
   {
+    "sha": "87bd5865",
+    "date": "2026-12-26T15:20:00-05:00",
+    "message": "Publish Trump Accounts guide in YouTube Blog (中文 | English)"
+  },
+  {
     "sha": "f97a4714",
     "date": "2026-12-26T15:12:17-05:00",
     "message": "Publish Chinese version of 2026 broad-market ETF summary (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "c7187101",
     "date": "2026-12-25T20:32:00-05:00",
     "message": "Remove China A-Share allocations from hidden ETF tables test"
-  },
-  {
-    "sha": "2da16c5f",
-    "date": "2026-12-25T20:26:00-05:00",
-    "message": "Add hidden static docs test pages extracted from localhost-static-doc"
   }
 ]
