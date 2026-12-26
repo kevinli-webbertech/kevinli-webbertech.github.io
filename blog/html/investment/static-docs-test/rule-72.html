@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>The Rule of 72 | Hidden Test</title>
+<link rel="stylesheet" href="/css/unified.css"><script src="/js/ga4-analytics.js" defer></script>
+<style>main{max-width:55rem;margin:2.5rem auto 3rem;padding:0 1.5rem} table{border-collapse:collapse;overflow-x:auto;display:block} td,th{border:1px solid #999;padding:.35rem .5rem} img{max-width:100%} blockquote{border-left:4px solid #999;margin-left:0;padding-left:1rem}</style></head>
+<body><main>
+<h1>The Rule of 72 — How Long for Money to Double?</h1>
+<p><em>Split and polished from Rule40_72.odt, 2026-12-25. Hidden test page — educational only, not investment advice.</em></p>
+<p>The <strong>Rule of 72</strong> is a mental shortcut for compound growth. It estimates how many years money takes to <strong>double</strong> at a fixed annual return, or what return is needed to double in a given number of years.</p>
+<h2>The formula</h2>
+<blockquote><p><strong>Years to double ≈ 72 ÷ annual return (%)</strong></p>
+<p><strong>Return needed to double ≈ 72 ÷ years (%)</strong></p></blockquote>
+<p>Use the return as a whole percent: for 8%, divide 72 by 8, not by 0.08.</p>
+<h2>Easy examples</h2>
+<table><tr><th>Situation</th><th>Calculation</th><th>Answer</th></tr>
+<tr><td>$10,000 grows at 6% a year</td><td>72 ÷ 6</td><td>Doubles to about $20,000 in <strong>12 years</strong></td></tr>
+<tr><td>$10,000 grows at 8% a year</td><td>72 ÷ 8</td><td>Doubles in about <strong>9 years</strong></td></tr>
+<tr><td>$10,000 grows at 12% a year</td><td>72 ÷ 12</td><td>Doubles in about <strong>6 years</strong></td></tr>
+<tr><td>Inflation is 3% a year</td><td>72 ÷ 3</td><td>Prices double — purchasing power halves — in about <strong>24 years</strong></td></tr>
+<tr><td>A debt charges 18% a year and is left unpaid</td><td>72 ÷ 18</td><td>The balance doubles in about <strong>4 years</strong></td></tr>
+<tr><td>You want to double in 10 years</td><td>72 ÷ 10</td><td>You need about <strong>7.2% a year</strong> (exact answer: 7.18%)</td></tr></table>
+<p>The same shortcut works in reverse for anything growing at a steady percentage rate: savings, prices, debt, population, or a company's revenue.</p>
+<h2>Mathematical proof</h2>
+<p>Start with principal <em>P</em> compounding once a year at rate <em>r</em> (as a decimal, so 8% means <em>r</em> = 0.08). After <em>t</em> years the value is <em>P</em>(1+<em>r</em>)<sup><em>t</em></sup>. Doubling means this equals 2<em>P</em>:</p>
+<blockquote><p>(1+<em>r</em>)<sup><em>t</em></sup> = 2</p></blockquote>
+<p>Take natural logarithms of both sides:</p>
+<blockquote><p><em>t</em> · ln(1+<em>r</em>) = ln 2 &nbsp;⟹&nbsp; <em>t</em> = ln 2 ÷ ln(1+<em>r</em>)</p></blockquote>
+<p>That is the <strong>exact</strong> doubling time. The Rule of 72 comes from approximating the denominator. For small <em>r</em>, ln(1+<em>r</em>) ≈ <em>r</em> − <em>r</em>²/2 + <em>r</em>³/3 − ⋯ ≈ <em>r</em>, and ln 2 ≈ 0.693. So</p>
+<blockquote><p><em>t</em> ≈ 0.693 ÷ <em>r</em> = 69.3 ÷ <em>R</em></p></blockquote>
+<p>where <em>R</em> is the return in percent (<em>R</em> = 100<em>r</em>). That gives a “Rule of 69.3”, which is exact for <strong>continuous</strong> compounding.</p>
+<p>For <strong>annual</strong> compounding, ln(1+<em>r</em>) is a little smaller than <em>r</em>, so the true doubling time is a little longer than 69.3/<em>R</em> — and the correction grows with <em>r</em>. Around the most common return range (roughly 6–10%), the best numerator is almost exactly 72:</p>
+<table><tr><th>Annual return</th><th>Exact years to double<br>ln 2 ÷ ln(1+<em>r</em>)</th><th>Rule of 72</th><th>Effective numerator<br><em>R</em> × <em>t</em></th></tr>
+<tr><td>2%</td><td>35.00</td><td>36.0</td><td>70.0</td></tr>
+<tr><td>4%</td><td>17.67</td><td>18.0</td><td>70.7</td></tr>
+<tr><td>6%</td><td>11.90</td><td>12.0</td><td>71.4</td></tr>
+<tr><td>8%</td><td>9.01</td><td>9.0</td><td>72.1</td></tr>
+<tr><td>10%</td><td>7.27</td><td>7.2</td><td>72.7</td></tr>
+<tr><td>12%</td><td>6.12</td><td>6.0</td><td>73.4</td></tr>
+<tr><td>20%</td><td>3.80</td><td>3.6</td><td>76.0</td></tr></table>
+<p>At 8% the rule is nearly perfect: ln 2 ÷ ln 1.08 = 9.01 years, and 72/8 = 9. The number 72 is also convenient because it divides evenly by 2, 3, 4, 6, 8, 9, and 12, which makes mental arithmetic easy. That combination — accuracy near typical returns plus easy division — is why 72 won over 69.3.</p>
+<h2>How accurate is it?</h2>
+<ul><li><strong>Best range:</strong> about 4–12% a year, where the error is roughly 2% or less.</li>
+<li><strong>Low rates (1–3%):</strong> the rule slightly overestimates the time; 70 is a better numerator.</li>
+<li><strong>High rates (above ~15%):</strong> the rule underestimates; the effective numerator rises toward 76 at 20% and beyond.</li></ul>
+<h2>Caveats</h2>
+<ul><li>The rule assumes a <strong>steady</strong> return every year. Real investments fluctuate, and volatility lowers compound growth below the average return.</li>
+<li>It ignores <strong>taxes, fees, and inflation</strong> unless you first convert to a net, after-inflation (real) return.</li>
+<li>Doubling time is not a promise: a past or hoped-for return may not repeat.</li></ul>
+<h2>See also</h2>
+<p><a href="rule-40.html">The Rule of 40</a> — growth plus profit margin for SaaS companies<br>
+<a href="rule-72.md">Markdown</a> · <a href="../static_docs_test_hidden.html">Back to index</a></p>
+</main><footer class="footer">Copyright@Webbertech.com</footer></body></html>
