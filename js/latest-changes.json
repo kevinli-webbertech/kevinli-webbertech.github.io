@@ -1,5 +1,10 @@
 [
   {
+    "sha": "2da16c5f",
+    "date": "2026-12-25T20:26:00-05:00",
+    "message": "Add hidden static docs test pages extracted from localhost-static-doc"
+  },
+  {
     "sha": "576940c8",
     "date": "2026-12-25T15:16:00-05:00",
     "message": "Add Nebula YouTube subscribe link to notices page"
@@ -18,10 +23,5 @@
     "sha": "15fde186",
     "date": "2026-12-25T11:23:07-05:00",
     "message": "Publish Daily Headline News Dec 25 2026 to Daily News pod"
-  },
-  {
-    "sha": "51f0c93c",
-    "date": "2026-12-24T20:02:47-05:00",
-    "message": "Add Chinese titles to investment pods"
   }
 ]
