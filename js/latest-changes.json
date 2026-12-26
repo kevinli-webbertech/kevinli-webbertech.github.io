@@ -1,5 +1,10 @@
 [
   {
+    "sha": "25f19eaa",
+    "date": "2026-12-25T20:35:00-05:00",
+    "message": "Split Rule40_72 into Rule of 40 and Rule of 72 pages with proof"
+  },
+  {
     "sha": "c7187101",
     "date": "2026-12-25T20:32:00-05:00",
     "message": "Remove China A-Share allocations from hidden ETF tables test"
@@ -18,10 +23,5 @@
     "sha": "13f532a7",
     "date": "2026-12-25T14:41:18-05:00",
     "message": "Split hidden ETF tables test into separate files"
-  },
-  {
-    "sha": "b39b757a",
-    "date": "2026-12-25T12:07:30-05:00",
-    "message": "Add hidden ETF tables test page from pic_todo"
   }
 ]
