@@ -1,5 +1,10 @@
 [
   {
+    "sha": "d76d3aa9",
+    "date": "2026-12-26T21:05:00-05:00",
+    "message": "Backfill Chinese Daily News and Daily Market Report Dec 23-25 (中文 | English)"
+  },
+  {
     "sha": "e9db7d90",
     "date": "2026-12-26T20:41:00-05:00",
     "message": "Update subscribe prompt interval to 10 seconds"
@@ -18,10 +23,5 @@
     "sha": "f2b52470",
     "date": "2026-12-26T13:11:00-05:00",
     "message": "Publish 2026 broad-market ETF summary in YouTube Blog"
-  },
-  {
-    "sha": "25f19eaa",
-    "date": "2026-12-25T20:35:00-05:00",
-    "message": "Split Rule40_72 into Rule of 40 and Rule of 72 pages with proof"
   }
 ]
