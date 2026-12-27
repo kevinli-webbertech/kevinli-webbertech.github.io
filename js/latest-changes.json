@@ -1,5 +1,10 @@
 [
   {
+    "sha": "5bd7a005c74124b14562ee3983a6b0502b6da868",
+    "date": "2026-12-27",
+    "message": "Add Largest AUM asset managers and sovereign funds (中文 | English)"
+  },
+  {
     "sha": "6ef4b611",
     "date": "2026-12-26T23:02:00-05:00",
     "message": "Add simple pros and cons for Trump Account and 529 (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "e9db7d90",
     "date": "2026-12-26T20:41:00-05:00",
     "message": "Update subscribe prompt interval to 10 seconds"
-  },
-  {
-    "sha": "87bd5865",
-    "date": "2026-12-26T15:20:00-05:00",
-    "message": "Publish Trump Accounts guide in YouTube Blog (中文 | English)"
   }
 ]
