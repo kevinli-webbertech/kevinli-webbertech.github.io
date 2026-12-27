@@ -1,5 +1,10 @@
 [
   {
+    "sha": "7e4281980bcf79576424ee68665a6ec629f190e6",
+    "date": "2026-12-27",
+    "message": "Add date-time stamps under document titles and dates on investment entries"
+  },
+  {
     "sha": "251c85c12fc9baa7d1e47689415f75ab1d03960b",
     "date": "2026-12-27",
     "message": "Add U.S. stock exchanges NYSE Nasdaq index tickers (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "e0e0b204e690fcdb61cd15e35c62fdb98506b69f",
     "date": "2026-12-27",
     "message": "Add Index Performance tickers annual returns pullbacks (中文 | English)"
-  },
-  {
-    "sha": "5bd7a005c74124b14562ee3983a6b0502b6da868",
-    "date": "2026-12-27",
-    "message": "Add Largest AUM asset managers and sovereign funds (中文 | English)"
   }
 ]
