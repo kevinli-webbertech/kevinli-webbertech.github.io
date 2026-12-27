@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <script src="/js/ga4-analytics.js" defer></script>
-  <script src="/js/site-notice-banner.js?v=2" defer></script>
+  <script src="/js/site-notice-banner.js?v=3" defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Nebula Research — Investment</title>
@@ -51,12 +51,20 @@
             }
         }
 
-        /* Persistent floating button; stays visible while scrolling the page. */
+        /* Persistent floating button; stays visible while scrolling the page.
+           --site-notice-height is set by site-notice-banner.js while the
+           bottom notice/cookie banner is visible, so this button lifts
+           above that banner instead of being hidden behind it (banner
+           z-index 1000) or covering its text / "Got it" button. */
         .yt-subscribe-float {
             position: fixed;
-            right: 1rem;
-            bottom: 1rem;
+            right: max(1rem, env(safe-area-inset-right));
+            bottom: calc(1rem + env(safe-area-inset-bottom) + var(--site-notice-height, 0px));
             z-index: 500;
+            min-height: 44px;
+            max-width: calc(100vw - 2rem);
+            box-sizing: border-box;
+            transition: bottom .2s ease;
             display: inline-flex;
             align-items: center;
             gap: .4rem;
@@ -85,10 +93,15 @@
             flex: none;
         }
 
+        @media (prefers-reduced-motion: reduce) {
+            .yt-subscribe-float { transition: none; }
+        }
+
         @media (max-width: 30rem) {
             .yt-subscribe-float {
-                right: .5rem;
-                bottom: .5rem;
+                right: max(.5rem, env(safe-area-inset-right));
+                bottom: calc(.5rem + env(safe-area-inset-bottom) + var(--site-notice-height, 0px));
+                max-width: calc(100vw - 1rem);
                 padding: .55rem .9rem;
                 font-size: .85rem;
             }
@@ -185,13 +198,13 @@
                     <h2 id="company-analysis">Company Analysis | 公司分析</h2>
                     <ul>
                         <li>
-                            Q3 2026 Financial Comparison: Microsoft, Amazon, Meta, and Alphabet
+                            2026 年第三季度财务对比：微软、亚马逊、Meta 与 Alphabet | Q3 2026 Financial Comparison: Microsoft, Amazon, Meta, and Alphabet
                             (<a href="../blog/html/investment/q3_2026_financial_comparison_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/q3_2026_financial_comparison.html" hreflang="en">English</a>)
                             &middot; <time datetime="2026-12-19">December 19, 2026</time>
                         </li>
                         <li>
-                            Palantir, CrowdStrike, and Palo Alto Networks: Business and Financial Comparison
+                            Palantir、CrowdStrike 与 Palo Alto Networks：业务与财务对比 | Palantir, CrowdStrike, and Palo Alto Networks: Business and Financial Comparison
                             (<a href="../blog/html/investment/palantir_crowdstrike_palo_alto_comparison_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/palantir_crowdstrike_palo_alto_comparison.html" hreflang="en">English</a>)
                             &middot; <time datetime="2026-12-19">December 19, 2026</time>
@@ -202,52 +215,52 @@
                     <h2 id="company">Company | 公司</h2>
                     <ul>
                         <li>
-                            The Neocloud Industry
+                            新型云计算行业 | The Neocloud Industry
                             (<a href="../blog/html/investment/Neocloud_Industry_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/Neocloud_Industry_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            SpaceX and AI Computing Infrastructure
+                            SpaceX 与人工智能算力基础设施 | SpaceX and AI Computing Infrastructure
                             (<a href="../blog/html/investment/SpaceX_AI_Infrastructure_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/SpaceX_AI_Infrastructure_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Microsoft (MSFT): Business, Products and Financial Deep Dive
+                            微软（Microsoft，MSFT）：业务、产品与财务深度研究 | Microsoft (MSFT): Business, Products and Financial Deep Dive
                             (<a href="../blog/html/investment/Microsoft_Deep_Dive_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/Microsoft_Deep_Dive_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Amazon (AMZN): Business, Products and Financial Deep Dive
+                            亚马逊（Amazon，AMZN）：业务、产品与财务深度研究 | Amazon (AMZN): Business, Products and Financial Deep Dive
                             (<a href="../blog/html/investment/Amazon_Deep_Dive_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/Amazon_Deep_Dive_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Meta Platforms (META): Business, Products and Financial Deep Dive
+                            Meta Platforms（META）：业务、产品与财务深度研究 | Meta Platforms (META): Business, Products and Financial Deep Dive
                             (<a href="../blog/html/investment/Meta_Deep_Dive_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/Meta_Deep_Dive_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Alphabet (GOOGL): Business, Products and Financial Deep Dive
+                            Alphabet（谷歌母公司，GOOGL）：业务、产品与财务深度研究 | Alphabet (GOOGL): Business, Products and Financial Deep Dive
                             (<a href="../blog/html/investment/Alphabet_Deep_Dive_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/Alphabet_Deep_Dive_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Palantir Technologies (PLTR): Business, Products and Financial Deep Dive
+                            Palantir Technologies（PLTR）：业务、产品与财务深度研究 | Palantir Technologies (PLTR): Business, Products and Financial Deep Dive
                             (<a href="../blog/html/investment/Palantir_Deep_Dive_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/Palantir_Deep_Dive_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            CrowdStrike Holdings (CRWD): Business, Products and Financial Deep Dive
+                            CrowdStrike Holdings（CRWD）：业务、产品与财务深度研究 | CrowdStrike Holdings (CRWD): Business, Products and Financial Deep Dive
                             (<a href="../blog/html/investment/CrowdStrike_Deep_Dive_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/CrowdStrike_Deep_Dive_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Palo Alto Networks (PANW): Business, Products and Financial Deep Dive
+                            Palo Alto Networks（PANW）：业务、产品与财务深度研究 | Palo Alto Networks (PANW): Business, Products and Financial Deep Dive
                             (<a href="../blog/html/investment/PaloAltoNetworks_Deep_Dive_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/PaloAltoNetworks_Deep_Dive_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            CoreWeave (NASDAQ: CRWV)
+                            CoreWeave（纳斯达克股票代码 CRWV） | CoreWeave (NASDAQ: CRWV)
                             (<a href="../blog/html/investment/CoreWeave_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/CoreWeave_EN.html" hreflang="en">English</a>)
                         </li>
@@ -257,7 +270,7 @@
                     <h2 id="fin-products-analysis">FIN Products Analysis | 金融产品分析</h2>
                     <ul>
                         <li>
-                            QQQ, VGT, SPMO, XLK and XLC: ETF Comparison
+                            QQQ、VGT、SPMO、XLK 与 XLC：ETF 对比 | QQQ, VGT, SPMO, XLK and XLC: ETF Comparison
                             (<a href="../blog/html/investment/etf_comparison_qqq_vgt_spmo_xlk_xlc_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/etf_comparison_qqq_vgt_spmo_xlk_xlc_EN.html" hreflang="en">English</a>)
                             &middot; <time datetime="2026-12-21">December 21, 2026</time>
@@ -268,38 +281,38 @@
                     <h2 id="strategies">Strategies | 投资策略</h2>
                     <ul>
                         <li>
-                            How Much Do You Need to Save for 401(k) and Retirement?
+                            401(k) 与退休到底要存多少钱？ | How Much Do You Need to Save for 401(k) and Retirement?
                             (<a href="../blog/html/investment/retirement_savings_401k_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/retirement_savings_401k_EN.html" hreflang="en">English</a>)
                             &middot; <time datetime="2026-12-24">December 24, 2026</time>
                         </li>
                         <li>
-                            What Is FOMO (Fear of Missing Out)
+                            什么是 FOMO 情绪（错失恐惧） | What Is FOMO (Fear of Missing Out)
                             (<a href="../blog/html/investment/fomo_investing_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/fomo_investing_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Why Invest in ETFs
+                            为什么要投资 ETF | Why Invest in ETFs
                             (<a href="../blog/html/investment/why_invest_in_etfs_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/why_invest_in_etfs_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Why Choose an ETF Portfolio
+                            散户投资系列：为什么要选择 ETF 组合 | Why Choose an ETF Portfolio
                             (<a href="../blog/html/investment/why_choose_etf_portfolio_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/why_choose_etf_portfolio_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            What Buying Stocks Actually Means for Retail Investors
+                            散户买股票的本质是什么 | What Buying Stocks Actually Means for Retail Investors
                             (<a href="../blog/html/investment/essence_of_buying_stocks_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/essence_of_buying_stocks_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Financial Product Investment Risk
+                            金融产品投资风险 | Financial Product Investment Risk
                             (<a href="../blog/html/investment/financial_product_investment_risks_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/financial_product_investment_risks_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Why Patience Pays Off in Investing
+                            机会是等出来的：为什么耐心在投资中重要 | Why Patience Pays Off in Investing
                             (<a href="../blog/html/investment/patience_pays_off_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/patience_pays_off_EN.html" hreflang="en">English</a>)
                         </li>
@@ -309,12 +322,12 @@
                     <h2 id="fin-products">FIN Products | 金融产品</h2>
                     <ul>
                         <li>
-                            REITs and REIT ETF Research
+                            房地产投资信托基金（REITs）与 REIT ETF 研究 | REITs and REIT ETF Research
                             (<a href="../blog/html/investment/REITs_Research_Expanded.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/REITs_Research_Expanded_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Dividend &amp; Income ETFs (SCHD, SPHQ &amp; More)
+                            收益型 / 高股息 ETF（SCHD、SPHQ 等） | Dividend &amp; Income ETFs (SCHD, SPHQ &amp; More)
                             (<a href="../blog/html/investment/income_focused_etf.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/income_focused_etf_EN.html" hreflang="en">English</a>)
                         </li>
@@ -324,17 +337,17 @@
                     <h2 id="fin-basics">FIN Basics | 金融基础</h2>
                     <ul>
                         <li>
-                            Broad-Market ETFs
+                            宽基 ETF | Broad-Market ETFs
                             (<a href="../blog/html/investment/broad_market_etf_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/broad_market_etf_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Sector ETFs
+                            行业板块 ETF | Sector ETFs
                             (<a href="../blog/html/investment/sector_etf_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/sector_etf_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            What Is AUM (Assets Under Management)
+                            什么是 AUM（资产管理规模） | What Is AUM (Assets Under Management)
                             (<a href="../blog/html/investment/what_is_aum_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/what_is_aum_EN.html" hreflang="en">English</a>)
                         </li>
@@ -349,12 +362,12 @@
                             <a href="../blog/html/investment/index_performance_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Market Makers
+                            做市商 | Market Makers
                             (<a href="../blog/html/investment/market_makers_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/market_makers_EN.html" hreflang="en">English</a>)
                         </li>
                         <li>
-                            Brokerages and Broker-Dealers
+                            券商与经纪交易商 | Brokerages and Broker-Dealers
                             (<a href="../blog/html/investment/brokerages_broker_dealers_CN.html" lang="zh-Hans" hreflang="zh-Hans">中文</a> |
                             <a href="../blog/html/investment/brokerages_broker_dealers_EN.html" hreflang="en">English</a>)
                         </li>

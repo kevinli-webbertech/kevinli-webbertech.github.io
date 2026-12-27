@@ -22,6 +22,17 @@
     catch (_) { return false; }
   }
 
+  // Publish the banner height as a CSS variable and reserve matching
+  // space at the bottom of the page. Floating elements (e.g. the red
+  // YouTube Subscribe button on the Investment page) can then sit above
+  // the banner instead of being hidden behind it, and the footer is not
+  // obscured while the banner is up. Cleared on acknowledgement.
+  function syncBannerHeight(banner) {
+    var h = banner ? banner.offsetHeight : 0;
+    document.documentElement.style.setProperty('--site-notice-height', h + 'px');
+    document.body.style.paddingBottom = h ? h + 'px' : '';
+  }
+
   function showBanner() {
     if (hasAcknowledged() || document.getElementById('site-notice-banner')) return;
 
@@ -58,12 +69,17 @@
     button.addEventListener('click', function () {
       try { window.sessionStorage.setItem(ackKey, '1'); } catch (_) { /* storage may be disabled */ }
       document.body.removeAttribute(pendingAttr);
+      window.removeEventListener('resize', onResize);
       banner.remove();
+      syncBannerHeight(null);
       document.dispatchEvent(new Event('site-notice-acknowledged'));
     });
 
     banner.append(text, button);
     document.body.append(banner);
+    syncBannerHeight(banner);
+    var onResize = function () { syncBannerHeight(banner); };
+    window.addEventListener('resize', onResize);
   }
 
   if (!hasAcknowledged()) {
