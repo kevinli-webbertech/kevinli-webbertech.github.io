@@ -1,5 +1,10 @@
 [
   {
+    "sha": "251c85c12fc9baa7d1e47689415f75ab1d03960b",
+    "date": "2026-12-27",
+    "message": "Add U.S. stock exchanges NYSE Nasdaq index tickers (中文 | English)"
+  },
+  {
     "sha": "972e8cbfc3b45887619712bbb6e7a030a707ac25",
     "date": "2026-12-27",
     "message": "Add pullback frequency visualization to Index Performance (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "5bd7a005c74124b14562ee3983a6b0502b6da868",
     "date": "2026-12-27",
     "message": "Add Largest AUM asset managers and sovereign funds (中文 | English)"
-  },
-  {
-    "sha": "6ef4b611",
-    "date": "2026-12-26T23:02:00-05:00",
-    "message": "Add simple pros and cons for Trump Account and 529 (中文 | English)"
   }
 ]
