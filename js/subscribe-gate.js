@@ -2,7 +2,7 @@
   'use strict';
   var COOKIE = 'nebula_subscribed=true';
   var SUBSCRIBE_URL = 'https://www.youtube.com/@nebulamedia-u8b?sub_confirmation=1';
-  var PROMPT_INTERVAL_MS = 30000;
+  var PROMPT_INTERVAL_MS = 10000;
   var MAX_PROMPTS = 3;
   var promptsShown = 0;
   var pendingUrl = null;
