@@ -1,5 +1,10 @@
 [
   {
+    "sha": "8e60d3d5b5a50afd7ed4c5fdc28d851960afaa8c",
+    "date": "2026-12-27",
+    "message": "Add Chinese titles to investment pods and lift subscribe button above banner (中文 | English)"
+  },
+  {
     "sha": "e0e0b204e690fcdb61cd15e35c62fdb98506b69f",
     "date": "2026-12-27",
     "message": "Add Index Performance tickers annual returns pullbacks (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "232f9801",
     "date": "2026-12-26T21:09:00-05:00",
     "message": "Add 600k at 4% note to retirement savings article (中文 | English)"
-  },
-  {
-    "sha": "d76d3aa9",
-    "date": "2026-12-26T21:05:00-05:00",
-    "message": "Backfill Chinese Daily News and Daily Market Report Dec 23-25 (中文 | English)"
   }
 ]
