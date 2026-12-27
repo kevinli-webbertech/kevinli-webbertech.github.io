@@ -1,5 +1,10 @@
 [
   {
+    "sha": "972e8cbfc3b45887619712bbb6e7a030a707ac25",
+    "date": "2026-12-27",
+    "message": "Add pullback frequency visualization to Index Performance (中文 | English)"
+  },
+  {
     "sha": "8e60d3d5b5a50afd7ed4c5fdc28d851960afaa8c",
     "date": "2026-12-27",
     "message": "Add Chinese titles to investment pods and lift subscribe button above banner (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "6ef4b611",
     "date": "2026-12-26T23:02:00-05:00",
     "message": "Add simple pros and cons for Trump Account and 529 (中文 | English)"
-  },
-  {
-    "sha": "232f9801",
-    "date": "2026-12-26T21:09:00-05:00",
-    "message": "Add 600k at 4% note to retirement savings article (中文 | English)"
   }
 ]
