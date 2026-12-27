@@ -1,5 +1,10 @@
 [
   {
+    "sha": "6ef4b611",
+    "date": "2026-12-26T23:02:00-05:00",
+    "message": "Add simple pros and cons for Trump Account and 529 (中文 | English)"
+  },
+  {
     "sha": "232f9801",
     "date": "2026-12-26T21:09:00-05:00",
     "message": "Add 600k at 4% note to retirement savings article (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "87bd5865",
     "date": "2026-12-26T15:20:00-05:00",
     "message": "Publish Trump Accounts guide in YouTube Blog (中文 | English)"
-  },
-  {
-    "sha": "f97a4714",
-    "date": "2026-12-26T15:12:17-05:00",
-    "message": "Publish Chinese version of 2026 broad-market ETF summary (中文 | English)"
   }
 ]
