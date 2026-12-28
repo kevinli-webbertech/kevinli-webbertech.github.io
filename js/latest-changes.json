@@ -5,6 +5,11 @@
     "message": "Publish Daily Headline News 2026-12-28 (中文 | English)"
   },
   {
+    "sha": "31f4b6438730989bad2af186b9986c1e3ea47d3b",
+    "date": "2026-12-28",
+    "message": "Publish Daily Market Report 2026-12-28 (中文 | English)"
+  },
+  {
     "sha": "86d8eac94c1877092139f79c5b67a539b17d1025",
     "date": "2026-12-27",
     "message": "Add brokerage platforms of top 20 AUM firms doc (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "9e17e84f3b903a3230024ba7e36ea888e17272f7",
     "date": "2026-12-27",
     "message": "Check Q4 status for company analysis comparisons Dec 27 2026 (中文 | English)"
-  },
-  {
-    "sha": "7e4281980bcf79576424ee68665a6ec629f190e6",
-    "date": "2026-12-27",
-    "message": "Add date-time stamps under document titles and dates on investment entries"
   }
 ]
