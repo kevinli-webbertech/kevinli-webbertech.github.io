@@ -1,5 +1,10 @@
 [
   {
+    "sha": "8deaf1c3b424a8ce3527c7ebf1b0a83636304a33",
+    "date": "2026-12-28",
+    "message": "Add exchange names explained doc: Arca PHLX ISE BZX EDGX CBOE (中文 | English)"
+  },
+  {
     "sha": "97607df4ebecfe805477c83884bf76dda0ca485e",
     "date": "2026-12-28",
     "message": "Split index tickers (^GSPC) into separate doc (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "86d8eac94c1877092139f79c5b67a539b17d1025",
     "date": "2026-12-27",
     "message": "Add brokerage platforms of top 20 AUM firms doc (中文 | English)"
-  },
-  {
-    "sha": "641d50780a0712cee0db7994a179ba1d932c41bb",
-    "date": "2026-12-27",
-    "message": "Remove duplicate dates from Daily Market Report and Daily News entries"
   }
 ]
