@@ -1,5 +1,10 @@
 [
   {
+    "sha": "acaa3ca1bbbf4070881aa8fb7b8a426031853774",
+    "date": "2026-12-28",
+    "message": "Merge exchange names table into U.S. Stock Exchanges doc (中文 | English)"
+  },
+  {
     "sha": "8deaf1c3b424a8ce3527c7ebf1b0a83636304a33",
     "date": "2026-12-28",
     "message": "Add exchange names explained doc: Arca PHLX ISE BZX EDGX CBOE (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "31f4b6438730989bad2af186b9986c1e3ea47d3b",
     "date": "2026-12-28",
     "message": "Publish Daily Market Report 2026-12-28 (中文 | English)"
-  },
-  {
-    "sha": "86d8eac94c1877092139f79c5b67a539b17d1025",
-    "date": "2026-12-27",
-    "message": "Add brokerage platforms of top 20 AUM firms doc (中文 | English)"
   }
 ]
