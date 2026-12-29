@@ -1,5 +1,10 @@
 [
   {
+    "sha": "f56d678a03715e67a61fcb6d75ef445d17ccaffe",
+    "date": "2026-12-29",
+    "message": "Publish Daily Headline News 2026-12-29 (中文 | English)"
+  },
+  {
     "sha": "43478a960ae1dc93dc1a45f247a724a445e93954",
     "date": "2026-12-28",
     "message": "Add Price Gap candlestick article (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "8deaf1c3b424a8ce3527c7ebf1b0a83636304a33",
     "date": "2026-12-28",
     "message": "Add exchange names explained doc: Arca PHLX ISE BZX EDGX CBOE (中文 | English)"
-  },
-  {
-    "sha": "97607df4ebecfe805477c83884bf76dda0ca485e",
-    "date": "2026-12-28",
-    "message": "Split index tickers (^GSPC) into separate doc (中文 | English)"
   }
 ]
