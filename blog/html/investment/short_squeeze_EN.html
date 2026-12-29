@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head>
+<script src="/js/ga4-analytics.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轧空（Short Squeeze）：做空者被迫买回时，股价为什么暴涨 | Short Squeeze: Why a Stock Explodes When Short Sellers Are Forced to Buy Back</title><link rel="stylesheet" href="/css/unified.css">
+<link rel="alternate" hreflang="zh-Hans" href="short_squeeze_CN.html">
+<style>main{max-width:55rem;margin:2.5rem auto 3rem;padding:0 1.5rem}main p{margin:0 0 1em;line-height:1.6}main h1{margin:0 0 .6em}main h2{margin:1.6em 0 .5em}main li{line-height:1.6;margin:.3em 0}.table-scroll{overflow-x:auto}table{width:100%;min-width:40rem;border-collapse:collapse;font-size:.92em}th,td{padding:.45em .55em;border:1px solid #b9c7d5;text-align:left;vertical-align:top}th{background:#e9f2f9}.note{background:#fff7e0;border-left:4px solid #d9a400;padding:.8em 1em}.warn{background:#fdecec;border-left:4px solid #c0392b;padding:.8em 1em}.footer{text-align:center;font-weight:600;border-top:1px solid #ccc;max-width:55rem;margin:2rem auto;padding:1rem}</style></head><body><main>
+<p><a href="../../../html/investment.html">Investment</a> · <a href="short_squeeze_CN.html">中文</a> | <a href="short_squeeze_EN.html">English</a></p>
+<h1>轧空（Short Squeeze）：做空者被迫买回时，股价为什么暴涨 | Short Squeeze: Why a Stock Explodes When Short Sellers Are Forced to Buy Back</h1>
+<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">Created: Dec 28, 2026 · Updated: Dec 28, 2026, 11:10 PM EST</p>
+<p class="note"><strong>One-sentence version:</strong> a short squeeze happens when many investors have bet a stock will fall (they are "short"), the price rises instead, and they are forced to buy shares back to close their bets — that forced buying pushes the price up even faster, which forces the next group of short sellers to buy, and so on. The buyers are not buying because they love the company; they are buying because they <em>have to</em>.</p>
+
+<h2>1. First, what is short selling?</h2>
+<p>Normal investing is "buy low, sell high." Short selling reverses the order: <strong>sell first, buy back later</strong>, hoping the price falls in between.</p>
+<ol>
+<li><strong>Borrow</strong> shares from a broker (who lends shares held by other clients or institutions) and pay a borrow fee.</li>
+<li><strong>Sell</strong> the borrowed shares at today's price, say $20.</li>
+<li>Wait. If the price falls to $12, <strong>buy back</strong> ("cover") at $12 and return the shares. Profit: $8 per share, minus borrow fees and interest.</li>
+<li>If the price rises to $35 instead, you still must buy back and return the shares. Loss: $15 per share — and there is no ceiling, because a stock can rise far more than 100%, while it can only fall to zero.</li>
+</ol>
+<p>That asymmetry is the whole story: <strong>a long investor's maximum loss is 100%; a short seller's maximum loss is unlimited.</strong> Short positions are also held in margin accounts, so as the price rises, the broker demands more collateral (a margin call). If the short seller cannot post it, the broker buys the shares back for them — at whatever the market price is.</p>
+
+<h2>2. How a squeeze ignites, step by step</h2>
+<ol>
+<li><strong>A crowded short.</strong> Many investors short the same stock — often a struggling, heavily discussed company. Short interest (shares sold short) becomes a large fraction of the <em>float</em>, the shares actually available to trade.</li>
+<li><strong>A spark.</strong> Good news, a famous investor buying, a social-media wave, strong earnings, or simply a rising price forces the first short sellers to cover.</li>
+<li><strong>Forced buying meets thin supply.</strong> Covering means buying. If the float is small and few holders want to sell, each buy order lifts the price sharply.</li>
+<li><strong>The feedback loop.</strong> A higher price means bigger losses and margin calls for the remaining shorts, who must also buy — lifting the price again. Options can add fuel: when traders buy call options, market makers hedge by buying the stock ("gamma squeeze" effect), adding more demand.</li>
+<li><strong>Exhaustion.</strong> Once most shorts have covered, the forced buying disappears. The price often falls back hard, because the squeeze price reflected panic, not the company's value. Companies sometimes sell new shares into the spike, which increases supply and speeds the collapse.</li>
+</ol>
+
+<h2>3. A worked example with round numbers</h2>
+<p>Suppose a stock has a float of 10 million shares and 8 million shares sold short — short interest is 80% of float, extremely crowded. The price is $20.</p>
+<ul>
+<li>A fund shorted 100,000 shares at $20, receiving $2,000,000. It expects the price to fall to $10.</li>
+<li>Unexpected good news sends the stock to $30. The fund's unrealized loss is now ($30 − $20) × 100,000 = <strong>$1,000,000</strong>. Its broker demands more margin.</li>
+<li>The fund covers: it must buy 100,000 shares. Along with other covering shorts, that buying pushes the price to $45.</li>
+<li>Another short who entered at $25 now faces a $20-per-share loss and gets a margin call too. Their covering pushes the price to $70.</li>
+<li>At $70, the original fund — if it had waited — would owe ($70 − $20) × 100,000 = <strong>$5,000,000</strong> to close a trade that could only ever make $2,000,000 (if the stock went to zero). That is why shorts rush for the exit early, and why their rushing is the squeeze.</li>
+</ul>
+<p>Note the key ratio: 8 million shares short against a 10-million float means covering everyone requires buying back 80% of all tradable shares. If average daily volume is 1 million shares, that is roughly <strong>8 days to cover</strong> even if every trade were a short covering — which is why "days to cover" is watched so closely.</p>
+
+<h2>4. The ingredients to look at</h2>
+<div class="table-scroll"><table><thead><tr><th>Signal</th><th>What it means</th><th>Why it matters in a squeeze</th></tr></thead><tbody>
+<tr><td>Short interest % of float</td><td>Shares sold short ÷ tradable shares. Above ~20% is high; above 50% is extreme.</td><td>More shorts = more forced buyers waiting.</td></tr>
+<tr><td>Days to cover (short interest ratio)</td><td>Shares short ÷ average daily volume.</td><td>High values mean covering takes many days of buying pressure.</td></tr>
+<tr><td>Float size</td><td>Shares available to trade, excluding insiders' locked holdings.</td><td>A small float means each buy order moves the price more.</td></tr>
+<tr><td>Borrow fee &amp; utilization</td><td>Annualized cost to borrow shares; how much of the lendable supply is already lent.</td><td>A rising fee (sometimes 50–100%+ annualized) signals scarcity and pain for shorts.</td></tr>
+<tr><td>Catalyst</td><td>Earnings surprise, contract, activist/board change, index inclusion, viral attention.</td><td>The spark that starts covering; without one, crowded shorts can stay crowded for years.</td></tr>
+<tr><td>Call option activity</td><td>Heavy buying of upside calls.</td><td>Market-maker hedging adds stock buying on top of covering.</td></tr>
+</tbody></table></div>
+<p>One data caveat: official U.S. short interest is published only twice a month by FINRA/exchanges, with a lag of about a week. By the time a figure is public, the real position may have changed a lot. Borrow-fee data from brokers is more current but is an estimate, not an official count.</p>
+
+<h2>5. Famous examples</h2>
+<ul>
+<li><strong>GameStop (GME), January 2021.</strong> The textbook modern squeeze. Short interest was reported above 100% of the float (possible because the same share can be lent, sold, and re-lent). Retail buying coordinated on social media plus call-option hedging drove the stock from around $20 at the start of January to an intraday peak near $483 on January 28, 2021 (pre-split prices). Several hedge funds lost billions; some brokers temporarily restricted buying, which became a major regulatory controversy. The stock later fell back most of the way, though it remained well above its pre-squeeze level for a long time.</li>
+<li><strong>Volkswagen, October 2008.</strong> Porsche quietly accumulated a large stake and options position; when it disclosed control of roughly three-quarters of VW, the remaining free float was smaller than the shares sold short. Shorts scrambled to cover and VW briefly became the world's most valuable company by market cap, with the price roughly quadrupling in days.</li>
+<li><strong>AMC and other "meme stocks," 2021.</strong> Similar dynamics on a smaller scale: high short interest, small effective float, social-media coordination, and repeated waves of covering followed by sharp reversals.</li>
+</ul>
+<p>Figures above are approximate and for illustration; exact intraday prices depend on the data source and later stock splits.</p>
+
+<h2>6. Risks — for short sellers</h2>
+<ul>
+<li><strong>Unlimited loss.</strong> A stock you short at $20 can go to $200. Position size must assume that, not the "fair value" you calculated.</li>
+<li><strong>Margin calls and forced buy-ins.</strong> Your broker can close your position at the worst moment if collateral runs short, or if the share lender recalls the stock.</li>
+<li><strong>Borrow costs.</strong> Fees can spike to 50–100%+ annualized during a squeeze, so even standing still is expensive. You also owe any dividends paid while you are short.</li>
+<li><strong>Being right but too early.</strong> A weak company can squeeze violently on the way to eventually failing. Timing and crowding matter as much as the thesis.</li>
+</ul>
+
+<h2>7. Risks — for people chasing the squeeze</h2>
+<ul>
+<li><strong>You are buying panic, not value.</strong> The peak price is set by forced buyers. When they finish, demand can vanish in hours; drops of 50–80% from the peak are common in past episodes.</li>
+<li><strong>Trading halts and restrictions.</strong> Exchanges halt stocks that move too fast, and brokers have restricted purchases in extreme cases. You may not be able to exit when you want.</li>
+<li><strong>Dilution.</strong> Companies often issue new shares into a spike. That is rational for the company — and it increases supply exactly when squeeze buyers are most exposed.</li>
+<li><strong>Options traps.</strong> Call options during a squeeze carry extreme implied volatility. Even if the stock rises, "IV crush" after the event can make the calls lose money.</li>
+<li><strong>Most crowded shorts never squeeze.</strong> High short interest usually exists because the business is genuinely troubled. Buying every heavily shorted stock is buying a basket of weak companies.</li>
+</ul>
+
+<h2>8. Squeeze vs. ordinary rally — how to tell</h2>
+<ul>
+<li><strong>Speed and volume:</strong> a squeeze moves in hours/days on enormous volume relative to float; a fundamental re-rating usually builds over weeks.</li>
+<li><strong>News vs. price:</strong> if the price doubles on minor news, positioning (covering) is likely doing the work, not new information about profits.</li>
+<li><strong>Borrow fee spike + falling short interest afterwards</strong> confirms covering was the fuel.</li>
+<li><strong>Aftermath:</strong> squeeze peaks tend to reverse sharply once covering ends; earnings-driven rallies tend to hold more of their gains.</li>
+</ul>
+
+<h2>9. Plain-language summary</h2>
+<ul>
+<li>Short sellers borrow shares, sell them, and must buy them back later. Their loss is unlimited if the price rises.</li>
+<li>A squeeze is a chain reaction: rising price → margin calls → forced buy-backs → higher price → more forced buy-backs.</li>
+<li>The setup needs a crowded short (high short interest % of a small float), expensive/scarce borrow, and a catalyst.</li>
+<li>GameStop in January 2021 and Volkswagen in 2008 are the classic examples; both reversed hard after covering ended.</li>
+<li>Chasing a squeeze means buying at panic prices with halt, dilution, and collapse risk. Shorting into one risks unlimited loss. For most long-term investors, a squeeze is something to understand and watch — not a strategy.</li>
+</ul>
+<p>See also <a href="index_tickers_EN.html">Index Tickers (^GSPC etc.) Are Not Tradable: Buy the ETF</a> and <a href="us_stock_exchanges_EN.html">U.S. Stock Exchanges: NYSE &amp; Nasdaq</a>. Educational only, not investment advice.</p>
+
+</main><footer class="footer">Copyright@Webbertech.com</footer></body></html>
