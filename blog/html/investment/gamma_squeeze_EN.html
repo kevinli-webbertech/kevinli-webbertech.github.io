@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script src="/js/ga4-analytics.js" defer></script>
+  <script src="/js/site-notice-banner.js?v=2" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>伽马挤压 | Gamma Squeeze: When Options Dealers' Hedging Pushes a Stock Higher</title>
+  <link rel="alternate" hreflang="zh-Hans" href="gamma_squeeze.html">
+  <style>
+    body { margin: 0; color: #1c2733; font: 16px/1.55 system-ui, "Microsoft YaHei", sans-serif; }
+    a { color: #174f85; }
+    .breadcrumb { padding-bottom: .75rem; border-bottom: 1px solid #d8e0e8; }
+    .language-link { margin-inline-start: .8em; }
+    h1, h2 { line-height: 1.25; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    img, table { max-width: 100%; }
+    table { width: 100%; min-width: 0; border-collapse: collapse; font-size: .9em; }
+    .table-scroll { overflow-x: auto; max-width: 100%; margin: 0 0 1.25rem; }
+    @media (min-width: 64rem) { .table-scroll { overflow-x: hidden; } }
+    th, td { padding: .45em .6em; border: 1px solid #b9c7d5; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+    th { background: #e9f2f9; }
+    main { max-width: min(72rem, 97vw); margin: 2.5rem auto 3rem; padding: 0 1rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .takeaway { background: #eef6ee; border: 1px solid #b9d3b9; border-radius: .5rem; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } table { font-size: .8em; } }
+    @page { size: letter; margin: 0.55in; }
+    @media print { .breadcrumb { display: none; } .table-scroll { overflow: visible; } table { min-width: 0; } .footer { border-top: none; margin-top: 1rem; } }
+  </style>
+<link rel="stylesheet" href="/css/unified.css"></head>
+<body>
+<main>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/html/investment.html">Investment</a> &rsaquo; FIN Basics
+      <a class="language-link" href="gamma_squeeze.html">中文</a>
+    </nav>
+<h1>伽马挤压 | Gamma Squeeze: When Options Dealers' Hedging Pushes a Stock Higher</h1>
+<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">Created: Dec 29, 2026 · Updated: Dec 29, 2026, 1:35 PM EST</p>
+
+<p>A <strong>gamma squeeze</strong> is a feedback loop from the options market. When many traders buy call options — bets that a stock will rise — the dealers who sold those calls often hedge by buying the stock itself. If the stock rises, the hedge has to grow, so dealers buy more shares, which can push the price up further, which forces still more buying. Nobody in this loop necessarily thinks the company became more valuable. The buying is mechanical: it is plumbing, not opinion.</p>
+<p>Related reading: <a href="short_squeeze_EN.html">Short Squeeze</a> · <a href="buy_rumor_sell_news_EN.html">Buy the Rumor, Sell the News</a> · <a href="market_traps_EN.html">Market Traps</a> · <a href="pump_and_dump_EN.html">Pump and Dump</a> · <a href="calendar_effects_EN.html">Calendar Effects</a> · <a href="mechanical_effects_EN.html">Mechanical Effects</a> · <a href="risk_on_risk_off_EN.html">Risk On, Risk Off</a> · <a href="breakout_EN.html">Breakout</a></p>
+
+<div class="takeaway">
+<h2 style="margin-top:0">Takeaway</h2>
+<ul>
+<li><strong>Delta</strong> = how much an option behaves like shares. <strong>Gamma</strong> = how fast that share-like behavior changes as the price moves.</li>
+<li>A dealer who sold calls is hurt when the stock rises, so the dealer buys shares to stay neutral — and must buy <em>more</em> as the price climbs toward and past the strike price.</li>
+<li>The loop is strongest with <strong>short-dated, near-the-money calls</strong>, a <strong>small float</strong>, and heavy one-sided call buying.</li>
+<li>It ends abruptly: when options expire, are sold, or the price stalls, the forced buying stops and can reverse into forced selling.</li>
+<li>Chasing a squeeze late is one of the most reliable ways to buy the top. The mechanism explains the move; it does not make the price fair.</li>
+</ul>
+</div>
+
+<h2>Delta and gamma in plain words</h2>
+<p>A call option gives its buyer the right to buy 100 shares at a set price (the strike) before a set date. Think of <strong>delta</strong> as a dimmer switch between 0 and 1. A call far below the current price (deep in the money) has delta near 1: it moves almost dollar-for-dollar with 100 shares. A call far above the current price has delta near 0: it barely reacts. A call right at the current price has delta near 0.5: it behaves like about 50 shares.</p>
+<p><strong>Gamma</strong> is how fast the dimmer turns. Near the strike price, especially when expiration is only days away, a small price move swings delta a lot — the dimmer snaps from dim to bright. Far from the strike, or with months to expiration, delta changes slowly. Gamma is therefore highest for short-dated options near the money, which is exactly the kind of cheap, lottery-ticket call that excited crowds like to buy.</p>
+
+<h2>Why dealers buy stock when you buy calls</h2>
+<p>Options dealers (market makers) generally do not want to bet on direction. They earn the bid-ask spread and try to stay <em>delta-neutral</em> — indifferent to small price moves. So when a customer buys a call, the dealer who sold it is now exposed: if the stock rises, the call the dealer must honor becomes more valuable and the dealer loses. To cancel that exposure, the dealer buys shares equal to the call's delta. If the stock then rises, the call's delta grows (that is gamma at work), the old hedge is too small, and the dealer buys more shares. If the stock falls, the dealer sells some hedge shares. Dealers, in effect, are programmed to buy high and sell low — not from foolishness, but because hedging a short option position requires it.</p>
+<p>One dealer hedging is a drop in the ocean. The squeeze appears when <em>many</em> customers buy calls at nearby strikes at the same time, the float (shares freely available to trade) is small, and each round of dealer buying visibly lifts the price, triggering the next round.</p>
+
+<h2>Worked example: watching the hedge grow</h2>
+<p>Suppose a stock trades at $50 and customers buy 10,000 call contracts with a $55 strike expiring this Friday. Each contract covers 100 shares, so the calls reference 1,000,000 shares. Watch the dealer's hedge as the price rises (deltas are illustrative):</p>
+<div class="table-scroll"><table>
+<tr><th>Stock price</th><th>Call delta</th><th>Shares dealer must hold (delta × 1,000,000)</th><th>Extra shares to buy</th></tr>
+<tr><td>$50</td><td>0.20</td><td>200,000</td><td>— (initial hedge)</td></tr>
+<tr><td>$53</td><td>0.35</td><td>350,000</td><td>150,000</td></tr>
+<tr><td>$55 (at the strike)</td><td>0.50</td><td>500,000</td><td>150,000</td></tr>
+<tr><td>$58</td><td>0.70</td><td>700,000</td><td>200,000</td></tr>
+<tr><td>$62</td><td>0.85</td><td>850,000</td><td>150,000</td></tr>
+</table></div>
+<p>From $50 to $62 the dealer bought 650,000 shares — not because the business improved, but because arithmetic demanded it. If the stock's float is only, say, 20 million shares and normal daily volume is 1 million, that hedging demand alone is a large fraction of a day's trading, concentrated on the buy side. Other traders see the price rising, buy more calls at higher strikes ($60, $65, $70), and a second wave of hedging begins. That is the squeeze.</p>
+<p>Now run the film backward. Friday expiration arrives, or the price stalls and call buyers take profits and sell their calls back. The dealer's exposure shrinks, so the hedge shares are sold. The same machine that bought on the way up now sells on the way down, which is why squeeze tops often collapse faster than they rose.</p>
+
+<h2>Gamma squeeze vs. short squeeze</h2>
+<p>The two are cousins and often occur together, but the forced buyer is different. See also our companion piece, <a href="short_squeeze_EN.html">Short Squeeze</a>.</p>
+<div class="table-scroll"><table>
+<tr><th>Feature</th><th>Gamma squeeze</th><th>Short squeeze</th></tr>
+<tr><td>Who is forced to buy?</td><td>Options dealers hedging calls they sold</td><td>Short sellers buying back shares they borrowed and sold</td></tr>
+<tr><td>Trigger</td><td>Heavy call buying, price rising through popular strikes</td><td>Price rising against crowded short positions; margin calls</td></tr>
+<tr><td>Key fuel gauge</td><td>Call open interest vs. float; short-dated near-the-money strikes</td><td>Short interest as % of float; borrow cost and availability</td></tr>
+<tr><td>Speed</td><td>Can ignite intraday; tied to expiration dates</td><td>Days to weeks, as shorts capitulate</td></tr>
+<tr><td>How it ends</td><td>Options expire or are closed; hedge shares are sold</td><td>Shorts finish covering; the extra demand disappears</td></tr>
+<tr><td>Downside mirror</td><td>Dealers selling hedge shares as price falls can accelerate a drop</td><td>Long squeeze / crowded longs exiting</td></tr>
+</table></div>
+
+<h2>The famous case: GameStop, January 2021 — with an honest caveat</h2>
+<p>GameStop (GME) is the episode that taught the public the phrase "gamma squeeze." The stock closed at $19.95 on January 12, 2021, then $147.98 on January 26 and $347.51 on January 27, touching $483 intraday on January 28 (pre-split prices). Short interest had reached about 123% of the float — more shares sold short than freely available — and retail traders, many coordinating on Reddit's WallStreetBets, bought shares and short-dated call options in enormous size. On January 28 several brokers restricted buying after clearinghouse deposit demands spiked, and the stock fell violently, closing that day at $193.60 and around $90 by February 2.</p>
+<p>Here is the part often left out: the U.S. Securities and Exchange Commission's staff report on the episode (October 2021) said it found <strong>no evidence of a gamma squeeze</strong> in its data — market makers were, on net, buying rather than writing calls, and much of the options volume growth was put buying. The staff credited sustained positive sentiment and buying by individual investors, with short covering a small fraction of volume. Other researchers dispute the sample and methods. The fair lesson for a beginner is twofold: the gamma mechanism is real arithmetic, but attaching it to any particular spike after the fact is guesswork. A vertical chart proves forced or frenzied buying happened; it does not prove which machine did it.</p>
+
+<h2>How to recognize a possible gamma squeeze</h2>
+<ul>
+<li><strong>Price accelerating through round-number strikes</strong> ($50, $55, $60…) with no matching company news.</li>
+<li><strong>Exploding short-dated call volume and open interest</strong> relative to the float — check the options chain before believing a story.</li>
+<li><strong>Implied volatility at extreme levels:</strong> options are priced as if huge moves are certain, so calls are very expensive.</li>
+<li><strong>Small float, low liquidity:</strong> modest share buying moves the price a lot.</li>
+<li><strong>Social-media heat:</strong> the setup usually needs a crowd buying the same lottery tickets at once.</li>
+</ul>
+
+<h2>What not to do</h2>
+<ul>
+<li><strong>Do not chase with market orders</strong> in a vertical move; spreads widen and fills can be far from the quote you saw.</li>
+<li><strong>Do not buy the expensive short-dated calls</strong> that fuel the loop late in the move. You pay peak implied volatility; even if the stock rises a little, the option can lose value as volatility collapses and time runs out.</li>
+<li><strong>Do not short into it casually</strong> either. A squeeze can go far beyond any valuation anchor, and short losses are theoretically unlimited. Being right about value and wrong about timing can still wipe out an account.</li>
+<li><strong>Do not use money you cannot afford to lose,</strong> and do not size a position as if the exit will be orderly. Halts and broker restrictions have happened before.</li>
+</ul>
+
+<h2>Risks and cautions</h2>
+<ul>
+<li>Squeeze prices reflect hedging flows, not business value; when the flow stops, price can retrace most of the move in days.</li>
+<li>Options near expiration can go to zero quickly; most short-dated out-of-the-money calls expire worthless.</li>
+<li>Dealer positioning data is estimated, not published in real time. Anyone claiming certainty about "gamma levels" is modeling, not reporting.</li>
+<li>Related traps: see <a href="pump_and_dump_EN.html">Pump and Dump</a> and <a href="market_traps_EN.html">Market Traps</a> — some squeezes are promoted by people planning to sell to latecomers.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.sec.gov/files/2021-10-14-GameStop-Report.pdf">SEC Staff Report on Equity and Options Market Structure Conditions in Early 2021 (GameStop report)</a></li>
+<li><a href="https://www.investor.gov/introduction-investing/investing-basics/investment-products/options">SEC Investor.gov: Options</a></li>
+<li><a href="https://www.optionseducation.org/optionsoverview/options-pricing/greeks">Options Industry Council: The Greeks</a></li>
+</ul>
+<p><em>Educational information only, not investment advice. Examples are hypothetical and do not guarantee future results.</em></p>
+
+</main>
+<footer class="footer">Copyright@Webbertech.com</footer>
+</body>
+</html>

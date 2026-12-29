@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <script src="/js/ga4-analytics.js" defer></script>
+  <script src="/js/site-notice-banner.js?v=2" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>伽马挤压 | Gamma Squeeze: When Options Dealers' Hedging Pushes a Stock Higher</title>
+  <link rel="alternate" hreflang="en" href="gamma_squeeze_EN.html">
+  <style>
+    body { margin: 0; color: #1c2733; font: 16px/1.55 system-ui, "Microsoft YaHei", sans-serif; }
+    a { color: #174f85; }
+    .breadcrumb { padding-bottom: .75rem; border-bottom: 1px solid #d8e0e8; }
+    .language-link { margin-inline-start: .8em; }
+    h1, h2 { line-height: 1.25; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    img, table { max-width: 100%; }
+    table { width: 100%; min-width: 0; border-collapse: collapse; font-size: .9em; }
+    .table-scroll { overflow-x: auto; max-width: 100%; margin: 0 0 1.25rem; }
+    @media (min-width: 64rem) { .table-scroll { overflow-x: hidden; } }
+    th, td { padding: .45em .6em; border: 1px solid #b9c7d5; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+    th { background: #e9f2f9; }
+    main { max-width: min(72rem, 97vw); margin: 2.5rem auto 3rem; padding: 0 1rem; }
+    main p { margin: 0 0 1em; }
+    main h1 { margin: 0 0 .6em; }
+    main h2 { margin-top: 1.8em; margin-bottom: .5em; }
+    main h3 { margin-top: 1.4em; margin-bottom: .4em; }
+    .takeaway { background: #eef6ee; border: 1px solid #b9d3b9; border-radius: .5rem; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
+    @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } table { font-size: .8em; } }
+    @page { size: letter; margin: 0.55in; }
+    @media print { .breadcrumb { display: none; } .table-scroll { overflow: visible; } table { min-width: 0; } .footer { border-top: none; margin-top: 1rem; } }
+  </style>
+<link rel="stylesheet" href="/css/unified.css"></head>
+<body>
+<main>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/html/investment.html">Investment</a> &rsaquo; FIN Basics
+      <a class="language-link" href="gamma_squeeze_EN.html">English</a>
+    </nav>
+<h1>伽马挤压 | Gamma Squeeze: When Options Dealers' Hedging Pushes a Stock Higher</h1>
+<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">创建时间：2026年12月29日 · 更新时间：2026年12月29日 下午1:35 EST</p>
+
+<p><strong>伽马挤压（Gamma Squeeze）</strong>是期权市场引发的一种正反馈循环。当很多交易者买入看涨期权（call，押注股价上涨）时，卖出这些期权的做市商（dealer）通常会买入股票本身来对冲。如果股价上涨，对冲规模必须变大，做市商就买更多股票，这可能把股价推得更高，进而迫使他们再买更多。这个循环里没有人一定认为公司变得更值钱了。买入是机械性的：是“管道”在运转，不是观点在表达。</p>
+<p>相关阅读：<a href="short_squeeze_CN.html">轧空（Short Squeeze）</a> · <a href="buy_rumor_sell_news.html">买预期，卖事实</a> · <a href="market_traps.html">市场陷阱</a> · <a href="pump_and_dump.html">拉高出货</a> · <a href="calendar_effects.html">日历效应</a> · <a href="mechanical_effects.html">机械性效应</a> · <a href="risk_on_risk_off.html">风险偏好开关</a> · <a href="breakout.html">突破</a></p>
+
+<div class="takeaway">
+<h2 style="margin-top:0">要点</h2>
+<ul>
+<li><strong>Delta（德尔塔）</strong>= 期权有多像股票。<strong>Gamma（伽马）</strong>= 股价变动时，这种“像股票的程度”变化有多快。</li>
+<li>卖出看涨期权的做市商在股价上涨时受损，所以买入股票保持中性——而且股价越涨向、涨过行权价，就必须买得<em>越多</em>。</li>
+<li>循环在<strong>短期、平值附近的看涨期权</strong>、<strong>流通盘小</strong>、单边大量买 call 时最强。</li>
+<li>它结束得很突然：期权到期、被卖出或股价停滞时，被迫买入停止，甚至反转为被迫卖出。</li>
+<li>晚追挤压是买在最高点的最可靠方法之一。这个机制能解释走势，但不代表价格合理。</li>
+</ul>
+</div>
+
+<h2>用大白话讲 Delta 和 Gamma</h2>
+<p>一张看涨期权赋予买方在到期日前以约定价格（行权价）买入 100 股股票的权利。把 <strong>Delta</strong> 想成 0 到 1 之间的调光开关。行权价远低于现价的 call（深度实值）Delta 接近 1：几乎和 100 股股票同涨同跌。行权价远高于现价的 call Delta 接近 0：几乎没反应。行权价正好在现价附近的 call Delta 约为 0.5：表现得像约 50 股。</p>
+<p><strong>Gamma</strong> 是这个开关转得有多快。在行权价附近、尤其到期只剩几天时，股价小幅变动就会让 Delta 大幅摆动——开关从暗一下跳到亮。远离行权价、或离到期还有几个月时，Delta 变化缓慢。所以 Gamma 最高的是短期、平值附近的期权，而这恰恰是兴奋的人群最爱买的那种便宜“彩票”call。</p>
+
+<h2>为什么你买 call，做市商就买股票</h2>
+<p>期权做市商一般不想押方向。他们赚买卖价差，并努力保持 <em>Delta 中性</em>——对小幅价格变动无所谓。所以客户买入 call 时，卖出它的做市商就暴露了风险：股价一涨，他必须兑现的 call 就更值钱，他就亏钱。为了抵消这种暴露，做市商买入与 call 的 Delta 相当的股票。如果股价继续涨，call 的 Delta 变大（这就是 Gamma 在起作用），旧对冲不够了，做市商再买更多。如果股价跌，做市商卖掉一部分对冲股。实际上做市商被“编程”为追高杀跌——不是愚蠢，而是对冲卖出的期权仓位就必须这样做。</p>
+<p>一家做市商对冲只是沧海一粟。挤压出现在<em>许多</em>客户同时买入相近行权价的 call、流通盘（可自由交易的股份）很小、且每一轮做市商买入都明显抬高股价、触发下一轮的时候。</p>
+
+<h2>算例：看着对冲规模长大</h2>
+<p>假设某股现价 50 美元，客户买入 10,000 张本周五到期的 55 美元行权价 call。每张对应 100 股，合计对应 1,000,000 股。看股价上涨时做市商的对冲如何变化（Delta 为示意值）：</p>
+<div class="table-scroll"><table>
+<tr><th>股价</th><th>Call 的 Delta</th><th>做市商须持股数（Delta × 1,000,000）</th><th>需再买入</th></tr>
+<tr><td>50 美元</td><td>0.20</td><td>200,000 股</td><td>—（初始对冲）</td></tr>
+<tr><td>53 美元</td><td>0.35</td><td>350,000 股</td><td>150,000 股</td></tr>
+<tr><td>55 美元（行权价）</td><td>0.50</td><td>500,000 股</td><td>150,000 股</td></tr>
+<tr><td>58 美元</td><td>0.70</td><td>700,000 股</td><td>200,000 股</td></tr>
+<tr><td>62 美元</td><td>0.85</td><td>850,000 股</td><td>150,000 股</td></tr>
+</table></div>
+<p>从 50 美元涨到 62 美元，做市商共买入 650,000 股——不是因为公司业务变好了，而是算术要求如此。如果该股流通盘只有 2,000 万股、日均成交量 100 万股，仅这份对冲需求就占了单日成交的很大一块，而且全在买方。其他交易者看到股价上涨，再买入更高行权价（60、65、70 美元）的 call，第二波对冲随之开始。这就是挤压。</p>
+<p>现在把电影倒放。周五到期来临，或股价停滞、call 买家获利了结把期权卖回。做市商的暴露缩小，于是卖出对冲股。同一台机器上涨时买入、下跌时卖出，这就是为什么挤压的顶部往往崩得比涨得还快。</p>
+
+<h2>伽马挤压 vs. 轧空</h2>
+<p>两者是“表亲”，常同时发生，但被迫买入的人不同。另见姊妹篇 <a href="short_squeeze_CN.html">轧空（Short Squeeze）</a>。</p>
+<div class="table-scroll"><table>
+<tr><th>特征</th><th>伽马挤压</th><th>轧空（Short Squeeze）</th></tr>
+<tr><td>谁被迫买入？</td><td>对冲已卖出 call 的期权做市商</td><td>买回借来卖出股票的做空者</td></tr>
+<tr><td>触发因素</td><td>大量买 call，股价涨过热门行权价</td><td>股价上涨顶着拥挤的空头仓位；追加保证金</td></tr>
+<tr><td>关键“油量表”</td><td>Call 未平仓量 vs. 流通盘；短期平值行权价</td><td>做空股数占流通盘比例；借券成本与供给</td></tr>
+<tr><td>速度</td><td>可在日内点燃；与到期日绑定</td><td>数天到数周，空头逐步投降</td></tr>
+<tr><td>如何结束</td><td>期权到期或平仓；对冲股被卖出</td><td>空头回补完毕；额外需求消失</td></tr>
+<tr><td>下跌镜像</td><td>股价跌时做市商卖对冲股，可加速下跌</td><td>多头挤压／拥挤多头出逃</td></tr>
+</table></div>
+
+<h2>著名案例：2021 年 1 月的 GameStop——附一个诚实的提醒</h2>
+<p>GameStop（GME）是让公众学会“伽马挤压”这个词的事件。该股 2021 年 1 月 12 日收于 19.95 美元，1 月 26 日收于 147.98 美元，1 月 27 日收于 347.51 美元，1 月 28 日盘中触及 483 美元（拆股前价格）。做空股数一度达到流通盘的约 123%——被做空的股份比可自由交易的还多——散户交易者（许多在 Reddit 的 WallStreetBets 论坛聚集）以巨大规模买入股票和短期 call。1 月 28 日，多家券商在清算所保证金要求飙升后限制买入，股价暴跌，当天收于 193.60 美元，2 月 2 日已在 90 美元左右。</p>
+<p>常被略去的部分是：美国证券交易委员会（SEC）关于该事件的员工报告（2021 年 10 月）称，其数据中<strong>没有发现伽马挤压的证据</strong>——做市商净额上是在买入而非卖出 call，期权成交量增长很大一部分来自买入看跌期权。SEC 员工认为持续的积极情绪和个人投资者买入是主因，空头回补只占成交量一小部分。其他研究者质疑其样本和方法。对初学者的公平启示有两条：伽马机制是真实的算术，但事后把它安到任何一次暴涨上都是猜测。垂直的 K 线证明发生过被迫或狂热的买入；它不能证明是哪台机器干的。</p>
+
+<h2>如何识别可能的伽马挤压</h2>
+<ul>
+<li><strong>股价加速涨过整数行权价</strong>（50、55、60 美元……），却没有相应的公司新闻。</li>
+<li><strong>短期 call 成交量和未平仓量相对流通盘爆炸式增长</strong>——相信故事之前先看期权链。</li>
+<li><strong>隐含波动率处于极端水平：</strong>期权定价仿佛大涨大跌已成定局，call 非常贵。</li>
+<li><strong>流通盘小、流动性低：</strong>不多的买股就能大幅推高价格。</li>
+<li><strong>社交媒体热度：</strong>这种局面通常需要一群人同时买同一种“彩票”。</li>
+</ul>
+
+<h2>不要做的事</h2>
+<ul>
+<li><strong>不要在垂直拉升中用市价单追涨</strong>；价差会扩大，成交价可能远离你看到的报价。</li>
+<li><strong>不要在走势晚期买入那些昂贵的短期 call</strong>——正是它们在给循环供油。你付出的是峰值隐含波动率；即使股价小涨，波动率崩塌和时间流逝也能让期权贬值。</li>
+<li><strong>也不要随意做空去顶它。</strong>挤压可以远远超出任何估值锚，做空亏损理论上无限。看对价值、看错时机，照样能爆仓。</li>
+<li><strong>不要动用亏不起的钱，</strong>也不要按“出逃会很从容”来定仓位。停牌和券商限制买入都发生过。</li>
+</ul>
+
+<h2>风险与注意事项</h2>
+<ul>
+<li>挤压价格反映对冲资金流，不是企业价值；资金流一停，价格可能在数日内回吐大部分涨幅。</li>
+<li>临近到期的期权可能迅速归零；多数短期虚值 call 到期一文不值。</li>
+<li>做市商仓位数据是估算的，并非实时公布。任何声称确知“伽马点位”的人都是在建模，不是在报道。</li>
+<li>相关陷阱：见<a href="pump_and_dump.html">拉高出货</a>与<a href="market_traps.html">市场陷阱</a>——有些挤压是打算卖给后来者的人在推波助澜。</li>
+</ul>
+
+<h2>来源</h2>
+<ul>
+<li><a href="https://www.sec.gov/files/2021-10-14-GameStop-Report.pdf">SEC 员工报告：2021 年初股票与期权市场结构状况（GameStop 报告）</a></li>
+<li><a href="https://www.investor.gov/introduction-investing/investing-basics/investment-products/options">SEC Investor.gov：期权</a></li>
+<li><a href="https://www.optionseducation.org/optionsoverview/options-pricing/greeks">期权行业协会（OIC）：希腊字母</a></li>
+</ul>
+<p><em>仅供教育参考，不构成投资建议。例子为假设情形，不保证未来结果。</em></p>
+
+</main>
+<footer class="footer">Copyright@Webbertech.com</footer>
+</body>
+</html>
