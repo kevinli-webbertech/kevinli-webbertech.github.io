@@ -13,13 +13,21 @@
     .breadcrumb { padding-bottom: .75rem; border-bottom: 1px solid #d8e0e8; }
     .language-link { margin-inline-start: .8em; }
     h1, h2 { line-height: 1.25; }
-    table { width: 100%; min-width: 78rem; border-collapse: collapse; font-size: .9em; }
-    table.wide-table { min-width: 90rem; font-size: .95em; }
-    table.wide-table th, table.wide-table td { padding: .55em .75em; white-space: nowrap; }
-    .table-scroll { overflow-x: auto; margin: 0 0 1.25rem; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    img, table { max-width: 100%; }
+    table { width: 100%; min-width: 0; border-collapse: collapse; font-size: .88em; }
+    table.wide-table { width: 100%; min-width: 0; table-layout: auto; font-size: .85em; }
+    table.wide-table th, table.wide-table td { padding: .4em .45em; }
+    table.wide-table th { white-space: normal; overflow-wrap: break-word; vertical-align: bottom; }
+    table.wide-table td { white-space: normal; overflow-wrap: break-word; }
+    table.wide-table td:nth-child(1), table.wide-table td:nth-child(4), table.wide-table td:nth-child(5), table.wide-table td:nth-child(6), table.wide-table td:nth-child(7), table.wide-table td:nth-child(9), table.wide-table td:nth-child(10), table.wide-table td:nth-child(11), table.wide-table td:nth-child(12), table.wide-table td:nth-child(13), table.wide-table td:nth-child(14), table.wide-table td:nth-child(15), table.wide-table td:nth-child(16) { white-space: nowrap; }
+    .table-scroll { overflow-x: auto; max-width: 100%; margin: 0 0 1.25rem; }
+    @media (min-width: 64rem) { .table-scroll { overflow-x: hidden; } }
+    @media (max-width: 68.75rem) { table.wide-table { font-size: .72em; } table.wide-table th, table.wide-table td { padding: .3em .32em; } }
     th, td { padding: .45em .6em; border: 1px solid #b9c7d5; text-align: left; }
     th { background: #e9f2f9; }
-    main { max-width: 92rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main { max-width: min(96rem, 97vw); margin: 2.5rem auto 3rem; padding: 0 1rem; }
     main p { margin: 0 0 1em; }
     main h1 { margin: 0 0 .6em; }
     main h2 { margin-top: 1.8em; margin-bottom: .5em; }
@@ -40,7 +48,7 @@
       <button type="button" onclick="window.print()">Save as PDF</button>
     </p>
 <h1>2027年高股息 ETF | High-Dividend ETFs for 2027 (QQQI, SPYI, SCHD &amp; More)</h1>
-<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">Created: Dec 29, 2026 · Updated: Dec 29, 2026, 12:58 PM EST</p>
+<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">Created: Dec 29, 2026 · Updated: Dec 29, 2026, 1:01 PM EST</p>
 <p>A <strong>2027 watchlist</strong> of ten high-distribution ETFs — not a forecast. The list is grouped by how the cash is actually generated: <strong>options income</strong> (QQQI, SPYI, OMAH, JEPQ, DIVO, QYLD), <strong>dividend equity</strong> (SCHD, VYM, DGRO), and <strong>preferred stock</strong> (PFF). The headline yield tells you the size of the check; the total-return columns tell you what you kept. See also <a href="income_focused_etf_EN.html">Dividend &amp; Income ETFs</a> and <a href="quality_factor_etfs_EN.html">Quality Factor ETFs (SPHQ, QUAL, JQUA &amp; More)</a>.</p>
 <h2>High-Dividend ETFs for 2027 — Performance</h2>
 <blockquote>
