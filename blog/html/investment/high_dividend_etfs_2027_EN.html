@@ -14,10 +14,12 @@
     .language-link { margin-inline-start: .8em; }
     h1, h2 { line-height: 1.25; }
     table { width: 100%; min-width: 78rem; border-collapse: collapse; font-size: .9em; }
+    table.wide-table { min-width: 90rem; font-size: .95em; }
+    table.wide-table th, table.wide-table td { padding: .55em .75em; white-space: nowrap; }
     .table-scroll { overflow-x: auto; margin: 0 0 1.25rem; }
     th, td { padding: .45em .6em; border: 1px solid #b9c7d5; text-align: left; }
     th { background: #e9f2f9; }
-    main { max-width: 76rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main { max-width: 92rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
     main p { margin: 0 0 1em; }
     main h1 { margin: 0 0 .6em; }
     main h2 { margin-top: 1.8em; margin-bottom: .5em; }
@@ -25,7 +27,7 @@
     .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
     @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
     @page { size: letter; margin: 0.55in; }
-    @media print { .breadcrumb, .print-actions { display: none; } .table-scroll { overflow: visible; } table { min-width: 0; } .footer { border-top: none; margin-top: 1rem; } }
+    @media print { .breadcrumb, .print-actions { display: none; } .table-scroll { overflow: visible; } table, table.wide-table { min-width: 0; } table.wide-table th, table.wide-table td { white-space: normal; } .footer { border-top: none; margin-top: 1rem; } }
   </style>
 <link rel="stylesheet" href="/css/unified.css"></head>
 <body>
@@ -38,7 +40,7 @@
       <button type="button" onclick="window.print()">Save as PDF</button>
     </p>
 <h1>2027年高股息 ETF | High-Dividend ETFs for 2027 (QQQI, SPYI, SCHD &amp; More)</h1>
-<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">Created: Dec 29, 2026 · Updated: Dec 29, 2026, 12:57 PM EST</p>
+<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">Created: Dec 29, 2026 · Updated: Dec 29, 2026, 12:58 PM EST</p>
 <p>A <strong>2027 watchlist</strong> of ten high-distribution ETFs — not a forecast. The list is grouped by how the cash is actually generated: <strong>options income</strong> (QQQI, SPYI, OMAH, JEPQ, DIVO, QYLD), <strong>dividend equity</strong> (SCHD, VYM, DGRO), and <strong>preferred stock</strong> (PFF). The headline yield tells you the size of the check; the total-return columns tell you what you kept. See also <a href="income_focused_etf_EN.html">Dividend &amp; Income ETFs</a> and <a href="quality_factor_etfs_EN.html">Quality Factor ETFs (SPHQ, QUAL, JQUA &amp; More)</a>.</p>
 <h2>High-Dividend ETFs for 2027 — Performance</h2>
 <blockquote>
@@ -47,7 +49,7 @@
 <p><strong>Total Return (1-Year Est.):</strong> the 1-year figure already includes distributions, so Total Return (1-Year Est.) is the same number — <strong>no double-counting</strong>. Do not add the yield on top.</p>
 <p><strong>Distribution yield</strong> is the trailing-12-month distribution yield, late-Dec 2026 snapshot (vendors/definitions differ by ~0.5pp; it is <strong>not</strong> the 30-day SEC yield — for QQQI/SPYI/QYLD the SEC yield is near 0% because most of the payout is options premium / return of capital). <strong>Est. income / $100k / yr</strong> = yield × $100,000, an estimate only: distributions vary month to month and are not guaranteed.</p>
 </blockquote>
-<div class="table-scroll"><table>
+<div class="table-scroll"><table class="wide-table">
 <thead><tr><th scope="col">ETF</th><th scope="col">Name</th><th scope="col">Category / Strategy</th><th scope="col">Expense Ratio</th><th scope="col">Distribution Yield (approx.)</th><th scope="col">Est. Income / $100k / yr</th><th scope="col">Frequency</th><th scope="col">Tax Character</th><th scope="col">2026 Return (YTD, Total Return)</th><th scope="col">1-Year Return</th><th scope="col">Total Return (1-Year Est.)</th><th scope="col">3-Year Annualized</th><th scope="col">5-Year Annualized</th><th scope="col">Return Since Inception (Max, Annualized)</th><th scope="col">Return Since Inception (Max, Cumulative)</th><th scope="col">Inception Date</th></tr></thead>
 <tbody>
 <tr><th colspan="16" style="text-align:left;background:#dbe9f5;">Options income (covered call)</th></tr>

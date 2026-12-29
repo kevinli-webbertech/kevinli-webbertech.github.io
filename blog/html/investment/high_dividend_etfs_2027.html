@@ -14,10 +14,12 @@
     .language-link { margin-inline-start: .8em; }
     h1, h2 { line-height: 1.25; }
     table { width: 100%; min-width: 78rem; border-collapse: collapse; font-size: .9em; }
+    table.wide-table { min-width: 90rem; font-size: .95em; }
+    table.wide-table th, table.wide-table td { padding: .55em .75em; white-space: nowrap; }
     .table-scroll { overflow-x: auto; margin: 0 0 1.25rem; }
     th, td { padding: .45em .6em; border: 1px solid #b9c7d5; text-align: left; }
     th { background: #e9f2f9; }
-    main { max-width: 76rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
+    main { max-width: 92rem; margin: 2.5rem auto 3rem; padding: 0 1.5rem; }
     main p { margin: 0 0 1em; }
     main h1 { margin: 0 0 .6em; }
     main h2 { margin-top: 1.8em; margin-bottom: .5em; }
@@ -25,7 +27,7 @@
     .footer { font-weight: 600; line-height: 1.5; margin: 3rem auto 2rem; padding: 1.25rem 1.5rem 0; max-width: 55rem; text-align: center; border-top: 1px solid #d8e0e8; color: #1c2733; }
     @media (max-width: 40rem) { main { padding: 0 1.1rem; margin-top: 1.5rem; } }
     @page { size: letter; margin: 0.55in; }
-    @media print { .breadcrumb, .print-actions { display: none; } .table-scroll { overflow: visible; } table { min-width: 0; } .footer { border-top: none; margin-top: 1rem; } }
+    @media print { .breadcrumb, .print-actions { display: none; } .table-scroll { overflow: visible; } table, table.wide-table { min-width: 0; } table.wide-table th, table.wide-table td { white-space: normal; } .footer { border-top: none; margin-top: 1rem; } }
   </style>
 <link rel="stylesheet" href="/css/unified.css"></head>
 <body>
@@ -38,7 +40,7 @@
       <button type="button" onclick="window.print()">Save as PDF</button>
     </p>
 <h1>2027年高股息 ETF | High-Dividend ETFs for 2027 (QQQI, SPYI, SCHD &amp; More)</h1>
-<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">创建时间：2026年12月29日 · 更新时间：2026年12月29日下午12:57 EST</p>
+<p class="doc-timestamp" style="color:#666;font-size:.9em;margin:.25rem 0 1rem;">创建时间：2026年12月29日 · 更新时间：2026年12月29日下午12:58 EST</p>
 <p>这是十只高分配 ETF 的 <strong>2027 年观察清单</strong>，不是预测。按现金流的实际来源分组：<strong>期权收益</strong>（QQQI、SPYI、OMAH、JEPQ、DIVO、QYLD）、<strong>股息股票</strong>（SCHD、VYM、DGRO）、<strong>优先股</strong>（PFF）。收益率告诉你支票有多大；总回报列告诉你最后留下了多少。另见<a href="income_focused_etf.html">收益型 / 高股息 ETF</a>与<a href="quality_factor_etfs.html">质量因子 ETF（SPHQ、QUAL、JQUA 等）</a>。</p>
 <h2>2027年高股息 ETF——表现表</h2>
 <blockquote>
@@ -47,7 +49,7 @@
 <p><strong>总回报（1年估算）：</strong>1 年回报本身已包含分配，因此总回报（1年估算）为同一数值——<strong>不重复计算</strong>，不要再叠加收益率。</p>
 <p><strong>分配收益率</strong>为过去 12 个月分配收益率，2026 年 12 月下旬快照（各数据商/定义相差约 0.5 个百分点；它<strong>不是</strong>30 天 SEC 收益率——QQQI/SPYI/QYLD 的 SEC 收益率接近 0%，因为其分配大多是期权权利金 / 资本返还）。<strong>每10万美元年收入估算</strong>= 收益率 × 100,000 美元，仅为估算：分配逐月变动，不保证。</p>
 </blockquote>
-<div class="table-scroll"><table>
+<div class="table-scroll"><table class="wide-table">
 <thead><tr><th scope="col">ETF</th><th scope="col">名称</th><th scope="col">类别 / 策略</th><th scope="col">年度费用率</th><th scope="col">分配收益率（约）</th><th scope="col">每10万美元年收入估算</th><th scope="col">分配频率</th><th scope="col">税务性质</th><th scope="col">2026年回报（年初至今，总回报）</th><th scope="col">1年回报</th><th scope="col">总回报（1年估算）</th><th scope="col">3年年化回报</th><th scope="col">5年年化回报</th><th scope="col">成立以来回报（最长历史，年化）</th><th scope="col">成立以来回报（最长历史，累计）</th><th scope="col">成立日期</th></tr></thead>
 <tbody>
 <tr><th colspan="16" style="text-align:left;background:#dbe9f5;">期权收益（备兑看涨）</th></tr>
