@@ -1,5 +1,10 @@
 [
   {
+    "sha": "fc05ea7c079e81182e6e3515928a1509543e9558",
+    "date": "2026-12-28",
+    "message": "Add Short Squeeze article (中文 | English)"
+  },
+  {
     "sha": "acaa3ca1bbbf4070881aa8fb7b8a426031853774",
     "date": "2026-12-28",
     "message": "Merge exchange names table into U.S. Stock Exchanges doc (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "3e331ae0f2fe54f4897b640df41e95a0a4907780",
     "date": "2026-12-28",
     "message": "Publish Daily Headline News 2026-12-28 (中文 | English)"
-  },
-  {
-    "sha": "31f4b6438730989bad2af186b9986c1e3ea47d3b",
-    "date": "2026-12-28",
-    "message": "Publish Daily Market Report 2026-12-28 (中文 | English)"
   }
 ]
