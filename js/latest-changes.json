@@ -1,5 +1,10 @@
 [
   {
+    "sha": "808c50a858cef90d8162a984f9461ea4ca622736",
+    "date": "2026-12-29",
+    "message": "Add QQQ vs XLK comparison to YouTube Blog (中文 | English)"
+  },
+  {
     "sha": "9139c3f4041d578ad314777c325658919076f9df",
     "date": "2026-12-29",
     "message": "Publish Daily Market Report 2026-12-29 (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "fc05ea7c079e81182e6e3515928a1509543e9558",
     "date": "2026-12-28",
     "message": "Add Short Squeeze article (中文 | English)"
-  },
-  {
-    "sha": "acaa3ca1bbbf4070881aa8fb7b8a426031853774",
-    "date": "2026-12-28",
-    "message": "Merge exchange names table into U.S. Stock Exchanges doc (中文 | English)"
   }
 ]
