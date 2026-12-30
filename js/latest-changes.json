@@ -1,5 +1,10 @@
 [
   {
+    "sha": "39876b94eb4991740f050ba91921499861ee51bc",
+    "date": "2026-12-29",
+    "message": "Add Q1-Q4 fiscal quarters timing article to YouTube Blog (中文 | English)"
+  },
+  {
     "sha": "808c50a858cef90d8162a984f9461ea4ca622736",
     "date": "2026-12-29",
     "message": "Add QQQ vs XLK comparison to YouTube Blog (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "43478a960ae1dc93dc1a45f247a724a445e93954",
     "date": "2026-12-28",
     "message": "Add Price Gap candlestick article (中文 | English)"
-  },
-  {
-    "sha": "fc05ea7c079e81182e6e3515928a1509543e9558",
-    "date": "2026-12-28",
-    "message": "Add Short Squeeze article (中文 | English)"
   }
 ]
