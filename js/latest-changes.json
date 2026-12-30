@@ -1,5 +1,10 @@
 [
   {
+    "sha": "18386bb98fbebc0e1e08dedada3b1228cae97d3e",
+    "date": "2026-12-30",
+    "message": "Publish Daily Headline News 2026-12-30 (中文 | English)"
+  },
+  {
     "sha": "39876b94eb4991740f050ba91921499861ee51bc",
     "date": "2026-12-29",
     "message": "Add Q1-Q4 fiscal quarters timing article to YouTube Blog (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "f56d678a03715e67a61fcb6d75ef445d17ccaffe",
     "date": "2026-12-29",
     "message": "Publish Daily Headline News 2026-12-29 (中文 | English)"
-  },
-  {
-    "sha": "43478a960ae1dc93dc1a45f247a724a445e93954",
-    "date": "2026-12-28",
-    "message": "Add Price Gap candlestick article (中文 | English)"
   }
 ]
