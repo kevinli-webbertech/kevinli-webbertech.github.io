@@ -1,5 +1,10 @@
 [
   {
+    "sha": "2ddd3784881e223694ab254309927ace2237f442",
+    "date": "2026-12-31",
+    "message": "Publish Daily Market Report 2026-12-31 (中文 | English)"
+  },
+  {
     "sha": "c783ef35a0532887a24ff7316c633647c77d62e8",
     "date": "2026-12-30",
     "message": "Publish Daily Market Report 2026-12-30 (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "808c50a858cef90d8162a984f9461ea4ca622736",
     "date": "2026-12-29",
     "message": "Add QQQ vs XLK comparison to YouTube Blog (中文 | English)"
-  },
-  {
-    "sha": "9139c3f4041d578ad314777c325658919076f9df",
-    "date": "2026-12-29",
-    "message": "Publish Daily Market Report 2026-12-29 (中文 | English)"
   }
 ]
