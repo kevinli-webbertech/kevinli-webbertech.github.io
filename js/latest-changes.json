@@ -1,5 +1,10 @@
 [
   {
+    "sha": "488499cb14b9b6b993cdb556d90dd7079e12829e",
+    "date": "2026-12-31",
+    "message": "Reorder FIN Basics: index/AUM terminology, market makers, broker-dealers, index performance, short squeeze, price gap, behaviors"
+  },
+  {
     "sha": "816dae943c5331aa5687cfa11dd50ec3734da481",
     "date": "2026-12-31",
     "message": "Add Talmud ten investing rules article to YouTube Blog (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "c783ef35a0532887a24ff7316c633647c77d62e8",
     "date": "2026-12-30",
     "message": "Publish Daily Market Report 2026-12-30 (中文 | English)"
-  },
-  {
-    "sha": "18386bb98fbebc0e1e08dedada3b1228cae97d3e",
-    "date": "2026-12-30",
-    "message": "Publish Daily Headline News 2026-12-30 (中文 | English)"
   }
 ]
