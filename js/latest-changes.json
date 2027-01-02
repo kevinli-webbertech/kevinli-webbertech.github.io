@@ -1,5 +1,10 @@
 [
   {
+    "sha": "84ccbac28b1146ef3e483f3bc068ac24c27c74db",
+    "date": "2027-01-02T01:55:55Z",
+    "message": "Rename Strategies to Investment Wisdom, move Jewish Rule of Three and Talmud rules there"
+  },
+  {
     "sha": "cfb5889ea63cead926dac9b982048e1e99401879",
     "date": "2027-01-01",
     "message": "Add XLK vs VGT difference article to YouTube Blog (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "29125d480002c098191f9dcf8e007b4fe1789349",
     "date": "2027-01-01",
     "message": "Add ancient Talmud/Bible sources and Aish citation to Jewish Rule of Three (中文 | English)"
-  },
-  {
-    "sha": "5710f8d995952c5ac9c87c9c05334f351c86ae8b",
-    "date": "2027-01-01",
-    "message": "Add Jewish Rule of Three (Talmud Rule of Thirds) article to YouTube Blog (中文 | English)"
   }
 ]
