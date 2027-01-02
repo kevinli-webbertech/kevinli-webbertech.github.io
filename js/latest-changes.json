@@ -1,5 +1,10 @@
 [
   {
+    "sha": "0c097b33aa920005f62aeb9e8e55a7c353d3e4ca",
+    "date": "2027-01-01",
+    "message": "What Is a Stock: story and anecdotes first, explanation after"
+  },
+  {
     "sha": "63b95963040ccb647a850ce12286c799019612d5",
     "date": "2027-01-01",
     "message": "Move ETF articles from YouTube Blog to FIN Products Analysis"
@@ -18,10 +23,5 @@
     "sha": "cfb5889ea63cead926dac9b982048e1e99401879",
     "date": "2027-01-01",
     "message": "Add XLK vs VGT difference article to YouTube Blog (中文 | English)"
-  },
-  {
-    "sha": "ac8430c774c07e746f7451dee877ae11fbdf2789",
-    "date": "2027-01-01",
-    "message": "Add 50/50 XLK+XLC vs QQQ article to YouTube Blog (中文 | English)"
   }
 ]
