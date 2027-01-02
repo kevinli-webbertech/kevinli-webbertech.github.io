@@ -1,5 +1,10 @@
 [
   {
+    "sha": "63b95963040ccb647a850ce12286c799019612d5",
+    "date": "2027-01-01",
+    "message": "Move ETF articles from YouTube Blog to FIN Products Analysis"
+  },
+  {
     "sha": "817530f1db7464dfa594c25f7166a84ba3e78be7",
     "date": "2027-01-01",
     "message": "Fix Investment Wisdom Chinese title to 投资智慧, move patience article under FOMO"
@@ -18,10 +23,5 @@
     "sha": "ac8430c774c07e746f7451dee877ae11fbdf2789",
     "date": "2027-01-01",
     "message": "Add 50/50 XLK+XLC vs QQQ article to YouTube Blog (中文 | English)"
-  },
-  {
-    "sha": "ab1a62f288155da09da27a70bc1aeef1fb86c401",
-    "date": "2027-01-01",
-    "message": "Update QQQ vs XLK top 10 holdings and weight sums (中文 | English)"
   }
 ]
