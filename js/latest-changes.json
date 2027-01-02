@@ -1,5 +1,10 @@
 [
   {
+    "sha": "755f72847c22e11b30f406a6e08db068bd60d91f",
+    "date": "2027-01-02",
+    "message": "Add strong U.S. dollar article to YouTube Blog (中文 | English)"
+  },
+  {
     "sha": "0c097b33aa920005f62aeb9e8e55a7c353d3e4ca",
     "date": "2027-01-01",
     "message": "What Is a Stock: story and anecdotes first, explanation after"
@@ -18,10 +23,5 @@
     "sha": "84ccbac28b1146ef3e483f3bc068ac24c27c74db",
     "date": "2027-01-02T01:55:55Z",
     "message": "Rename Strategies to Investment Wisdom, move Jewish Rule of Three and Talmud rules there"
-  },
-  {
-    "sha": "cfb5889ea63cead926dac9b982048e1e99401879",
-    "date": "2027-01-01",
-    "message": "Add XLK vs VGT difference article to YouTube Blog (中文 | English)"
   }
 ]
