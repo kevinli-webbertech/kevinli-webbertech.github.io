@@ -1,5 +1,10 @@
 [
   {
+    "sha": "cfb5889ea63cead926dac9b982048e1e99401879",
+    "date": "2027-01-01",
+    "message": "Add XLK vs VGT difference article to YouTube Blog (中文 | English)"
+  },
+  {
     "sha": "ac8430c774c07e746f7451dee877ae11fbdf2789",
     "date": "2027-01-01",
     "message": "Add 50/50 XLK+XLC vs QQQ article to YouTube Blog (中文 | English)"
@@ -18,10 +23,5 @@
     "sha": "5710f8d995952c5ac9c87c9c05334f351c86ae8b",
     "date": "2027-01-01",
     "message": "Add Jewish Rule of Three (Talmud Rule of Thirds) article to YouTube Blog (中文 | English)"
-  },
-  {
-    "sha": "020ac5a0920940470b6f47e5418054b23147726d",
-    "date": "2027-01-01",
-    "message": "Reorder FIN Basics: stock/mutual fund terminology before short squeeze"
   }
 ]
